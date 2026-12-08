@@ -36,3 +36,15 @@ test("numeric and string forms of the same ID cannot overwrite a product", () =>
   items[1].id = String(items[0].id);
   assert.throws(() => indexCatalog(copy), /Duplicate product ID/);
 });
+
+test("every product has a distinct thumbnail in the preloaded image", () => {
+  const css = readFileSync(new URL("src/css/photos.css", root), "utf8");
+  const html = readFileSync(new URL("index.html", root), "utf8");
+  const atlas = css.match(/url\("\.\.\/(img\/first-look\.webp[^"]*)"\)/)[1];
+  assert.ok(html.includes('href="./src/' + atlas + '"'));
+  assert.ok(existsSync(new URL("src/" + atlas, root)));
+  const tiles = [...css.matchAll(/data-photo="([^"]+)"\] \{ background-position: ([^;]+)/g)];
+  const ids = [...catalog.groups.values()].flatMap(g => g.types.flatMap(t => t.products.map(p => String(p.id))));
+  assert.deepEqual(tiles.map(m => m[1]), ids);
+  assert.equal(new Set(tiles.map(m => m[2])).size, ids.length);
+});

@@ -5,6 +5,38 @@ import { celebrate, isSheet, pulse, stopTransition, transition } from "./motion.
 const app = document.querySelector("#app");
 const DATA_URL = "./src/data/products.json?v=2";
 
+// Keep the decoded starter images available across screen changes.
+const starterImages = new Map();
+const categoryImages = new Map();
+let ready;
+let ahead;
+
+async function preload(url, fallback) {
+  const img = new Image();
+  img.src = url;
+  try {
+    await img.decode();
+  } catch (error) {
+    if (!fallback) throw error;
+    img.src = fallback;
+    await img.decode();
+  }
+  starterImages.set(url, img);
+  return img.src;
+}
+
+async function prepareCatalog() {
+  const response = await fetch(DATA_URL);
+  if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
+  const data = indexCatalog(await response.json());
+  const covers = Array.from(data.groups.values(), async group => {
+    const src = imagePath(group.img);
+    if (src) categoryImages.set(group.id, await preload(previewPath(src), src));
+  });
+  await Promise.all([preload(document.querySelector("#product-atlas").href), ...covers]);
+  catalog = data;
+}
+
 const PACKAGING_PRICE = 29;
 
 const icons = {
@@ -218,10 +250,10 @@ function iconButton(icon, label, onClick) {
 
 function CategoryCard(subCategory) {
   const button = createElement("button", "category-card");
-  const image = imagePath(subCategory.img);
+  const image = categoryImages.get(subCategory.id);
 
   button.type = "button";
-  if (image) button.style.backgroundImage = `url("${previewPath(image)}")`;
+  if (image) button.style.backgroundImage = `url("${image}")`;
   button.append(createElement("span", "category-card__name", subCategory.name || "Раздел"));
   button.addEventListener("click", () => navigate({ screen: "category", subCategoryId: subCategory.id }));
   return button;
@@ -263,22 +295,58 @@ function ProductCard(product) {
 }
 
 function ProductImage(product, className) {
-  const box = createElement("div", className);
+  const box = createElement("div", className + " product-photo");
+  box.dataset.photo = product.id;
   const src = imagePath(product.img);
-  if (src) {
-    const img = document.createElement("img");
-    const fullSize = className === "product-hero";
-    if (className === "product-card__image") img.loading = "lazy";
-    img.decoding = "async";
-    img.src = fullSize ? src : previewPath(src);
-    img.alt = productName(product);
-    img.addEventListener("error", () => {
-      if (img.getAttribute("src") !== src) img.src = src;
-      else img.remove();
-    });
-    box.append(img);
+  if (!src) return box;
+
+  const preview = previewPath(src);
+  const fullSize = className === "product-hero";
+  const img = new Image();
+  img.alt = productName(product);
+  img.decoding = "async";
+  if (className === "product-card__image") img.loading = "lazy";
+  img.addEventListener("load", async () => {
+    try {
+      await img.decode();
+      img.classList.add("ready");
+    } catch {
+      // The atlas remains visible if decoding fails.
+    }
+  });
+  img.addEventListener("error", () => {
+    if (img.getAttribute("src") !== src) img.src = src;
+    else img.remove();
+  });
+  img.src = fullSize ? src : preview;
+  if (img.complete && img.naturalWidth) img.classList.add("ready");
+  box.append(img);
+
+  // The list preview is normally cached. Keep it under the large photo
+  // until the original has decoded, even when opened from a direct link.
+  if (fullSize) {
+    const intermediate = new Image();
+    intermediate.src = preview;
+    intermediate.decode().then(() => {
+      if (!img.classList.contains("ready")) {
+        box.style.background = `center / cover no-repeat url("${preview}")`;
+      }
+    }).catch(() => {});
   }
   return box;
+}
+
+function loadUpcomingPhotos(screen) {
+  ahead?.disconnect();
+  if (!screen.matches(".category-screen") || !("IntersectionObserver" in window)) return;
+  ahead = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.loading = "eager";
+      observer.unobserve(entry.target);
+    }
+  }, { root: screen, rootMargin: "700px 0px" });
+  screen.querySelectorAll(".product-card__image img").forEach(img => ahead.observe(img));
 }
 
 function AddToCartButton(product) {
@@ -488,7 +556,17 @@ function renderWelcome() {
   `;
 
   startButton.type = "button";
-  startButton.addEventListener("click", startTestSession);
+  startButton.addEventListener("click", async () => {
+    startButton.disabled = true;
+    startButton.textContent = "Готовим каталог…";
+    const loaded = await ensureCatalog();
+    if (!startButton.isConnected || route.screen !== "welcome") return;
+    if (loaded) startTestSession();
+    else {
+      startButton.disabled = false;
+      startButton.textContent = "Повторить загрузку";
+    }
+  });
   content.append(title, intro, task, reminder, startButton);
   screen.append(content);
   return screen;
@@ -657,7 +735,7 @@ const screens = {
 
 function render(previousRoute = route) {
   const interrupted = stopTransition();
-  const previous = app.firstElementChild;
+  const previous = app.firstElementChild?.matches(".loading-screen") ? null : app.firstElementChild;
   const key = r => [r.variant, r.screen, r.subCategoryId, r.productId].join("/");
   const scroller = el => el.querySelector(".product-scroll") || el;
   let offset = 0;
@@ -672,6 +750,7 @@ function render(previousRoute = route) {
   statusBar.classList.toggle("dark", isSheet(route.screen));
   app.replaceChildren(next);
   scroller(next).scrollTop = same || returning ? positions.get(key(route)) || 0 : 0;
+  loadUpcomingPhotos(next);
   if (previous && previousRoute.variant === route.variant && !same) {
     transition(previous, next, previousRoute.screen, route.screen, interrupted);
     scroller(previous).scrollTop = offset;
@@ -680,20 +759,39 @@ function render(previousRoute = route) {
   celebrateCompletion = false;
 }
 
-async function start() {
-  const response = await fetch(DATA_URL);
-  if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
-  catalog = indexCatalog(await response.json());
-  function showRoute() {
-    const previousRoute = route;
-    route = readRouteFromPage();
-    cart = readCart();
-    render(previousRoute);
+function ensureCatalog() {
+  if (!ready) {
+    ready = prepareCatalog().then(() => true).catch(error => {
+      console.error("Catalog loading failed", error);
+      ready = null;
+      return false;
+    });
   }
-  window.addEventListener("hashchange", showRoute);
-  showRoute();
+  return ready;
 }
 
-start().catch(() => {
-  app.textContent = "Не удалось загрузить каталог.";
-});
+async function showRoute() {
+  const requested = location.hash;
+  const next = readRouteFromPage();
+  const loading = ensureCatalog();
+  if (!catalog && next.screen !== "welcome") {
+    const message = createElement("div", "loading-screen", "Готовим каталог…");
+    app.replaceChildren(message);
+    const loaded = await loading;
+    if (requested !== location.hash || !message.isConnected) return;
+    if (!loaded) {
+      const retry = createElement("button", "welcome-button", "Повторить загрузку");
+      retry.addEventListener("click", showRoute);
+      message.textContent = "Не удалось загрузить каталог";
+      message.append(retry);
+      return;
+    }
+  }
+  const previousRoute = route;
+  route = next;
+  cart = readCart();
+  render(previousRoute);
+}
+
+window.addEventListener("hashchange", showRoute);
+showRoute();
