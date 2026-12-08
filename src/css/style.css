@@ -504,6 +504,7 @@ button {
 }
 
 .product-info {
+  flex: 1 0 auto;
   margin-top: 8px;
   padding: 24px 16px 36px;
   background: var(--white-100);
@@ -569,11 +570,8 @@ button {
 }
 
 .bottom-action {
-  position: absolute;
+  flex: none;
   z-index: 5;
-  left: 0;
-  right: 0;
-  bottom: 0;
   min-height: 72px;
   display: grid;
   grid-template-columns: 72px 1fr 72px;
@@ -999,10 +997,13 @@ button {
 }
 
 .product-scroll {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: none;
-  padding-bottom: calc(82px + env(safe-area-inset-bottom));
 }
 
 .product-weight { color: #999; }
