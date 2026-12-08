@@ -15,6 +15,7 @@
   --grey-400: #a6a6a6;
   --line: #eeeeee;
   --desktop-bg: #1f1f1f;
+  --status-bar-height: 56px;
   --phone-width: 390px;
   --phone-height: 844px;
   --radius-card: 12px;
@@ -109,7 +110,7 @@ button {
 }
 
 .status-bar {
-  height: 56px;
+  height: var(--status-bar-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -444,7 +445,7 @@ button {
 }
 
 .product-layout {
-  height: calc(100% - 56px);
+  height: calc(100% - var(--status-bar-height));
   display: flex;
   flex-direction: column;
   position: relative;
@@ -610,7 +611,7 @@ button {
 }
 
 .basket-body {
-  min-height: calc(100% - 56px);
+  min-height: calc(100% - var(--status-bar-height));
   padding: 0 12px 40px;
   border-radius: 28px 28px 0 0;
   background: var(--white-200);
@@ -910,8 +911,22 @@ button {
   white-space: nowrap;
 }
 
-@media (max-width: 520px) {
+@media (max-width: 520px), (pointer: coarse) and (max-height: 520px) {
+  :root {
+    --status-bar-height: 0px;
+  }
+
+  .status-bar {
+    display: none;
+  }
+
+  .product-layout,
+  .basket-body {
+    border-radius: 0;
+  }
+
   .desktop-stage {
+    min-height: 100dvh;
     padding: 0;
     background: var(--white-100);
   }
@@ -919,6 +934,7 @@ button {
   .phone-frame {
     width: 100vw;
     height: 100vh;
+    height: 100dvh;
     padding: 0;
     border-radius: 0;
     background: transparent;
@@ -927,6 +943,7 @@ button {
   .phone-screen {
     width: 100vw;
     height: 100vh;
+    height: 100dvh;
     border-radius: 0;
   }
 }

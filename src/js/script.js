@@ -324,7 +324,7 @@ function BasketFloatingButton() {
   const button = createElement("button", "add-button add-button--filled floating-cart");
   button.type = "button";
   button.innerHTML = `<span class="add-button__price">${money(total)}</span><span class="add-button__hint">15 минут</span>`;
-  button.addEventListener("click", () => navigate({ screen: "basket" }));
+  button.addEventListener("click", () => navigate({ screen: "basket", subCategoryId: route.subCategoryId }));
   return button;
 }
 
@@ -343,17 +343,16 @@ function refreshFeedProduct(productId) {
   if (quantity > 0) imageBox.append(createElement("span", "product-card__counter", quantity));
 
   oldControl?.replaceWith(quantity > 0 ? FeedCartControl(product, quantity) : AddToCartButton(product));
-  refreshFloatingCartButton();
+  refreshFloatingCartButton(card.closest(".screen"));
   return true;
 }
 
-function refreshFloatingCartButton() {
-  const existingButton = document.querySelector(".floating-cart");
-  const nextButton = BasketFloatingButton();
-
-  if (existingButton && nextButton) existingButton.replaceWith(nextButton);
-  if (existingButton && !nextButton) existingButton.remove();
-  if (!existingButton && nextButton) document.querySelector(".category-screen")?.append(nextButton);
+function refreshFloatingCartButton(screen) {
+  const previous = screen.querySelector(".floating-cart");
+  const button = BasketFloatingButton();
+  if (!button) previous?.remove();
+  else if (previous) previous.replaceWith(button);
+  else screen.append(button);
 }
 
 function QuantitySelector(productId) {
@@ -434,7 +433,7 @@ function addToCart(productId, goToBasket = false) {
   cart[id] = (cart[id] || 0) + 1;
   saveCart();
   if (goToBasket) {
-    navigate({ screen: "basket" });
+    navigate({ screen: "basket", subCategoryId: getSubCategoryByProduct(productId)?.id });
   } else if (route.screen === "category" && refreshFeedProduct(id)) {
     return;
   } else {
@@ -538,6 +537,7 @@ function renderCatalog() {
     screen.append(section);
   }
 
+  refreshFloatingCartButton(screen);
   return screen;
 }
 
@@ -564,8 +564,7 @@ function renderCategory() {
     screen.append(createElement("p", "empty", "Товары скоро появятся"));
   }
 
-  const floatingButton = BasketFloatingButton();
-  if (floatingButton) screen.append(floatingButton);
+  refreshFloatingCartButton(screen);
   return screen;
 }
 
@@ -615,7 +614,10 @@ function renderBasket() {
   const total = basketTotal();
 
   titleBox.append(createElement("h1", "basket-address", "Кронверкский пр., 49"), createElement("div", "basket-subtitle", "Университет ИТМО"));
-  top.append(titleBox, iconButton("cross", "Закрыть корзину", () => navigate({ screen: "category", subCategoryId: getFirstSubCategory().id })));
+  const returnRoute = route.subCategoryId
+    ? { screen: "category", subCategoryId: route.subCategoryId }
+    : { screen: "catalog" };
+  top.append(titleBox, iconButton("cross", "Закрыть корзину", () => navigate(returnRoute)));
   body.append(top);
 
   if (items.length) {
