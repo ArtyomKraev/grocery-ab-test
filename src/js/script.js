@@ -81,6 +81,8 @@ function startTestSession() {
   navigate({ screen: "catalog" });
 }
 
+let celebrateCompletion = false;
+
 function finishTestSession() {
   const now = Date.now();
   const currentSession = readTestSession() || { interface: currentInterface(), startedAt: now };
@@ -90,6 +92,7 @@ function finishTestSession() {
     endedAt: now,
     total: basketTotal(),
   });
+  celebrateCompletion = true;
   navigate({ screen: "summary" });
 }
 
@@ -658,25 +661,72 @@ function renderSummary() {
   const session = readTestSession();
   const endedAt = session?.endedAt || Date.now();
   const startedAt = session?.startedAt || endedAt;
-  const total = session?.total ?? basketTotal();
   const screen = createElement("section", "screen summary-screen");
+  const mark = createElement("div", "summary-mark");
+  mark.setAttribute("aria-hidden", "true");
+  mark.innerHTML = `<svg width="32" height="32" viewBox="0 0 32 32">
+    <path d="M7 16.5l6 6L25 10" pathLength="1" fill="none" stroke="currentColor"
+      stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`;
+  const title = createElement("h1", "summary-title", "Спасибо за участие!");
   const card = createElement("section", "summary-card");
-  const title = createElement("h1", "summary-title", "📊 Сводка");
-
   const rows = [
     ["Интерфейс", session?.interface || currentInterface()],
     ["Время выполнения", formatDuration(endedAt - startedAt)],
-    ["Сумма корзины", money(total)],
   ];
 
-  card.append(title);
   for (const [label, value] of rows) {
     const row = createElement("div", "summary-row");
     row.append(createElement("span", "", label), createElement("strong", "", value));
     card.append(row);
   }
-  screen.append(card);
+  screen.append(mark, title, card);
   return screen;
+}
+
+// Play once after checkout. Reloading a saved result stays quiet.
+function celebrate(screen) {
+  const mark = screen.querySelector(".summary-mark");
+  const reveal = { delay: 280, fill: "backwards", easing: "ease-out" };
+  mark.animate([
+    { opacity: 0, transform: "scale(.4)" },
+    { opacity: 1, transform: "scale(1.16)", offset: .46 },
+    { transform: "scale(.96)", offset: .73 },
+    { transform: "scale(1)" },
+  ], { ...reveal, duration: 460 });
+  mark.querySelector("path").animate([
+    { strokeDasharray: "1", strokeDashoffset: "1" },
+    { strokeDasharray: "1", strokeDashoffset: "0" },
+  ], { ...reveal, delay: 390, duration: 240 });
+
+  for (const [i, node] of [screen.querySelector("h1"), screen.querySelector(".summary-card")].entries()) {
+    node.animate([
+      { opacity: 0, transform: "translateY(12px)" },
+      { opacity: 1, transform: "translateY(0)" },
+    ], { ...reveal, delay: 440 + i * 75, duration: 320 });
+  }
+
+  // Two short fans leave the title and result values unobstructed.
+  const colors = ["#f34461", "#ffba45", "#ff829c", "#24b995"];
+  for (let i = 0; i < 20; i++) {
+    const bit = createElement("i", "summary-confetti");
+    const side = i % 2 ? 1 : -1;
+    const angle = ((i >> 1) * 13 - 92) * Math.PI / 180;
+    const distance = 77 + (i * 37 % 55);
+    const x = side * Math.cos(angle) * distance;
+    const y = Math.sin(angle) * distance;
+    const spin = side * (130 + i * 23);
+    bit.style.background = colors[(i * 3 + Math.floor(i / 4)) % colors.length];
+    if (i % 3 === 0) Object.assign(bit.style, { height: "6px", borderRadius: "50%" });
+    mark.append(bit);
+    const flight = bit.animate([
+      { opacity: 0, transform: `translate(${side * 22}px,-6px) scale(.3)` },
+      { opacity: 1, transform: `translate(${x * .74}px,${y * .78 - 13}px) rotate(${spin * .45}deg)`, offset: .32 },
+      { opacity: .95, transform: `translate(${x}px,${y}px) rotate(${spin}deg)`, offset: .63 },
+      { opacity: 0, transform: `translate(${x * 1.12}px,${y + 40}px) rotate(${spin * 1.5}deg) scale(.45)` },
+    ], { delay: 495 + i % 4 * 13, duration: 510 + i % 5 * 36, fill: "both" });
+    flight.onfinish = () => bit.remove();
+  }
 }
 
 function getSubCategoryByProduct(productId) {
@@ -807,6 +857,8 @@ function render(previousRoute = route) {
     transition(previous, next, previousRoute.screen, route.screen, interrupted);
     scroller(previous).scrollTop = offset;
   }
+  if (celebrateCompletion && route.screen === "summary" && !reducedMotion.matches) celebrate(next);
+  celebrateCompletion = false;
 }
 
 async function start() {
