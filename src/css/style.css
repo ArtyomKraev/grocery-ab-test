@@ -321,7 +321,6 @@ button {
 }
 
 .product-card__name {
-  min-height: 26px;
   max-height: 26px;
   display: -webkit-box;
   -webkit-line-clamp: 2;
