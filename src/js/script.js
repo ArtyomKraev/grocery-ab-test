@@ -186,11 +186,9 @@ function createStatusBar() {
   return bar;
 }
 
-function TopChrome(header, dark = false) {
-  const chrome = createElement("div", dark ? "top-chrome top-chrome--dark" : "top-chrome");
-
-  chrome.append(createStatusBar());
-  if (header) chrome.append(header);
+function TopChrome(header) {
+  const chrome = createElement("div", "top-chrome");
+  chrome.append(header);
   return chrome;
 }
 
@@ -331,7 +329,7 @@ function BasketFloatingButton() {
 function refreshFeedProduct(productId) {
   const id = normalizeId(productId);
   const product = productsById.get(id);
-  const card = document.querySelector(`.product-card[data-product-id="${id}"]`);
+  const card = app.firstElementChild.querySelector(`.product-card[data-product-id="${id}"]`);
   if (!product || !card) return false;
 
   const quantity = cart[id] || 0;
@@ -343,7 +341,10 @@ function refreshFeedProduct(productId) {
   if (quantity > 0) imageBox.append(createElement("span", "product-card__counter", quantity));
 
   oldControl?.replaceWith(quantity > 0 ? FeedCartControl(product, quantity) : AddToCartButton(product));
+  const hadCart = Boolean(app.querySelector(".floating-cart"));
   refreshFloatingCartButton(card.closest(".screen"));
+  pulse(card.querySelector(".product-card__counter"));
+  pulse(app.querySelector(hadCart ? ".floating-cart .add-button__price" : ".floating-cart"));
   return true;
 }
 
@@ -409,7 +410,13 @@ function BottomActionBar(product) {
   center.append(createElement("span", "bottom-action__total", `${quantity || 1} × ${money(product.price)}`));
   minus.addEventListener("click", () => updateCart(product.id, Math.max(0, quantity - 1)));
   plus.addEventListener("click", () => updateCart(product.id, quantity + 1));
-  bar.append(minus, center, plus);
+  if (quantity) {
+    bar.append(minus, center, plus);
+  } else {
+    bar.classList.add("bottom-action--empty");
+    plus.prepend(money(product.price));
+    bar.append(plus);
+  }
   return bar;
 }
 
@@ -424,8 +431,8 @@ function navigate(nextRoute) {
 }
 
 function rerenderCurrentPage() {
-  route = readRouteFromPage();
   render();
+  pulse(app.querySelector(".bottom-action__total, .basket-total__value"));
 }
 
 function addToCart(productId, goToBasket = false) {
@@ -600,8 +607,13 @@ function renderProduct() {
     info.append(createElement("div", "divider"), createElement("div", "muted-label", "Состав"), createElement("p", "contents", product.contents));
   }
 
-  layout.append(close, ProductImage(product, "product-hero"), info, BottomActionBar(product));
-  screen.append(TopChrome(null, true), layout);
+  if (product.amount) {
+    info.querySelector(".product-title").append(createElement("span", "product-weight", " " + product.amount));
+  }
+  const scroll = createElement("div", "product-scroll");
+  scroll.append(ProductImage(product, "product-hero"), info);
+  layout.append(close, scroll, BottomActionBar(product));
+  screen.append(layout);
   return screen;
 }
 
@@ -638,7 +650,7 @@ function renderBasket() {
   pay.type = "button";
   pay.addEventListener("click", finishTestSession);
   body.append(totalBox, pay);
-  screen.append(TopChrome(null, true), body);
+  screen.append(body);
   return screen;
 }
 
@@ -679,14 +691,73 @@ function getSubCategoryByProduct(productId) {
   return null;
 }
 
-function render() {
-  app.replaceChildren();
-  if (route.screen === "category") app.append(renderCategory());
-  if (route.screen === "product") app.append(renderProduct());
-  if (route.screen === "basket") app.append(renderBasket());
-  if (route.screen === "catalog") app.append(renderCatalog());
-  if (route.screen === "welcome") app.append(renderWelcome());
-  if (route.screen === "summary") app.append(renderSummary());
+const statusBar = createStatusBar();
+statusBar.setAttribute("aria-hidden", "true");
+app.before(statusBar);
+
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const positions = new Map();
+const screens = {
+  welcome: renderWelcome, catalog: renderCatalog, category: renderCategory,
+  product: renderProduct, basket: renderBasket, summary: renderSummary,
+};
+
+function pulse(element) {
+  if (!element || reducedMotion.matches) return;
+  element.animate([
+    { transform: "scale(.91)" }, { transform: "scale(1.035)", offset: .62 },
+    { transform: "scale(1)" },
+  ], { duration: 210, easing: "ease-out" });
+}
+
+function transition(previous, next, from, to) {
+  if (reducedMotion.matches || from === to) return;
+  const sheet = name => name === "product" || name === "basket";
+  const modal = sheet(from) || sheet(to);
+  const closing = modal ? sheet(from) : from === "category" && to === "catalog";
+  const [front, back] = closing ? [previous, next] : [next, previous];
+  previous.inert = true;
+  previous.setAttribute("aria-hidden", "true");
+  Object.assign(previous.style, { position: "absolute", inset: "0", zIndex: closing ? 2 : -1 });
+  app.append(previous);
+  const timing = { duration: modal ? 330 : 290, easing: "cubic-bezier(.22,.72,.16,1)",
+    direction: closing ? "reverse" : "normal", fill: "both" };
+  const slide = front.animate([
+    { transform: modal ? "translateY(100%)" : "translateX(100%)" },
+    { transform: "none" },
+  ], timing);
+  const shade = back.animate([
+    { transform: "none", filter: "brightness(1)" },
+    { transform: modal ? "none" : "translateX(-22%)", filter: modal ? "brightness(.18)" : "brightness(.9)" },
+  ], timing);
+  slide.onfinish = () => {
+    previous.remove();
+    slide.cancel();
+    shade.cancel();
+  };
+}
+
+function render(previousRoute = route) {
+  const previous = app.firstElementChild;
+  const key = r => [r.variant, r.screen, r.subCategoryId, r.productId].join("/");
+  const scroller = el => el.querySelector(".product-scroll") || el;
+  let offset = 0;
+  if (previous) {
+    for (const animation of previous.getAnimations()) animation.cancel();
+    offset = scroller(previous).scrollTop;
+    positions.set(key(previousRoute), offset);
+  }
+  const same = key(previousRoute) === key(route);
+  const returning = route.screen === "catalog" || route.screen === "category";
+  if (previousRoute.screen === "welcome" || route.screen === "welcome") positions.clear();
+  const next = screens[route.screen]();
+  statusBar.classList.toggle("dark", ["basket", "product"].includes(route.screen));
+  app.replaceChildren(next);
+  scroller(next).scrollTop = same || returning ? positions.get(key(route)) || 0 : 0;
+  if (previous && previousRoute.variant === route.variant && !same) {
+    transition(previous, next, previousRoute.screen, route.screen);
+    scroller(previous).scrollTop = offset;
+  }
 }
 
 async function start() {
@@ -694,9 +765,10 @@ async function start() {
   database = await response.json();
   productsById = new Map(flattenProducts().filter(isReadyProduct).map((product) => [normalizeId(product.id), product]));
   function showRoute() {
+    const previousRoute = route;
     route = readRouteFromPage();
     cart = readCart();
-    render();
+    render(previousRoute);
   }
   window.addEventListener("hashchange", showRoute);
   showRoute();

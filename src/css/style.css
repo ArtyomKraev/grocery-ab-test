@@ -7,15 +7,15 @@
 
 :root {
   --accent-green: #008749;
-  --accent-pink: #ff335f;
-  --accent-soft: #ffebef;
+  --accent-pink: #f34461;
+  --accent-soft: #fcecef;
   --white-100: #ffffff;
   --white-200: #f2f2f2;
   --grey-500: #404040;
   --grey-400: #a6a6a6;
   --line: #eeeeee;
-  --desktop-bg: #1f1f1f;
-  --status-bar-height: 56px;
+  --desktop-bg: #101012;
+  --status-bar-height: 60px;
   --phone-width: 390px;
   --phone-height: 844px;
   --radius-card: 12px;
@@ -51,31 +51,34 @@ button {
   min-height: 100vh;
   display: grid;
   place-items: center;
-  padding: 32px;
+  padding: 16px;
 }
 
 .phone-frame {
-  width: calc(var(--phone-width) + 32px);
-  height: calc(var(--phone-height) + 32px);
-  padding: 16px;
-  border-radius: 48px;
-  background: #111111;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  width: 406px;
+  height: 860px;
+  padding: 8px;
+  border-radius: 67px;
+  background: #252527;
+  box-shadow: 0 24px 70px #0009, inset 0 0 0 1px #ffffff30;
+  zoom: clamp(.5, calc((100dvh - 32px) / 860px), 1);
 }
 
 .phone-screen {
   width: var(--phone-width);
   height: var(--phone-height);
   overflow: hidden;
-  border-radius: 36px;
+  border-radius: 59px;
   background: var(--white-100);
   position: relative;
 }
 
 .app {
-  height: 100%;
-  overflow: hidden;
+  height: calc(100% - var(--status-bar-height));
+  overflow: clip;
   background: var(--white-100);
+  position: relative;
+  isolation: isolate;
 }
 
 .screen {
@@ -84,6 +87,8 @@ button {
   padding: 0 12px 28px;
   position: relative;
   scrollbar-width: none;
+  background: white;
+  overscroll-behavior: contain;
 }
 
 .screen::-webkit-scrollbar {
@@ -103,22 +108,19 @@ button {
   background: linear-gradient(180deg, var(--white-100) 0%, var(--white-100) 72%, rgba(255, 255, 255, 0) 100%);
 }
 
-.top-chrome--dark {
-  margin: 0;
-  padding: 0;
-  background: linear-gradient(180deg, #000000 0%, #000000 72%, rgba(0, 0, 0, 0) 100%);
-}
 
 .status-bar {
   height: var(--status-bar-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 44px 0 48px;
+  padding: 2px 34px 0 42px;
   color: #111111;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 620;
   line-height: 1.1;
+  letter-spacing: -.35px;
+  position: relative;
 }
 
 .status-bar__icons {
@@ -129,7 +131,7 @@ button {
 
 /* Shared header controls */
 .app-header {
-  min-height: 56px;
+  min-height: 32px;
   display: grid;
   grid-template-columns: 44px 1fr 44px;
   align-items: center;
@@ -140,7 +142,8 @@ button {
   text-align: center;
   font-size: 16px;
   line-height: 1.1;
-  font-weight: 700;
+  font-weight: 680;
+  color: #101010;
 }
 
 .icon-button {
@@ -174,11 +177,11 @@ button {
 }
 
 .section {
-  margin-top: 24px;
+  margin-top: 44px;
 }
 
 .section:first-of-type {
-  margin-top: 34px;
+  margin-top: 6px;
 }
 
 .section__title {
@@ -192,14 +195,14 @@ button {
 .category-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
+  gap: 6px;
 }
 
 .category-card {
-  min-height: 160px;
+  min-height: 0;
   display: flex;
   align-items: flex-start;
-  padding: 12px 8px;
+  padding: 7px;
   border-radius: var(--radius-card);
   background-color: var(--white-200);
   background-position: center;
@@ -209,6 +212,8 @@ button {
   text-align: left;
   overflow: hidden;
   transition: transform 160ms ease, background 160ms ease;
+  aspect-ratio: 118 / 160;
+  width: 100%;
 }
 
 .category-card:active {
@@ -219,17 +224,17 @@ button {
 .category-card__name {
   position: relative;
   z-index: 1;
-  font-size: 14px;
-  line-height: 1.2;
-  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.12;
+  font-weight: 640;
 }
 
 .product-group {
-  margin-top: 28px;
+  margin-top: 40px;
 }
 
 .product-group:first-of-type {
-  margin-top: 16px;
+  margin-top: 6px;
 }
 
 .product-group__title {
@@ -250,6 +255,9 @@ button {
   text-align: left;
   background: transparent;
   color: var(--grey-500);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .product-card__open {
@@ -259,20 +267,22 @@ button {
   text-align: left;
   background: transparent;
   color: var(--grey-500);
+  margin-bottom: auto;
 }
 
 .product-card__image,
 .basket-item__image,
 .product-hero {
-  background: var(--white-200);
+  background: #f2f2f2;
   overflow: hidden;
+  border-radius: 22px;
 }
 
 .product-card__image {
   width: 100%;
   aspect-ratio: 1 / 1;
-  border-radius: var(--radius-card);
-  margin-bottom: 8px;
+  border-radius: 17px;
+  margin-bottom: 6px;
   position: relative;
 }
 
@@ -313,8 +323,10 @@ button {
   overflow: hidden;
   overflow-wrap: anywhere;
   font-size: 11px;
-  line-height: 1.15;
-  font-weight: 700;
+  line-height: 13px;
+  font-weight: 530;
+  color: #525254;
+  padding: 0 2px;
 }
 
 .product-card__meta {
@@ -324,8 +336,9 @@ button {
   margin-top: 2px;
   font-size: 11px;
   line-height: 1.15;
-  font-weight: 600;
-  color: var(--grey-400);
+  font-weight: 500;
+  color: #838386;
+  padding: 0 2px;
 }
 
 .product-card__meta--b {
@@ -335,27 +348,26 @@ button {
 .product-card__nutrition {
   display: block;
   margin-top: 2px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
+  color: #646467;
 }
 
 /* Product controls */
 .add-button {
   min-width: 82px;
-  height: 28px;
-  margin-top: 10px;
+  height: 32px;
+  margin-top: 16px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
-  padding: 0 12px;
+  gap: 7px;
+  padding: 0 9px 0 12px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--grey-500);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1;
-  font-weight: 700;
+  font-weight: 620;
   transition: transform 160ms ease, background 160ms ease;
 }
 
@@ -369,20 +381,21 @@ button {
 }
 
 .feed-cart-control {
-  width: 110px;
-  height: 28px;
-  margin-top: 10px;
+  width: max-content;
+  height: 32px;
+  margin-top: 16px;
   display: grid;
-  grid-template-columns: 28px 1fr 28px;
+  grid-template-columns: 32px 1fr 32px;
   align-items: center;
   border-radius: 999px;
-  background: #ee4160;
+  background: var(--accent-pink);
   color: var(--white-100);
   overflow: hidden;
+  min-width: 110px;
 }
 
 .feed-cart-control__button {
-  height: 28px;
+  height: 32px;
   display: grid;
   place-items: center;
   background: transparent;
@@ -400,15 +413,15 @@ button {
 
 .feed-cart-control__price {
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1;
-  font-weight: 700;
+  font-weight: 620;
 }
 
 .add-button--filled {
   min-width: 110px;
   height: 54px;
-  background: #ee4160;
+  background: var(--accent-pink);
   color: var(--white-100);
   flex-direction: column;
   gap: 2px;
@@ -429,9 +442,10 @@ button {
   position: sticky;
   z-index: 5;
   left: calc(100% - 122px);
-  bottom: 16px;
+  bottom: 24px;
   margin: 24px 4px 0 auto;
   box-shadow: 0 12px 24px rgba(238, 65, 96, 0.28);
+  padding: 0 16px;
 }
 
 .product-screen {
@@ -440,16 +454,13 @@ button {
   overflow: hidden;
 }
 
-.top-chrome--dark .status-bar {
-  color: var(--white-100);
-}
 
 .product-layout {
-  height: calc(100% - var(--status-bar-height));
+  height: 100%;
   display: flex;
   flex-direction: column;
   position: relative;
-  background: #e6e6e6;
+  background: #fff;
   border-radius: 28px 28px 0 0;
   overflow: hidden;
 }
@@ -459,9 +470,11 @@ button {
   top: 16px;
   right: 16px;
   z-index: 6;
-  width: 44px;
-  height: 44px;
-  background: rgba(255, 255, 255, 0.82);
+  width: 32px;
+  height: 32px;
+  background: #4443;
+  color: white;
+  backdrop-filter: blur(12px);
 }
 
 .product-hero {
@@ -485,15 +498,14 @@ button {
 }
 
 .product-info {
-  flex: 1;
-  overflow-y: auto;
-  margin-top: -28px;
-  padding: 28px 16px 108px;
+  margin-top: 8px;
+  padding: 24px 16px 36px;
   background: var(--white-100);
   border-radius: 28px 28px 0 0;
   position: relative;
   z-index: 1;
   scrollbar-width: none;
+  box-shadow: 0 -8px 24px #0001;
 }
 
 .product-info::-webkit-scrollbar {
@@ -545,9 +557,9 @@ button {
 
 .contents {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.45;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .bottom-action {
@@ -556,16 +568,26 @@ button {
   left: 0;
   right: 0;
   bottom: 0;
-  min-height: 82px;
+  min-height: 72px;
   display: grid;
   grid-template-columns: 72px 1fr 72px;
   align-items: center;
-  background: #ee4160;
+  background: var(--accent-pink);
   color: var(--white-100);
+  padding-bottom: 16px;
+}
+
+.bottom-action--empty { grid-template-columns: 1fr; }
+.bottom-action--empty button {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 620;
 }
 
 .bottom-action__button {
-  height: 82px;
+  height: 62px;
   display: grid;
   place-items: center;
   background: transparent;
@@ -606,12 +628,9 @@ button {
   background: #000000;
 }
 
-.basket-screen .status-bar {
-  color: var(--white-100);
-}
 
 .basket-body {
-  min-height: calc(100% - var(--status-bar-height));
+  min-height: 100%;
   padding: 0 12px 40px;
   border-radius: 28px 28px 0 0;
   background: var(--white-200);
@@ -678,7 +697,7 @@ button {
   overflow-wrap: anywhere;
   font-size: 11px;
   line-height: 1.15;
-  font-weight: 700;
+  font-weight: 550;
 }
 
 .basket-item__amount {
@@ -686,7 +705,7 @@ button {
   color: var(--grey-400);
   font-size: 11px;
   line-height: 1.15;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .basket-item__price {
@@ -763,7 +782,7 @@ button {
   height: 64px;
   margin: 0 24px;
   border-radius: 999px;
-  background: #ee4160;
+  background: var(--accent-pink);
   color: var(--white-100);
   font-size: 18px;
   line-height: 1;
@@ -786,8 +805,8 @@ button {
 
 .welcome-screen {
   display: flex;
-  align-items: center;
-  padding: 0 31px;
+  align-items: safe center;
+  padding: 20px 31px;
   background: var(--white-100);
 }
 
@@ -858,7 +877,7 @@ button {
 
 .welcome-button:active {
   transform: scale(0.98);
-  background: #ee4160;
+  background: var(--accent-pink);
 }
 
 .summary-screen {
@@ -911,9 +930,60 @@ button {
   white-space: nowrap;
 }
 
+/* Keep the device hardware stationary during navigation. */
+.status-bar::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 121px;
+  height: 35px;
+  border-radius: 22px;
+  background: #000;
+}
+
+.status-bar.dark { background: black; color: white; }
+.app-header .icon-button { width: 46px; }
+.section__title, .product-group__title, .product-title, .basket-card__title {
+  font-weight: 680;
+  letter-spacing: -.25px;
+}
+
+.product-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  padding-bottom: calc(82px + env(safe-area-inset-bottom));
+}
+
+.product-weight { color: #999; }
+.product-card__open, .feed-cart-control__button, .quantity button {
+  transition: transform 140ms ease, opacity 140ms ease;
+}
+.product-card__open:active, .feed-cart-control__button:active, .quantity button:active {
+  transform: scale(.97);
+  opacity: .84;
+}
+
+@supports (corner-shape: squircle) {
+  .phone-frame, .phone-screen { corner-shape: superellipse(1.25); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
+
 @media (max-width: 520px), (pointer: coarse) and (max-height: 520px) {
   :root {
     --status-bar-height: 0px;
+  }
+
+  .top-chrome { padding-top: 12px; }
+
+  .bottom-action {
+    min-height: 62px;
+    padding-bottom: env(safe-area-inset-bottom);
   }
 
   .status-bar {
@@ -932,6 +1002,8 @@ button {
   }
 
   .phone-frame {
+    zoom: 1;
+    box-shadow: none;
     width: 100vw;
     height: 100vh;
     height: 100dvh;
