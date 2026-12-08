@@ -710,40 +710,96 @@ function pulse(element) {
   ], { duration: 210, easing: "ease-out" });
 }
 
-function transition(previous, next, from, to) {
+const isSheet = name => name === "product" || name === "basket";
+let activeTransition = null;
+
+function stopTransition() {
+  if (!activeTransition) return null;
+  const { animations, outgoing, panel, backdrop } = activeTransition;
+  // A second tap can reverse a sheet before it has settled.
+  const interrupted = panel ? {
+    y: new DOMMatrix(getComputedStyle(panel).transform).m42 / panel.offsetHeight,
+    light: Number(getComputedStyle(backdrop).opacity),
+  } : null;
+  activeTransition = null;
+  animations.forEach(animation => animation.cancel());
+  outgoing.remove();
+  app.style.removeProperty("background");
+  return interrupted;
+}
+
+function transition(previous, next, from, to, interrupted) {
   if (reducedMotion.matches || from === to) return;
-  const sheet = name => name === "product" || name === "basket";
-  const modal = sheet(from) || sheet(to);
-  const closing = modal ? sheet(from) : from === "category" && to === "catalog";
+  const modal = isSheet(from) || isSheet(to);
+  const closing = modal ? isSheet(from) : from === "category" && to === "catalog";
   const [front, back] = closing ? [previous, next] : [next, previous];
   previous.inert = true;
   previous.setAttribute("aria-hidden", "true");
   Object.assign(previous.style, { position: "absolute", inset: "0", zIndex: closing ? 2 : -1 });
   app.append(previous);
-  const timing = { duration: modal ? 330 : 290, easing: "cubic-bezier(.22,.72,.16,1)",
-    direction: closing ? "reverse" : "normal", fill: "both" };
-  const slide = front.animate([
-    { transform: modal ? "translateY(100%)" : "translateX(100%)" },
-    { transform: "none" },
-  ], timing);
-  const shade = back.animate([
-    { transform: "none", filter: "brightness(1)" },
-    { transform: modal ? "none" : "translateX(-22%)", filter: modal ? "brightness(.18)" : "brightness(.9)" },
-  ], timing);
-  slide.onfinish = () => {
-    previous.remove();
-    slide.cancel();
-    shade.cancel();
+
+  const animations = [];
+  if (modal) {
+    const start = interrupted?.y ?? (closing ? 0 : 1);
+    const end = closing ? 1 : 0;
+    const light = interrupted?.light ?? start;
+    const timing = {
+      duration: (closing ? 350 : 410) * Math.max(.35, Math.abs(end - start)),
+      easing: closing ? "cubic-bezier(.27,.12,.28,1)" : "cubic-bezier(.2,.8,.2,1)",
+      fill: "both",
+    };
+    const restingRadius = parseFloat(getComputedStyle(front.firstElementChild).borderTopLeftRadius);
+    const radius = y => Math.max(restingRadius, Math.min(28, y * 280));
+    const position = y => ({
+      transform: `translateY(${y * 100}%)`,
+      clipPath: `inset(0 round ${radius(y)}px ${radius(y)}px 0 0)`,
+    });
+    app.style.background = "black";
+    // Fade the list over black. Match the status area to that exact shade
+    // throughout the transition, including when the user reverses direction.
+    const levels = [0, .55, 1].map(offset => ({
+      offset, value: light + (end - light) * (closing ? offset ** 2 : 1 - (1 - offset) ** 2),
+    }));
+    animations.push(
+      front.animate([position(start), position(end)], timing),
+      back.animate(levels.map(({ offset, value }) => ({ offset, opacity: value })), timing),
+      statusBar.animate(levels.map(({ offset, value }) => {
+        const gray = Math.round(255 * value);
+        return { offset, backgroundColor: `rgb(${gray}, ${gray}, ${gray})` };
+      }), timing),
+    );
+    // Keep the clock and icons legible as the background crosses mid-gray.
+    const colors = [{ offset: 0, color: light < .46 ? "white" : "#111" }];
+    for (let i = 1; i < levels.length; i++) {
+      const a = levels[i - 1], b = levels[i];
+      if ((a.value < .46) === (b.value < .46)) continue;
+      const offset = a.offset + (b.offset - a.offset) * (.46 - a.value) / (b.value - a.value);
+      colors.push({ offset, color: colors[0].color }, { offset, color: closing ? "#111" : "white" });
+    }
+    colors.push({ offset: 1, color: closing ? "#111" : "white" });
+    animations.push(statusBar.animate(colors, timing));
+  } else {
+    const timing = { duration: 290, easing: "cubic-bezier(.22,.72,.16,1)",
+      direction: closing ? "reverse" : "normal", fill: "both" };
+    animations.push(
+      front.animate([{ transform: "translateX(100%)" }, { transform: "none" }], timing),
+      back.animate([{ transform: "none", filter: "brightness(1)" },
+        { transform: "translateX(-22%)", filter: "brightness(.9)" }], timing),
+    );
+  }
+  activeTransition = { animations, outgoing: previous, panel: modal ? front : null, backdrop: back };
+  animations[0].onfinish = () => {
+    if (activeTransition?.animations === animations) stopTransition();
   };
 }
 
 function render(previousRoute = route) {
+  const interrupted = stopTransition();
   const previous = app.firstElementChild;
   const key = r => [r.variant, r.screen, r.subCategoryId, r.productId].join("/");
   const scroller = el => el.querySelector(".product-scroll") || el;
   let offset = 0;
   if (previous) {
-    for (const animation of previous.getAnimations()) animation.cancel();
     offset = scroller(previous).scrollTop;
     positions.set(key(previousRoute), offset);
   }
@@ -751,11 +807,11 @@ function render(previousRoute = route) {
   const returning = route.screen === "catalog" || route.screen === "category";
   if (previousRoute.screen === "welcome" || route.screen === "welcome") positions.clear();
   const next = screens[route.screen]();
-  statusBar.classList.toggle("dark", ["basket", "product"].includes(route.screen));
+  statusBar.classList.toggle("dark", isSheet(route.screen));
   app.replaceChildren(next);
   scroller(next).scrollTop = same || returning ? positions.get(key(route)) || 0 : 0;
   if (previous && previousRoute.variant === route.variant && !same) {
-    transition(previous, next, previousRoute.screen, route.screen);
+    transition(previous, next, previousRoute.screen, route.screen, interrupted);
     scroller(previous).scrollTop = offset;
   }
 }
