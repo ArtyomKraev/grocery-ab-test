@@ -715,16 +715,18 @@ let activeTransition = null;
 
 function stopTransition() {
   if (!activeTransition) return null;
-  const { animations, outgoing, panel, backdrop } = activeTransition;
+  const { animations, outgoing, panel, backdrop, dimmer } = activeTransition;
   // A second tap can reverse a sheet before it has settled.
   const interrupted = panel ? {
     y: new DOMMatrix(getComputedStyle(panel).transform).m42 / panel.offsetHeight,
-    light: Number(getComputedStyle(backdrop).opacity),
+    opacity: Number(getComputedStyle(dimmer).opacity),
   } : null;
   activeTransition = null;
   animations.forEach(animation => animation.cancel());
   outgoing.remove();
-  app.style.removeProperty("background");
+  dimmer?.remove();
+  panel?.classList.remove("sheet-front");
+  backdrop.classList.remove("sheet-back");
   return interrupted;
 }
 
@@ -739,10 +741,11 @@ function transition(previous, next, from, to, interrupted) {
   app.append(previous);
 
   const animations = [];
+  let dimmer;
   if (modal) {
     const start = interrupted?.y ?? (closing ? 0 : 1);
     const end = closing ? 1 : 0;
-    const light = interrupted?.light ?? start;
+    const opacity = interrupted?.opacity ?? (1 - start);
     const timing = {
       duration: (closing ? 350 : 410) * Math.max(.35, Math.abs(end - start)),
       easing: closing ? "cubic-bezier(.27,.12,.28,1)" : "cubic-bezier(.2,.8,.2,1)",
@@ -754,40 +757,30 @@ function transition(previous, next, from, to, interrupted) {
       transform: `translateY(${y * 100}%)`,
       clipPath: `inset(0 round ${radius(y)}px ${radius(y)}px 0 0)`,
     });
-    app.style.background = "black";
-    // Fade the list over black. Match the status area to that exact shade
-    // throughout the transition, including when the user reverses direction.
-    const levels = [0, .55, 1].map(offset => ({
-      offset, value: light + (end - light) * (closing ? offset ** 2 : 1 - (1 - offset) ** 2),
-    }));
+    previous.style.removeProperty("z-index");
+    front.classList.add("sheet-front");
+    back.classList.add("sheet-back");
+    dimmer = createElement("div", "sheet-dimmer");
+    dimmer.setAttribute("aria-hidden", "true");
+    app.append(dimmer);
+    const target = closing ? 0 : 1;
     animations.push(
       front.animate([position(start), position(end)], timing),
-      back.animate(levels.map(({ offset, value }) => ({ offset, opacity: value })), timing),
-      statusBar.animate(levels.map(({ offset, value }) => {
-        const gray = Math.round(255 * value);
-        return { offset, backgroundColor: `rgb(${gray}, ${gray}, ${gray})` };
-      }), timing),
+      dimmer.animate([
+        { opacity },
+        { offset: .55, opacity: opacity + (target - opacity) * (closing ? .30 : .80) },
+        { opacity: target },
+      ], timing),
     );
-    // Keep the clock and icons legible as the background crosses mid-gray.
-    const colors = [{ offset: 0, color: light < .46 ? "white" : "#111" }];
-    for (let i = 1; i < levels.length; i++) {
-      const a = levels[i - 1], b = levels[i];
-      if ((a.value < .46) === (b.value < .46)) continue;
-      const offset = a.offset + (b.offset - a.offset) * (.46 - a.value) / (b.value - a.value);
-      colors.push({ offset, color: colors[0].color }, { offset, color: closing ? "#111" : "white" });
-    }
-    colors.push({ offset: 1, color: closing ? "#111" : "white" });
-    animations.push(statusBar.animate(colors, timing));
   } else {
     const timing = { duration: 290, easing: "cubic-bezier(.22,.72,.16,1)",
       direction: closing ? "reverse" : "normal", fill: "both" };
     animations.push(
       front.animate([{ transform: "translateX(100%)" }, { transform: "none" }], timing),
-      back.animate([{ transform: "none", filter: "brightness(1)" },
-        { transform: "translateX(-22%)", filter: "brightness(.9)" }], timing),
+      back.animate([{ transform: "none" }, { transform: "translateX(-22%)" }], timing),
     );
   }
-  activeTransition = { animations, outgoing: previous, panel: modal ? front : null, backdrop: back };
+  activeTransition = { animations, outgoing: previous, panel: modal ? front : null, backdrop: back, dimmer };
   animations[0].onfinish = () => {
     if (activeTransition?.animations === animations) stopTransition();
   };

@@ -65,6 +65,7 @@ button {
 }
 
 .phone-screen {
+  isolation: isolate;
   width: var(--phone-width);
   height: var(--phone-height);
   overflow: hidden;
@@ -943,7 +944,25 @@ button {
   background: #000;
 }
 
-.status-bar.dark { background: black; color: white; }
+/* The clock and icons stay above the same dimmer that covers the list. */
+.status-bar > span, .status-bar::after { z-index: 3; }
+.status-bar > span {
+  position: relative;
+  color: white;
+  mix-blend-mode: difference;
+}
+.status-bar.dark { background: black; }
+.phone-screen:has(.sheet-dimmer) .status-bar { background: white; }
+.app:has(.sheet-dimmer) { overflow: visible; }
+.sheet-dimmer {
+  position: absolute;
+  inset: calc(-1 * var(--status-bar-height)) 0 0;
+  background: black;
+  pointer-events: none;
+  z-index: 1;
+}
+.sheet-front { z-index: 2; }
+.sheet-back { z-index: 0; }
 .app-header .icon-button { width: 46px; }
 .section__title, .product-group__title, .product-title, .basket-card__title {
   font-weight: 680;
@@ -968,6 +987,24 @@ button {
 
 @supports (corner-shape: squircle) {
   .phone-frame, .phone-screen { corner-shape: superellipse(1.25); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .add-button:not(.add-button--filled):hover { background-color: #ffdae2; }
+  .icon-button:hover, .quantity button:hover { background-color: #dedede; }
+  .product-close { background: #f0f0f0; color: var(--grey-500); }
+  .product-close:hover { background: #dcdcdc; }
+  .add-button--filled:hover, .pay-button:hover, .welcome-button:hover,
+  .bottom-action--empty:has(button:hover) { background-color: #e73554; }
+  .feed-cart-control__button:hover, .bottom-action:not(.bottom-action--empty) button:hover {
+    background-color: rgba(0, 0, 0, .08);
+  }
+  .bottom-action { transition: background-color 150ms ease; }
+  .feed-cart-control__button, .quantity button {
+    transition: background-color 150ms ease, transform 140ms ease, opacity 140ms ease;
+  }
+  .category-card, .product-card__image { transition: filter 150ms ease, transform 160ms ease; }
+  .category-card:hover, .product-card__open:hover .product-card__image { filter: brightness(.97); }
 }
 
 @media (prefers-reduced-motion: reduce) {
