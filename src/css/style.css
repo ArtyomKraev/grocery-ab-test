@@ -974,6 +974,12 @@ button {
   *, *::before, *::after { transition: none !important; }
 }
 
+@media (min-width: 521px) and (pointer: fine) {
+  .phone-frame {
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
 @media (max-width: 520px), (pointer: coarse) and (max-height: 520px) {
   :root {
     --status-bar-height: 0px;
