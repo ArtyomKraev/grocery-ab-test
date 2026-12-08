@@ -665,7 +665,7 @@
                 {
                   "id": 1234,
                   "name": "Лайм",
-                  "img": ".../img/products/product_1234.jpg",
+                  "img": ".../img/products/product_1233.jpg",
                   "amount": "2 шт.",
                   "price": 129,
                   "calories": 30,
@@ -675,9 +675,9 @@
                   "contents": null
                 },
                 {
-                  "id": 1235,
+                  "id": 1233,
                   "name": "Апельсины, для сока",
-                  "img": ".../img/products/product_1235.jpg",
+                  "img": ".../img/products/product_1234.jpg",
                   "amount": "1 кг",
                   "price": 149,
                   "calories": 43,

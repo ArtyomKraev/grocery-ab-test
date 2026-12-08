@@ -1,18 +1,20 @@
+import { createElement } from "./dom.js";
+import { indexCatalog, isReadyProduct, previewPath } from "./catalog.js";
+import { celebrate, isSheet, pulse, stopTransition, transition } from "./motion.js";
+
 const app = document.querySelector("#app");
-const DATA_URL = "./src/data/products.json";
+const DATA_URL = "./src/data/products.json?v=2";
 
 const PACKAGING_PRICE = 29;
 
 const icons = {
   arrow: "./src/icons/Arrow.svg",
-  chevron: "./src/icons/Chevron.svg",
   cross: "./src/icons/Cross.svg",
   minus: "./src/icons/Minus.svg",
   plus: "./src/icons/Plus.svg",
 };
 
-let database = { categories: [] };
-let productsById = new Map();
+let catalog;
 let route = readRouteFromPage();
 let cart = readCart();
 
@@ -119,10 +121,6 @@ function imagePath(path) {
   return path.replace(".../img/", "./src/img/");
 }
 
-function isReadyProduct(product) {
-  return Boolean(product && product.name && product.price);
-}
-
 function productName(product) {
   return product.name || "Скоро в продаже";
 }
@@ -145,13 +143,6 @@ function nutritionFeedText(product) {
   const fats = roundedNutritionValue(product.fats);
   const carbs = roundedNutritionValue(product.carbs);
   return `${calories} ккал · Б:${proteins} г · Ж:${fats} г · У:${carbs} г`;
-}
-
-function createElement(tag, className, text) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = text;
-  return element;
 }
 
 function createIcon(name, alt = "") {
@@ -230,7 +221,7 @@ function CategoryCard(subCategory) {
   const image = imagePath(subCategory.img);
 
   button.type = "button";
-  if (image) button.style.backgroundImage = `url("${image}")`;
+  if (image) button.style.backgroundImage = `url("${previewPath(image)}")`;
   button.append(createElement("span", "category-card__name", subCategory.name || "Раздел"));
   button.addEventListener("click", () => navigate({ screen: "category", subCategoryId: subCategory.id }));
   return button;
@@ -254,11 +245,10 @@ function ProductCard(product) {
 
   const name = createElement("div", "product-card__name", productName(product));
   const meta = createElement("div", "product-card__meta");
-  const feedNutrition = nutritionFeedText(product);
 
   if (isInterfaceB()) meta.classList.add("product-card__meta--b");
   if (product.amount) meta.append(createElement("span", "product-card__amount", product.amount));
-  if (isInterfaceB()) meta.append(createElement("span", "product-card__nutrition", feedNutrition));
+  if (isInterfaceB()) meta.append(createElement("span", "product-card__nutrition", nutritionFeedText(product)));
 
   imageButton.append(imageBox, name, meta);
   imageButton.addEventListener("click", () => {
@@ -277,26 +267,25 @@ function ProductImage(product, className) {
   const src = imagePath(product.img);
   if (src) {
     const img = document.createElement("img");
-    img.src = src;
+    const fullSize = className === "product-hero";
+    if (className === "product-card__image") img.loading = "lazy";
+    img.decoding = "async";
+    img.src = fullSize ? src : previewPath(src);
     img.alt = productName(product);
-    img.addEventListener("error", () => img.remove());
+    img.addEventListener("error", () => {
+      if (img.getAttribute("src") !== src) img.src = src;
+      else img.remove();
+    });
     box.append(img);
   }
   return box;
 }
 
-function AddToCartButton(product, filled = false) {
-  const button = createElement("button", filled ? "add-button add-button--filled" : "add-button");
+function AddToCartButton(product) {
+  const button = createElement("button", "add-button");
   button.type = "button";
-  if (filled) {
-    button.innerHTML = `<span class="add-button__price">${money(product.price)}</span><span class="add-button__hint">15 минут</span>`;
-  } else {
-    button.append(document.createTextNode(money(product.price)), createIcon("plus", ""));
-  }
-  button.addEventListener("click", (event) => {
-    event.stopPropagation();
-    addToCart(product.id, filled);
-  });
+  button.append(document.createTextNode(money(product.price)), createIcon("plus", ""));
+  button.addEventListener("click", () => changeQuantity(product.id, 1));
   return button;
 }
 
@@ -312,8 +301,8 @@ function FeedCartControl(product, quantity) {
   plus.setAttribute("aria-label", "Увеличить количество");
   minus.append(createIcon("minus", ""));
   plus.append(createIcon("plus", ""));
-  minus.addEventListener("click", () => updateCart(product.id, quantity - 1));
-  plus.addEventListener("click", () => updateCart(product.id, quantity + 1));
+  minus.addEventListener("click", () => changeQuantity(product.id, -1));
+  plus.addEventListener("click", () => changeQuantity(product.id, 1));
 
   control.append(minus, price, plus);
   return control;
@@ -331,7 +320,7 @@ function BasketFloatingButton() {
 
 function refreshFeedProduct(productId) {
   const id = normalizeId(productId);
-  const product = productsById.get(id);
+  const product = catalog.products.get(id);
   const card = app.firstElementChild.querySelector(`.product-card[data-product-id="${id}"]`);
   if (!product || !card) return false;
 
@@ -373,8 +362,8 @@ function QuantitySelector(productId) {
   minus.append(createIcon("minus", ""));
   plus.append(createIcon("plus", ""));
 
-  minus.addEventListener("click", () => updateCart(productId, quantity - 1));
-  plus.addEventListener("click", () => updateCart(productId, quantity + 1));
+  minus.addEventListener("click", () => changeQuantity(productId, -1));
+  plus.addEventListener("click", () => changeQuantity(productId, 1));
 
   control.append(minus, value, plus);
   return control;
@@ -382,6 +371,7 @@ function QuantitySelector(productId) {
 
 function BasketItem(product) {
   const item = createElement("article", "basket-item");
+  item.dataset.productId = normalizeId(product.id);
   const details = createElement("div");
   const price = createElement("div", "basket-item__price");
 
@@ -411,8 +401,8 @@ function BottomActionBar(product) {
   plus.append(createIcon("plus", ""));
 
   center.append(createElement("span", "bottom-action__total", `${quantity || 1} × ${money(product.price)}`));
-  minus.addEventListener("click", () => updateCart(product.id, Math.max(0, quantity - 1)));
-  plus.addEventListener("click", () => updateCart(product.id, quantity + 1));
+  minus.addEventListener("click", () => changeQuantity(product.id, -1));
+  plus.addEventListener("click", () => changeQuantity(product.id, 1));
   if (quantity) {
     bar.append(minus, center, plus);
   } else {
@@ -433,66 +423,37 @@ function navigate(nextRoute) {
   window.location.hash = `/${route.variant}/${nextRoute.screen}${query ? `?${query}` : ""}`;
 }
 
-function rerenderCurrentPage() {
-  render();
-  pulse(app.querySelector(".bottom-action__total, .basket-total__value"));
-}
-
-function addToCart(productId, goToBasket = false) {
+function changeQuantity(productId, delta) {
   const id = normalizeId(productId);
-  cart[id] = (cart[id] || 0) + 1;
+  const quantity = (cart[id] || 0) + delta;
+  if (quantity > 0) cart[id] = quantity;
+  else delete cart[id];
   saveCart();
-  if (goToBasket) {
-    navigate({ screen: "basket", subCategoryId: getSubCategoryByProduct(productId)?.id });
-  } else if (route.screen === "category" && refreshFeedProduct(id)) {
-    return;
-  } else {
-    rerenderCurrentPage();
-  }
-}
 
-function updateCart(productId, quantity) {
-  const id = normalizeId(productId);
-  if (quantity <= 0) {
-    delete cart[id];
-  } else {
-    cart[id] = quantity;
-  }
-  saveCart();
+  const screen = app.firstElementChild;
   if (route.screen === "category" && refreshFeedProduct(id)) return;
-  rerenderCurrentPage();
-}
-
-function getSubCategory(subCategoryId) {
-  for (const category of database.categories) {
-    const found = (category.subCategories || []).find((item) => normalizeId(item.id) === normalizeId(subCategoryId));
-    if (found) return found;
+  if (route.screen === "product") {
+    const product = catalog.products.get(id);
+    screen.querySelector(".bottom-action").replaceWith(BottomActionBar(product));
+    pulse(screen.querySelector(".bottom-action__total"));
+    return;
   }
-  return null;
-}
-
-function getFirstSubCategory() {
-  return database.categories.flatMap((category) => category.subCategories || []).find((sub) => sub.name);
-}
-
-function flattenProducts() {
-  // The database is nested, so this helper creates a simple list for search/cart lookups.
-  const products = [];
-  for (const category of database.categories) {
-    for (const subCategory of category.subCategories || []) {
-      for (const type of subCategory.types || []) {
-        for (const product of type.products || []) {
-          products.push({ ...product, typeName: type.name, subCategoryName: subCategory.name });
-        }
-      }
-    }
+  if (route.screen === "basket" && getCartProducts().length) {
+    const item = screen.querySelector(`.basket-item[data-product-id="${id}"]`);
+    if (quantity > 0) item.querySelector(".quantity__value").textContent = quantity;
+    else item.remove();
+    const total = screen.querySelector(".basket-total__value");
+    total.textContent = money(basketTotal());
+    pulse(total);
+    return;
   }
-  return products;
+  // Removing the final item switches to the empty basket layout.
+  render();
 }
 
 function getCartProducts() {
   return Object.keys(cart)
-    .map((id) => productsById.get(id))
+    .map((id) => catalog.products.get(id))
     .filter(Boolean);
 }
 
@@ -537,7 +498,7 @@ function renderCatalog() {
   const screen = createElement("section", "screen");
   screen.append(TopChrome(Header({ title: "Каталог" })));
 
-  for (const category of database.categories) {
+  for (const category of catalog.categories) {
     const section = createElement("section", "section");
     section.append(createElement("h2", "section__title", category.name));
 
@@ -552,7 +513,7 @@ function renderCatalog() {
 }
 
 function renderCategory() {
-  const subCategory = getSubCategory(route.subCategoryId) || getFirstSubCategory();
+  const subCategory = catalog.groups.get(route.subCategoryId) || catalog.groups.values().next().value;
   const screen = createElement("section", "screen category-screen");
   screen.append(
     TopChrome(Header({
@@ -579,8 +540,8 @@ function renderCategory() {
 }
 
 function renderProduct() {
-  const product = productsById.get(normalizeId(route.productId)) || flattenProducts().find(isReadyProduct);
-  const subCategory = getSubCategoryByProduct(product.id) || getFirstSubCategory();
+  const product = catalog.products.get(normalizeId(route.productId)) || catalog.products.values().next().value;
+  const subCategory = catalog.groupForProduct.get(normalizeId(product.id));
   const screen = createElement("section", "screen product-screen");
   const layout = createElement("div", "product-layout");
   const info = createElement("section", "product-info");
@@ -684,157 +645,15 @@ function renderSummary() {
   return screen;
 }
 
-// Play once after checkout. Reloading a saved result stays quiet.
-function celebrate(screen) {
-  const mark = screen.querySelector(".summary-mark");
-  const reveal = { delay: 280, fill: "backwards", easing: "ease-out" };
-  mark.animate([
-    { opacity: 0, transform: "scale(.4)" },
-    { opacity: 1, transform: "scale(1.16)", offset: .46 },
-    { transform: "scale(.96)", offset: .73 },
-    { transform: "scale(1)" },
-  ], { ...reveal, duration: 460 });
-  mark.querySelector("path").animate([
-    { strokeDasharray: "1", strokeDashoffset: "1" },
-    { strokeDasharray: "1", strokeDashoffset: "0" },
-  ], { ...reveal, delay: 390, duration: 240 });
-
-  for (const [i, node] of [screen.querySelector("h1"), screen.querySelector(".summary-card")].entries()) {
-    node.animate([
-      { opacity: 0, transform: "translateY(12px)" },
-      { opacity: 1, transform: "translateY(0)" },
-    ], { ...reveal, delay: 440 + i * 75, duration: 320 });
-  }
-
-  // Two short fans leave the title and result values unobstructed.
-  const colors = ["#f34461", "#ffba45", "#ff829c", "#24b995"];
-  for (let i = 0; i < 20; i++) {
-    const bit = createElement("i", "summary-confetti");
-    const side = i % 2 ? 1 : -1;
-    const angle = ((i >> 1) * 13 - 92) * Math.PI / 180;
-    const distance = 77 + (i * 37 % 55);
-    const x = side * Math.cos(angle) * distance;
-    const y = Math.sin(angle) * distance;
-    const spin = side * (130 + i * 23);
-    bit.style.background = colors[(i * 3 + Math.floor(i / 4)) % colors.length];
-    if (i % 3 === 0) Object.assign(bit.style, { height: "6px", borderRadius: "50%" });
-    mark.append(bit);
-    const flight = bit.animate([
-      { opacity: 0, transform: `translate(${side * 22}px,-6px) scale(.3)` },
-      { opacity: 1, transform: `translate(${x * .74}px,${y * .78 - 13}px) rotate(${spin * .45}deg)`, offset: .32 },
-      { opacity: .95, transform: `translate(${x}px,${y}px) rotate(${spin}deg)`, offset: .63 },
-      { opacity: 0, transform: `translate(${x * 1.12}px,${y + 40}px) rotate(${spin * 1.5}deg) scale(.45)` },
-    ], { delay: 495 + i % 4 * 13, duration: 510 + i % 5 * 36, fill: "both" });
-    flight.onfinish = () => bit.remove();
-  }
-}
-
-function getSubCategoryByProduct(productId) {
-  for (const category of database.categories) {
-    for (const subCategory of category.subCategories || []) {
-      for (const type of subCategory.types || []) {
-        const found = (type.products || []).find((product) => normalizeId(product.id) === normalizeId(productId));
-        if (found) return subCategory;
-      }
-    }
-  }
-  return null;
-}
-
 const statusBar = createStatusBar();
 statusBar.setAttribute("aria-hidden", "true");
 app.before(statusBar);
 
-const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const positions = new Map();
 const screens = {
   welcome: renderWelcome, catalog: renderCatalog, category: renderCategory,
   product: renderProduct, basket: renderBasket, summary: renderSummary,
 };
-
-function pulse(element) {
-  if (!element || reducedMotion.matches) return;
-  element.animate([
-    { transform: "scale(.91)" }, { transform: "scale(1.035)", offset: .62 },
-    { transform: "scale(1)" },
-  ], { duration: 210, easing: "ease-out" });
-}
-
-const isSheet = name => name === "product" || name === "basket";
-let activeTransition = null;
-
-function stopTransition() {
-  if (!activeTransition) return null;
-  const { animations, outgoing, panel, backdrop, dimmer } = activeTransition;
-  // A second tap can reverse a sheet before it has settled.
-  const interrupted = panel ? {
-    y: new DOMMatrix(getComputedStyle(panel).transform).m42 / panel.offsetHeight,
-    opacity: Number(getComputedStyle(dimmer).opacity),
-  } : null;
-  activeTransition = null;
-  animations.forEach(animation => animation.cancel());
-  outgoing.remove();
-  dimmer?.remove();
-  panel?.classList.remove("sheet-front");
-  backdrop.classList.remove("sheet-back");
-  return interrupted;
-}
-
-function transition(previous, next, from, to, interrupted) {
-  if (reducedMotion.matches || from === to) return;
-  const modal = isSheet(from) || isSheet(to);
-  const closing = modal ? isSheet(from) : from === "category" && to === "catalog";
-  const [front, back] = closing ? [previous, next] : [next, previous];
-  previous.inert = true;
-  previous.setAttribute("aria-hidden", "true");
-  Object.assign(previous.style, { position: "absolute", inset: "0", zIndex: closing ? 2 : -1 });
-  app.append(previous);
-
-  const animations = [];
-  let dimmer;
-  if (modal) {
-    const start = interrupted?.y ?? (closing ? 0 : 1);
-    const end = closing ? 1 : 0;
-    const opacity = interrupted?.opacity ?? (1 - start);
-    const timing = {
-      duration: (closing ? 350 : 410) * Math.max(.35, Math.abs(end - start)),
-      easing: closing ? "cubic-bezier(.27,.12,.28,1)" : "cubic-bezier(.2,.8,.2,1)",
-      fill: "both",
-    };
-    const restingRadius = parseFloat(getComputedStyle(front.firstElementChild).borderTopLeftRadius);
-    const radius = y => Math.max(restingRadius, Math.min(28, y * 280));
-    const position = y => ({
-      transform: `translateY(${y * 100}%)`,
-      clipPath: `inset(0 round ${radius(y)}px ${radius(y)}px 0 0)`,
-    });
-    previous.style.removeProperty("z-index");
-    front.classList.add("sheet-front");
-    back.classList.add("sheet-back");
-    dimmer = createElement("div", "sheet-dimmer");
-    dimmer.setAttribute("aria-hidden", "true");
-    app.append(dimmer);
-    const target = closing ? 0 : 1;
-    animations.push(
-      front.animate([position(start), position(end)], timing),
-      dimmer.animate([
-        { opacity },
-        { offset: .55, opacity: opacity + (target - opacity) * (closing ? .30 : .80) },
-        { opacity: target },
-      ], timing),
-    );
-  } else {
-    const timing = { duration: 290, easing: "cubic-bezier(.22,.72,.16,1)",
-      direction: closing ? "reverse" : "normal", fill: "both" };
-    animations.push(
-      front.animate([{ transform: "translateX(100%)" }, { transform: "none" }], timing),
-      back.animate([{ transform: "none" }, { transform: "translateX(-22%)" }], timing),
-    );
-  }
-  activeTransition = { animations, outgoing: previous, panel: modal ? front : null, backdrop: back, dimmer };
-  animations[0].onfinish = () => {
-    if (activeTransition?.animations === animations) stopTransition();
-  };
-}
 
 function render(previousRoute = route) {
   const interrupted = stopTransition();
@@ -857,14 +676,14 @@ function render(previousRoute = route) {
     transition(previous, next, previousRoute.screen, route.screen, interrupted);
     scroller(previous).scrollTop = offset;
   }
-  if (celebrateCompletion && route.screen === "summary" && !reducedMotion.matches) celebrate(next);
+  if (celebrateCompletion && route.screen === "summary") celebrate(next);
   celebrateCompletion = false;
 }
 
 async function start() {
   const response = await fetch(DATA_URL);
-  database = await response.json();
-  productsById = new Map(flattenProducts().filter(isReadyProduct).map((product) => [normalizeId(product.id), product]));
+  if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
+  catalog = indexCatalog(await response.json());
   function showRoute() {
     const previousRoute = route;
     route = readRouteFromPage();

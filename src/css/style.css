@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Inter";
-  src: url("../fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  src: url("../fonts/Inter.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
@@ -101,10 +101,6 @@ button {
   display: none;
 }
 
-.screen--soft {
-  background: var(--white-200);
-}
-
 .top-chrome {
   position: sticky;
   top: 0;
@@ -113,7 +109,6 @@ button {
   padding: 0 12px 18px;
   background: linear-gradient(180deg, var(--white-100) 0%, var(--white-100) 72%, rgba(255, 255, 255, 0) 100%);
 }
-
 
 .status-bar {
   height: var(--status-bar-height);
@@ -459,7 +454,6 @@ button {
   overflow: hidden;
 }
 
-
 .product-layout {
   height: 100%;
   display: flex;
@@ -512,10 +506,6 @@ button {
   z-index: 1;
   scrollbar-width: none;
   box-shadow: 0 -8px 24px #0001;
-}
-
-.product-info::-webkit-scrollbar {
-  display: none;
 }
 
 .product-title {
@@ -618,19 +608,10 @@ button {
   font-weight: 700;
 }
 
-.bottom-action__hint {
-  display: none;
-  margin-top: 2px;
-  font-size: 11px;
-  line-height: 1.1;
-  font-weight: 600;
-}
-
 .basket-screen {
   padding: 0;
   background: #000000;
 }
-
 
 .basket-body {
   min-height: 100%;
