@@ -69,7 +69,12 @@ button {
   width: var(--phone-width);
   height: var(--phone-height);
   overflow: hidden;
-  border-radius: 59px;
+  --screen-radius: 59px;
+  border-radius: var(--screen-radius);
+  /* Clip composited sheets and the dimmer at the stationary display edge. */
+  clip-path: inset(0 round var(--screen-radius));
+  -webkit-mask-image: linear-gradient(white, white);
+  mask-image: linear-gradient(white, white);
   background: var(--white-100);
   position: relative;
 }
@@ -987,6 +992,13 @@ button {
 
 @supports (corner-shape: squircle) {
   .phone-frame, .phone-screen { corner-shape: superellipse(1.25); }
+  .phone-screen {
+    /* Keep the continuous corners in the mask itself, even on GPU layers. */
+    --display-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 844' preserveAspectRatio='none'%3E%3Cpath d='M59 0H331C371 0 390 19 390 59V785C390 825 371 844 331 844H59C19 844 0 825 0 785V59C0 19 19 0 59 0Z'/%3E%3C/svg%3E");
+    clip-path: border-box;
+    -webkit-mask: var(--display-mask) center / 100% 100% no-repeat;
+    mask: var(--display-mask) center / 100% 100% no-repeat;
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -1056,6 +1068,9 @@ button {
   }
 
   .phone-screen {
+    clip-path: none;
+    -webkit-mask-image: none;
+    mask-image: none;
     width: 100vw;
     height: 100vh;
     height: 100dvh;
