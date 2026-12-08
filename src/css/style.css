@@ -337,7 +337,7 @@ button {
   font-size: 11px;
   line-height: 1.15;
   font-weight: 500;
-  color: #838386;
+  color: var(--grey-400);
   padding: 0 2px;
 }
 
@@ -349,7 +349,10 @@ button {
   display: block;
   margin-top: 2px;
   white-space: normal;
-  color: #646467;
+}
+
+.product-card__separator {
+  color: #ededed;
 }
 
 /* Product controls */

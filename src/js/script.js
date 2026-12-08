@@ -168,13 +168,19 @@ function roundedNutritionValue(value) {
   return Math.round(parsed);
 }
 
-function nutritionFeedText(product) {
+function nutritionFeed(product) {
   // Interface B shows the key nutrition values in the feed to support quick comparison.
   const calories = roundedNutritionValue(product.calories);
   const proteins = roundedNutritionValue(product.proteins);
   const fats = roundedNutritionValue(product.fats);
   const carbs = roundedNutritionValue(product.carbs);
-  return `${calories} ккал · Б:${proteins} г · Ж:${fats} г · У:${carbs} г`;
+  const row = createElement("span", "product-card__nutrition", `${calories} ккал`);
+  for (const value of [`Б:${proteins} г`, `Ж:${fats} г`, `У:${carbs} г`]) {
+    const dot = createElement("span", "product-card__separator", " · ");
+    dot.setAttribute("aria-hidden", "true");
+    row.append(dot, value);
+  }
+  return row;
 }
 
 function createIcon(name, alt = "") {
@@ -280,7 +286,7 @@ function ProductCard(product) {
 
   if (isInterfaceB()) meta.classList.add("product-card__meta--b");
   if (product.amount) meta.append(createElement("span", "product-card__amount", product.amount));
-  if (isInterfaceB()) meta.append(createElement("span", "product-card__nutrition", nutritionFeedText(product)));
+  if (isInterfaceB()) meta.append(nutritionFeed(product));
 
   imageButton.append(imageBox, name, meta);
   imageButton.addEventListener("click", () => {
