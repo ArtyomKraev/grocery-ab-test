@@ -1,0 +1,3691 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Овощи и фрукты",
+      "subCategories": [
+        {
+          "id": 11,
+          "name": "Овощи, грибы и зелень",
+          "img": ".../img/subcategories/subcategory_11.jpg",
+          "types": [
+            {
+              "id": 111,
+              "name": "Помидоры",
+              "products": [
+                {
+                  "id": 1111,
+                  "name": "Красные томаты черри Эко-культура",
+                  "img": ".../img/products/product_1111.jpg",
+                  "amount": "250 г",
+                  "price": 189,
+                  "calories": 14,
+                  "proteins": "0.6 г",
+                  "fats": null,
+                  "carbs": "5.8 г",
+                  "contents": null
+                },
+                {
+                  "id": 1112,
+                  "name": "Томаты сливовидные красные, ЭКО-культура",
+                  "img": ".../img/products/product_1112.jpg",
+                  "amount": "600 г",
+                  "price": 229,
+                  "calories": 20,
+                  "proteins": "1.1 г",
+                  "fats": "0.20 г",
+                  "carbs": "3.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1113,
+                  "name": "Жёлтые томаты Рост, сливовидные",
+                  "img": ".../img/products/product_1113.jpg",
+                  "amount": "350 г",
+                  "price": 269,
+                  "calories": 20,
+                  "proteins": "1.1 г",
+                  "fats": "0.20 г",
+                  "carbs": "3.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1114,
+                  "name": "Томаты Шамкир",
+                  "img": ".../img/products/product_1114.jpg",
+                  "amount": "500 г",
+                  "price": 329,
+                  "calories": 21,
+                  "proteins": "1.2 г",
+                  "fats": "0.20 г",
+                  "carbs": "3.9 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 112,
+              "name": "Огурцы",
+              "products": [
+                {
+                  "id": 1121,
+                  "name": "Огурцы, короткоплодные, колючие",
+                  "img": ".../img/products/product_1121.jpg",
+                  "amount": "450 г",
+                  "price": 159,
+                  "calories": 10,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": "1.8 г",
+                  "contents": null
+                },
+                {
+                  "id": 1122,
+                  "name": "Огурцы Ботаника, короткоплодные, гладкие",
+                  "img": ".../img/products/product_1122.jpg",
+                  "amount": "420 г",
+                  "price": 179,
+                  "calories": 16,
+                  "proteins": "0.7 г",
+                  "fats": "0.1 г",
+                  "carbs": "3.6 г",
+                  "contents": null
+                },
+                {
+                  "id": 1123,
+                  "name": "Огурец Луховицкие овощи, 1 шт.",
+                  "img": ".../img/products/product_1123.jpg",
+                  "amount": "200–250 г",
+                  "price": 69,
+                  "calories": null,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": null
+                },
+                {
+                  "id": 1124,
+                  "name": "Огурцы, короткоплодные, люкс",
+                  "img": ".../img/products/product_1124.jpg",
+                  "amount": "450 г",
+                  "price": 159,
+                  "calories": 15,
+                  "proteins": "0.8 г",
+                  "fats": "0.1 г",
+                  "carbs": "3.0 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 113,
+              "name": "Салат",
+              "products": [
+                {
+                  "id": 1131,
+                  "name": "Микс салатов, рукола и радичио",
+                  "img": ".../img/products/product_1131.jpg",
+                  "amount": "75 г",
+                  "price": 139,
+                  "calories": 16,
+                  "proteins": "1.5 г",
+                  "fats": "0.2 г",
+                  "carbs": "2.0 г",
+                  "contents": null
+                },
+                {
+                  "id": 1132,
+                  "name": "Салат фриллис Выборжец",
+                  "img": ".../img/products/product_1132.jpg",
+                  "amount": "100 г",
+                  "price": 159,
+                  "calories": 15,
+                  "proteins": "1.5 г",
+                  "fats": "0.2 г",
+                  "carbs": "2.0 г",
+                  "contents": null
+                },
+                {
+                  "id": 1133,
+                  "name": "Микс салатов Аликанте Белая дача",
+                  "img": ".../img/products/product_1133.jpg",
+                  "amount": "130 г",
+                  "price": 169,
+                  "calories": 16,
+                  "proteins": "1.5 г",
+                  "fats": "0.2 г",
+                  "carbs": "2.0 г",
+                  "contents": null
+                },
+                {
+                  "id": 1134,
+                  "name": "Салатный микс Белая дача, Botanicum, шпинат и ростки золотого гороха",
+                  "img": ".../img/products/product_1134.jpg",
+                  "amount": "75 г",
+                  "price": 179,
+                  "calories": null,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": null
+                },
+                {
+                  "id": 1135,
+                  "name": "Салат кейл Белая дача, резаный, мытый",
+                  "img": ".../img/products/product_1135.jpg",
+                  "amount": "65 г",
+                  "price": 119,
+                  "calories": 16,
+                  "proteins": "1.5 г",
+                  "fats": "0.2 г",
+                  "carbs": "2.0 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 114,
+              "name": "Перец",
+              "products": [
+                {
+                  "id": 1141,
+                  "name": "Красный перец",
+                  "img": ".../img/products/product_1141.jpg",
+                  "amount": "500 г",
+                  "price": 199,
+                  "calories": 27,
+                  "proteins": "1.0 г",
+                  "fats": "0.30 г",
+                  "carbs": "6.0 г",
+                  "contents": null
+                },
+                {
+                  "id": 1142,
+                  "name": "Красный мини-перец чили, Таиланд",
+                  "img": ".../img/products/product_1142.jpg",
+                  "amount": "30 г",
+                  "price": 74,
+                  "calories": 324,
+                  "proteins": "10.6 г",
+                  "fats": "5.80 г",
+                  "carbs": "69.9 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 115,
+              "name": "Картофель",
+              "products": [
+                {
+                  "id": 1151,
+                  "name": "Белый картофель, отборный",
+                  "img": ".../img/products/product_1151.jpg",
+                  "amount": "2 кг",
+                  "price": 199,
+                  "calories": 69,
+                  "proteins": "1.7 г",
+                  "fats": "0.10 г",
+                  "carbs": "13.3 г",
+                  "contents": null
+                },
+                {
+                  "id": 1152,
+                  "name": "Красный картофель, в сетке",
+                  "img": ".../img/products/product_1152.jpg",
+                  "amount": "2 кг",
+                  "price": 189,
+                  "calories": 70,
+                  "proteins": "1.8 г",
+                  "fats": "0.10 г",
+                  "carbs": "14.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1153,
+                  "name": "Картофель Беби премиум, в лотке для запекания",
+                  "img": ".../img/products/product_1153.jpg",
+                  "amount": "500 г",
+                  "price": 149,
+                  "calories": 77,
+                  "proteins": "2.0 г",
+                  "fats": "0.40 г",
+                  "carbs": "16.3 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 116,
+              "name": "Грибы",
+              "products": [
+                {
+                  "id": 1161,
+                  "name": "Грибы эноки",
+                  "img": ".../img/products/product_1161.jpg",
+                  "amount": "100 г",
+                  "price": 159,
+                  "calories": 45,
+                  "proteins": "2.4 г",
+                  "fats": "0.7 г",
+                  "carbs": "8.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1162,
+                  "name": "Шампиньоны",
+                  "img": ".../img/products/product_1162.jpg",
+                  "amount": "250 г",
+                  "price": 129,
+                  "calories": 27,
+                  "proteins": "4.3 г",
+                  "fats": "1.0 г",
+                  "carbs": "0.1 г",
+                  "contents": null
+                },
+                {
+                  "id": 1163,
+                  "name": "Грибы шимиджи голд Артфрут",
+                  "img": ".../img/products/product_1163.jpg",
+                  "amount": "150 г",
+                  "price": 149,
+                  "calories": 43,
+                  "proteins": "3.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "5.0 г",
+                  "contents": null
+                },
+                {
+                  "id": 1164,
+                  "name": "Грибы эринги Артфрут",
+                  "img": ".../img/products/product_1164.jpg",
+                  "amount": "200 г",
+                  "price": 160,
+                  "calories": 43,
+                  "proteins": "3.3 г",
+                  "fats": "0.4 г",
+                  "carbs": "4.2 г",
+                  "contents": null
+                },
+                {
+                  "id": 1165,
+                  "name": "Шампиньоны, резаные",
+                  "img": ".../img/products/product_1165.jpg",
+                  "amount": "300 г",
+                  "price": 149,
+                  "calories": 27,
+                  "proteins": "2.5 г",
+                  "fats": "0.1 г",
+                  "carbs": "0.1 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 117,
+              "name": "Капуста",
+              "products": [
+                {
+                  "id": 1171,
+                  "name": "Белокочанная капуста, новый урожай",
+                  "img": ".../img/products/product_1171.jpg",
+                  "amount": "0,8–1 кг",
+                  "price": 99,
+                  "calories": 28,
+                  "proteins": "1.8 г",
+                  "fats": "0.2 г",
+                  "carbs": "4.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1172,
+                  "name": "Овощная смесь Белая дача, Коул Слоу, нарезанная",
+                  "img": ".../img/products/product_1172.jpg",
+                  "amount": "160 г",
+                  "price": 89,
+                  "calories": 32,
+                  "proteins": "1.1 г",
+                  "fats": "0.2 г",
+                  "carbs": "5.5 г",
+                  "contents": null
+                },
+                {
+                  "id": 1173,
+                  "name": "Брокколи и цветная капуста",
+                  "img": ".../img/products/product_1173.jpg",
+                  "amount": "300 г",
+                  "price": 219,
+                  "calories": 25,
+                  "proteins": "1.9 г",
+                  "fats": "0.3 г",
+                  "carbs": "3 г",
+                  "contents": null
+                },
+                {
+                  "id": 1174,
+                  "name": "Китайская капуста",
+                  "img": ".../img/products/product_1174.jpg",
+                  "amount": "1 шт.",
+                  "price": 209,
+                  "calories": 16,
+                  "proteins": "1.2 г",
+                  "fats": "0.2 г",
+                  "carbs": "2 г",
+                  "contents": null
+                },
+                {
+                  "id": 1175,
+                  "name": "Белокочанная капуста Белая дача, соломка",
+                  "img": ".../img/products/product_1175.jpg",
+                  "amount": "200 г",
+                  "price": 69,
+                  "calories": 28,
+                  "proteins": "1.8 г",
+                  "fats": "0.1 г",
+                  "carbs": "4.7 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 118,
+              "name": "Свёкла и морковь",
+              "products": [
+                {
+                  "id": 1181,
+                  "name": "Морковь",
+                  "img": ".../img/products/product_1181.jpg",
+                  "amount": "1 кг",
+                  "price": 99,
+                  "calories": 41,
+                  "proteins": "0.9 г",
+                  "fats": "0.2 г",
+                  "carbs": "6.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1182,
+                  "name": "Морковь, мытая, в пакете",
+                  "img": ".../img/products/product_1182.jpg",
+                  "amount": "1 кг",
+                  "price": 119,
+                  "calories": 43,
+                  "proteins": "1.6 г",
+                  "fats": "0.2 г",
+                  "carbs": "6.8 г",
+                  "contents": null
+                },
+                {
+                  "id": 1183,
+                  "name": "Морковь Белая дача, хрустящие палочки",
+                  "img": ".../img/products/product_1183.jpg",
+                  "amount": "80 г",
+                  "price": 69,
+                  "calories": 35,
+                  "proteins": "1.3 г",
+                  "fats": "0.1 г",
+                  "carbs": "6.9 г",
+                  "contents": null
+                },
+                {
+                  "id": 1184,
+                  "name": "Морковь Белая дача, сочная, соломка",
+                  "img": ".../img/products/product_1184.jpg",
+                  "amount": "200 г",
+                  "price": 99,
+                  "calories": 35,
+                  "proteins": "1.3 г",
+                  "fats": "0.1 г",
+                  "carbs": "6.9 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 119,
+              "name": "Лук и чеснок",
+              "products": [
+                {
+                  "id": 1191,
+                  "name": "Чеснок",
+                  "img": ".../img/products/product_1191.jpg",
+                  "amount": "3 шт.",
+                  "price": 79,
+                  "calories": 149,
+                  "proteins": "6.5 г",
+                  "fats": "0.5 г",
+                  "carbs": "29.9 г",
+                  "contents": null
+                },
+                {
+                  "id": 1192,
+                  "name": "Красный лук",
+                  "img": ".../img/products/product_1192.jpg",
+                  "amount": "500 г",
+                  "price": 89,
+                  "calories": 41,
+                  "proteins": "1.4 г",
+                  "fats": "0.2 г",
+                  "carbs": "8.2 г",
+                  "contents": null
+                },
+                {
+                  "id": 1193,
+                  "name": "Репчатый лук, отборный",
+                  "img": ".../img/products/product_1193.jpg",
+                  "amount": "500 г",
+                  "price": 79,
+                  "calories": 41,
+                  "proteins": "1.4 г",
+                  "fats": "0.2 г",
+                  "carbs": "8.2 г",
+                  "contents": null
+                },
+                {
+                  "id": 1194,
+                  "name": "Лук шалот",
+                  "img": ".../img/products/product_1194.jpg",
+                  "amount": "250 г",
+                  "price": 139,
+                  "calories": 72,
+                  "proteins": "2.5 г",
+                  "fats": "0.1 г",
+                  "carbs": "13.6 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": "11A",
+              "name": "Варёные и запечённые овощи",
+              "products": [
+                {
+                  "id": "11A1",
+                  "name": "Сладкая кукуруза, варёная, в початке, импорт, 2 шт.",
+                  "img": ".../img/products/product_11A1.jpg",
+                  "amount": "515 г",
+                  "price": 199,
+                  "calories": 96,
+                  "proteins": "3.4 г",
+                  "fats": "1.5 г",
+                  "carbs": "18.6 г",
+                  "contents": null
+                },
+                {
+                  "id": "11A2",
+                  "name": "Отварной картофель Fresh Food, в мундире, с паприкой",
+                  "img": ".../img/products/product_11A2.jpg",
+                  "amount": "500 г",
+                  "price": 159,
+                  "calories": 88.4,
+                  "proteins": "3 г",
+                  "fats": "2 г",
+                  "carbs": "14.6 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": "11B",
+              "name": "Замороженные смеси",
+              "products": [
+                {
+                  "id": "11B1",
+                  "name": "Брокколи Самокат, соцветия, заморозка",
+                  "img": ".../img/products/product_11B1.jpg",
+                  "amount": "400 г",
+                  "price": 209,
+                  "calories": 34,
+                  "proteins": "2.8 г",
+                  "fats": "0.4 г",
+                  "carbs": "6.6 г",
+                  "contents": null
+                },
+                {
+                  "id": "11B2",
+                  "name": "Картофель фри Самокат, заморозка",
+                  "img": ".../img/products/product_11B2.jpg",
+                  "amount": "400 г",
+                  "price": 235,
+                  "calories": 135,
+                  "proteins": "2.5 г",
+                  "fats": "3.5 г",
+                  "carbs": "21.5 г",
+                  "contents": null
+                },
+                {
+                  "id": "11B3",
+                  "name": "Из Сербии: Стручковая фасоль Самокат, заморозка",
+                  "img": ".../img/products/product_11B3.jpg",
+                  "amount": "350 г",
+                  "price": 169,
+                  "calories": 34,
+                  "proteins": "1.8 г",
+                  "fats": "0.2 г",
+                  "carbs": "7.7 г",
+                  "contents": null
+                },
+                {
+                  "id": "11B4",
+                  "name": "Овощной микс Бондюэль, Завтрак с кабачком, заморозка",
+                  "img": ".../img/products/product_11B4.jpg",
+                  "amount": "200 г",
+                  "price": 145,
+                  "calories": 31.5,
+                  "proteins": "0.5 г",
+                  "fats": "0.7 г",
+                  "carbs": "5.8 г",
+                  "contents": "Перец сладкий, кабачок, фасоль стручковая, лук репчатый быстрозамороженные"
+                },
+                {
+                  "id": "11B5",
+                  "name": "Овощная смесь Свой урожай, Мексиканская, заморозка",
+                  "img": ".../img/products/product_11B5.jpg",
+                  "amount": "400 г",
+                  "price": 169,
+                  "calories": 35.5,
+                  "proteins": "2 г",
+                  "fats": "0.2 г",
+                  "carbs": "6.5 г",
+                  "contents": "Перец сладкий резаный, морковь резаная, лук репчатый резаный, фасоль стручковая зелёная резаная, горошек зелёный, кукуруза"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Фрукты и ягоды",
+          "img": ".../img/subcategories/subcategory_12.jpg",
+          "types": [
+            {
+              "id": 121,
+              "name": "Авокадо",
+              "products": [
+                {
+                  "id": 1211,
+                  "name": "Авокадо хасс Самокат",
+                  "img": ".../img/products/product_1211.jpg",
+                  "amount": "165-180 г",
+                  "price": 179,
+                  "calories": 179,
+                  "proteins": "2.0 г",
+                  "fats": "14.70 г",
+                  "carbs": "8.5 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 122,
+              "name": "Бананы",
+              "products": [
+                {
+                  "id": 1221,
+                  "name": "Из Эквадора: Бананы",
+                  "img": ".../img/products/product_1221.jpg",
+                  "amount": "4 шт.",
+                  "price": 169,
+                  "calories": 95,
+                  "proteins": "1.5 г",
+                  "fats": "0.20 г",
+                  "carbs": "21.8 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 123,
+              "name": "Цитрусовые",
+              "products": [
+                {
+                  "id": 1231,
+                  "name": "Апельсины Сангвинелли",
+                  "img": ".../img/products/product_1231.jpg",
+                  "amount": "500 г",
+                  "price": 159,
+                  "calories": 38.6,
+                  "proteins": "0.8 г",
+                  "fats": "0.20 г",
+                  "carbs": "9.8 г",
+                  "contents": null
+                },
+                {
+                  "id": 1232,
+                  "name": "Грейпфрут, 1 шт.",
+                  "img": ".../img/products/product_1232.jpg",
+                  "amount": "300-500 г",
+                  "price": 119,
+                  "calories": 42,
+                  "proteins": "0.8 г",
+                  "fats": "0.10 г",
+                  "carbs": "10.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1234,
+                  "name": "Лайм",
+                  "img": ".../img/products/product_1234.jpg",
+                  "amount": "2 шт.",
+                  "price": 129,
+                  "calories": 30,
+                  "proteins": "0.7 г",
+                  "fats": "0.20 г",
+                  "carbs": "7.7 г",
+                  "contents": null
+                },
+                {
+                  "id": 1235,
+                  "name": "Апельсины, для сока",
+                  "img": ".../img/products/product_1235.jpg",
+                  "amount": "1 кг",
+                  "price": 149,
+                  "calories": 43,
+                  "proteins": "0.9 г",
+                  "fats": "0.20 г",
+                  "carbs": "8.1 г",
+                  "contents": null
+                },
+                {
+                  "id": 1235,
+                  "name": "Мандарины Марокко",
+                  "img": ".../img/products/product_1235.jpg",
+                  "amount": "500 г",
+                  "price": 139,
+                  "calories": 33,
+                  "proteins": "0.8 г",
+                  "fats": "0.20 г",
+                  "carbs": "7.5 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 124,
+              "name": "Виноград",
+              "products": [
+                {
+                  "id": 1241,
+                  "name": "Белый виноград Артфрут, без косточек",
+                  "img": ".../img/products/product_1241.jpg",
+                  "amount": "500 г",
+                  "price": 139,
+                  "calories": 33,
+                  "proteins": "0.8 г",
+                  "fats": "0.20 г",
+                  "carbs": "7.5 г",
+                  "contents": null
+                },
+                {
+                  "id": 1242,
+                  "name": "Чёрный виноград кишмиш",
+                  "img": ".../img/products/product_1242.jpg",
+                  "amount": "500 г",
+                  "price": 359,
+                  "calories": 70,
+                  "proteins": "0.6 г",
+                  "fats": "0.20 г",
+                  "carbs": "16.8 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 125,
+              "name": "Яблоки и груши",
+              "products": [
+                {
+                  "id": 1251,
+                  "name": "Яблоки Чёрный принц",
+                  "img": ".../img/products/product_1251.jpg",
+                  "amount": "500 г",
+                  "price": 179,
+                  "calories": 44.4,
+                  "proteins": "0.4 г",
+                  "fats": "0.40 г",
+                  "carbs": "9.8 г",
+                  "contents": null
+                },
+                {
+                  "id": 1252,
+                  "name": "Груши Конференция",
+                  "img": ".../img/products/product_1252.jpg",
+                  "amount": "500 г",
+                  "price": 229,
+                  "calories": 46.1,
+                  "proteins": "0.4 г",
+                  "fats": "0.50 г",
+                  "carbs": "10.2 г",
+                  "contents": null
+                },
+                {
+                  "id": 1253,
+                  "name": "Яблоки Роял гала",
+                  "img": ".../img/products/product_1253.jpg",
+                  "amount": "500 г",
+                  "price": 149,
+                  "calories": 44.4,
+                  "proteins": "0.4 г",
+                  "fats": "0.40 г",
+                  "carbs": "9.8 г",
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 126,
+              "name": "Замороженные фрукты и ягоды",
+              "products": [
+                {
+                  "id": 1261,
+                  "name": "Из Сербии: Вишня Самокат, без косточки, заморозка",
+                  "img": ".../img/products/product_1261.jpg",
+                  "amount": "300 г",
+                  "price": 349,
+                  "calories": 47.4,
+                  "proteins": "0.8 г",
+                  "fats": "0.20 г",
+                  "carbs": "10.6 г",
+                  "contents": null
+                },
+                {
+                  "id": 1262,
+                  "name": "Из Египта: Клубника Самокат, заморозка",
+                  "img": ".../img/products/product_1262.jpg",
+                  "amount": "300 г",
+                  "price": 155,
+                  "calories": 29,
+                  "proteins": "0.8 г",
+                  "fats": "0.40 г",
+                  "carbs": "5.5 г",
+                  "contents": null
+                },
+                {
+                  "id": 1263,
+                  "name": "Малина Franui, в белом и молочном шоколаде, заморозка",
+                  "img": ".../img/products/product_1263.jpg",
+                  "amount": "150 г",
+                  "price": 699,
+                  "calories": 358,
+                  "proteins": "4.7 г",
+                  "fats": "22.0 г",
+                  "carbs": "31.0 г",
+                  "contents": "Малина (40%); белый шоколад (30%) (сахар, какао-масло, сухое молоко, эмульгатор: соевый лецитин, натуральный ароматизатор ваниль); молочный шоколад (30%) (какао-масса, сахар, какао-масло, искусственный ароматизатор ваниль). Содержит молоко и сою. Могут содержать арахис, миндаль, грецкие орехи и фундук. Молочный шоколад: содержит какао минимум 36% и вещества молока минимум 14%"
+                },
+                {
+                  "id": 1264,
+                  "name": "Малина Smiljanic Komerc, заморозка",
+                  "img": ".../img/products/product_1264.jpg",
+                  "amount": "200 г",
+                  "price": 349,
+                  "calories": 29,
+                  "proteins": "1.2 г",
+                  "fats": "0.30 г",
+                  "carbs": "5.4 г",
+                  "contents": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Хлеб и выпечка",
+      "subCategories": [
+        {
+          "id": 21,
+          "name": "Хлеб",
+          "img": ".../img/subcategories/subcategory_21.jpg",
+          "types": [
+            {
+              "id": 211,
+              "name": "Батон и белый",
+              "products": [
+                {
+                  "id": 2111,
+                  "name": "Пшеничный хлеб Harry’s American Sandwich, для сэндвичей, нарезка",
+                  "img": ".../img/products/product_2111.jpg",
+                  "amount": "470 г",
+                  "price": 149,
+                  "calories": 278,
+                  "proteins": "8.0 г",
+                  "fats": "6.0 г",
+                  "carbs": "48.0 г",
+                  "contents": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар, масло рапсовое рафинированное дезодорированное (R) или масло подсолнечное рафинированное дезодорированное (S), улучшитель хлебопекарный (эмульгатор (моно- и диглицериды жирных кислот), мука пшеничная хлебопекарная, консервант пропионат кальция, мука соевая полножирная, антиокислитель кислота аскорбиновая, ферменты), соль, спирт пищевой, дрожжи хлебопекарные, клейковина пшеничная сухая"
+                },
+                {
+                  "id": 2112,
+                  "name": "Пшеничный хлеб Хлебный дом, тостовый, нарезка",
+                  "img": ".../img/products/product_2112.jpg",
+                  "amount": "350 г",
+                  "price": 85,
+                  "calories": 266,
+                  "proteins": "8.0 г",
+                  "fats": "3.5 г",
+                  "carbs": "49.5 г",
+                  "contents": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, дрожжи хлебопекарные, сахар, маргарин (рафинированные дезодорированные растительные масла в натуральном и модифицированном виде, вода), глютен пшеничный, молоко цельное сухое, соль (для производства под цифрой 2: соль, агент антислеживающий Е536), добавка комплексная пищевая (мука пшеничная хлебопекарная, мука пшеничная солодовая, антиокислитель кислота аскорбиновая E300, ферментные препараты микробного происхождения), стабилизатор ацетат кальция. Может содержать следы семян кунжута, сои"
+                },
+                {
+                  "id": 2113,
+                  "name": "Батон Каравай, Наше солнышко, половинка, в нарезке",
+                  "img": ".../img/products/product_2113.jpg",
+                  "amount": "195 г",
+                  "price": 69,
+                  "calories": 270,
+                  "proteins": "8.0 г",
+                  "fats": "3.0 г",
+                  "carbs": "53.0 г",
+                  "contents": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар, маргарин (рафинированные дезодорированные растительные масла, вода, эмульгаторы (Е472c, Е475, Е433), консерванты (сорбиновая кислота, бензоат натрия), краситель каротины, ароматизатор, регулятор кислотности лимонная кислота), соль, дрожжи хлебопекарные, антиокислитель аскорбиновая кислота. Продукт может содержать следы молока, яиц, сои, горчицы, кунжута и продукты их переработки"
+                }
+              ]
+            },
+            {
+              "id": 212,
+              "name": "Лаваш и лепёшки",
+              "products": [
+                {
+                  "id": 2121,
+                  "name": "Армянский лаваш Вкусно и просто, бездрожжевой",
+                  "img": ".../img/products/product_2121.jpg",
+                  "amount": "200 г",
+                  "price": 93,
+                  "calories": 350,
+                  "proteins": "10.0 г",
+                  "fats": "3.5 г",
+                  "carbs": "70.0 г",
+                  "contents": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло растительное, соль.\nПродукт может содержать молочные продукты"
+                },
+                {
+                  "id": 2122,
+                  "name": "Пшеничный лаваш Хлебный дом, круглый",
+                  "img": ".../img/products/product_2122.jpg",
+                  "amount": "120 г",
+                  "price": 69,
+                  "calories": 350,
+                  "proteins": "10.0 г",
+                  "fats": "3.5 г",
+                  "carbs": "70.0 г",
+                  "contents": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло подсолнечное нерафинированное, соль (соль, агент антислёживающий Е536), стабилизатор ацетат кальция"
+                }
+              ]
+            },
+            {
+              "id": 213,
+              "name": "Зерновой",
+              "products": [
+                {
+                  "id": 2131,
+                  "name": "Белково-полбяной хлеб Самокат, Многозерновой, нарезка",
+                  "img": ".../img/products/product_2131.jpg",
+                  "amount": "200 г",
+                  "price": 209,
+                  "calories": 280,
+                  "proteins": "13.0 г",
+                  "fats": "10.5 г",
+                  "carbs": "24.0 г",
+                  "contents": "Цельнозерновая мука полбяная, закваска (цельнозерновая мука полбяная, вода питьевая, молочнокислые бактерии), вода питьевая, ядро подсолнечника сырое, мука из бобов люпина продовольственная, мука льняная, семена льна масличного, ядра семян тыквы, мука из топинамбура, соль пищевая, отруби полбяные, экстракт бересты бетулиносодержащий. Может содержать следы: яичных продуктов, орехи, кунжут, молочные продукты"
+                },
+                {
+                  "id": 2132,
+                  "name": "Зерновой хлеб Sback, Три злака, с семенами льна, нарезка",
+                  "img": ".../img/products/product_2132.jpg",
+                  "amount": "350 г",
+                  "price": 125,
+                  "calories": 182,
+                  "proteins": "6.1 г",
+                  "fats": "2.7 г",
+                  "carbs": "33.3 г",
+                  "contents": "Вода, мука ржаная обдирная, зерно ржи плющеное, ячменные хлопья, овсяные хлопья, семена льна, соль, дрожжи"
+                },
+                {
+                  "id": 2133,
+                  "name": "Хлеб Mr. Djemius Zero, 21% протеина, без сахара, низкоуглеводный",
+                  "img": ".../img/products/product_2133.jpg",
+                  "amount": "410 г",
+                  "price": 379,
+                  "calories": 192,
+                  "proteins": "21.4 г",
+                  "fats": "6.6 г",
+                  "carbs": "11.4 г",
+                  "contents": "Белок пшеничный (глютен), белок соевый, белок люпиновый, мука соевая, семена льна, семена подсолнечника, мука пшеничная цельнозерновая, отруби пшеничные, яблочные волокна, семена белого кунжута, соль пищевая, мука из ячменного солода, лецитин соевый, регулятор кислотности диацетат натрия, дрожжи сухие, консервант пропионат кальция, вода питьевая, разрыхлитель (регулятор кислотности Е450(i), разрыхлитель Е500(i)), улучшитель хлебопекарный свежесть (мука овсяная (носитель), комплекс ферментных препаратов (амилазы, фосфолипазы)), мука ржаная, масло подсолнечное дезодорированное, закваска ржаная. Может содержать следы: арахиса, горчицы, сельдерея, кунжута, сои, злаков, орехов, молока, яиц, рыбы и продуктов их переработки. Противопоказания: индивидуальная непереносимость ингредиентов продукта"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Молоко, яйца и сыр",
+      "subCategories": [
+        {
+          "id": 31,
+          "name": "Молочное и яйца",
+          "img": ".../img/subcategories/subcategory_31.jpg",
+          "types": [
+            {
+              "id": 311,
+              "name": "Молоко",
+              "products": [
+                {
+                  "id": 3111,
+                  "name": "Молоко Самокат, 2,5%, пастеризованное",
+                  "img": ".../img/products/product_3111.jpg",
+                  "amount": "950 мл",
+                  "price": 97,
+                  "calories": 53,
+                  "proteins": "3.0 г",
+                  "fats": "2.5 г",
+                  "carbs": "4.7 г",
+                  "contents": "Молоко нормализованное"
+                },
+                {
+                  "id": 3112,
+                  "name": "Молоко Neo High Protein, 0,5%, безлактозное, ультрапастеризованное",
+                  "img": ".../img/products/product_3112.jpg",
+                  "amount": "950 г",
+                  "price": 209,
+                  "calories": 45,
+                  "proteins": "5.3 г",
+                  "fats": "0.5 г",
+                  "carbs": "4.8 г",
+                  "contents": "Молоко нормализованное"
+                },
+                {
+                  "id": 3113,
+                  "name": "Молочный напиток Parmalat Protein, 1,8%, безлактозный, с коллагеном, ультрапастеризованный",
+                  "img": ".../img/products/product_3113.jpg",
+                  "amount": "1 л",
+                  "price": 293,
+                  "calories": 55,
+                  "proteins": "5.0 г",
+                  "fats": "1.8 г",
+                  "carbs": "4.6 г",
+                  "contents": "Нормализованное молоко, коллаген гидролизованный"
+                },
+                {
+                  "id": 3114,
+                  "name": "Молоко Самокат, 3,2%, пастеризованное",
+                  "img": ".../img/products/product_3114.jpg",
+                  "amount": "950 мл",
+                  "price": 109,
+                  "calories": 60,
+                  "proteins": "3.0 г",
+                  "fats": "3.2 г",
+                  "carbs": "4.7 г",
+                  "contents": "Молоко нормализованное"
+                }
+              ]
+            },
+            {
+              "id": 312,
+              "name": "Яйца",
+              "products": [
+                {
+                  "id": 3121,
+                  "name": "Куриное яйцо Самокат, СО, с ярким желтком, коричневое",
+                  "img": ".../img/products/product_3121.jpg",
+                  "amount": "10 шт.",
+                  "price": 159,
+                  "calories": 150,
+                  "proteins": "13.0 г",
+                  "fats": "11.0 г",
+                  "carbs": null,
+                  "contents": null
+                },
+                {
+                  "id": 3122,
+                  "name": "Куриное яйцо Самокат, с йодом и селеном, С1, коричневое",
+                  "img": ".../img/products/product_3122.jpg",
+                  "amount": "10 шт.",
+                  "price": 139,
+                  "calories": 123,
+                  "proteins": "12.0 г",
+                  "fats": "8.0 г",
+                  "carbs": null,
+                  "contents": null
+                },
+                {
+                  "id": 3123,
+                  "name": "Яичный белок Grovo, пастеризованный, охлаждённый",
+                  "img": ".../img/products/product_3123.jpg",
+                  "amount": "500 г",
+                  "price": 229,
+                  "calories": 52,
+                  "proteins": "13.0 г",
+                  "fats": null,
+                  "carbs": null,
+                  "contents": null
+                }
+              ]
+            },
+            {
+              "id": 313,
+              "name": "Творог",
+              "products": [
+                {
+                  "id": 3131,
+                  "name": "Творог Самокат пластовой, обезжиренный",
+                  "img": ".../img/products/product_3131.jpg",
+                  "amount": "250 г",
+                  "price": 145,
+                  "calories": 101,
+                  "proteins": "18.0 г",
+                  "fats": "1.8 г",
+                  "carbs": "3.3 г",
+                  "contents": "Молоко обезжиренное, молоко цельное, закваска"
+                },
+                {
+                  "id": 3132,
+                  "name": "Творог Laime, обезжиренный",
+                  "img": ".../img/products/product_3132.jpg",
+                  "amount": "300 г",
+                  "price": 105,
+                  "calories": 81,
+                  "proteins": "16.0 г",
+                  "fats": "0.5 г",
+                  "carbs": "3.2 г",
+                  "contents": "Молоко обезжиренное пастеризованное, закваска молочнокислых микроорганизмов."
+                },
+                {
+                  "id": 3133,
+                  "name": "Творог Свежее завтра, 5%",
+                  "img": ".../img/products/product_3133.jpg",
+                  "amount": "400 г",
+                  "price": 205,
+                  "calories": 121,
+                  "proteins": "16.0 г",
+                  "fats": "5.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Молоко нормализованное, закваска"
+                },
+                {
+                  "id": 3134,
+                  "name": "Зерно творожное Простоквашино в сливках 5%",
+                  "img": ".../img/products/product_3134.jpg",
+                  "amount": "130 г",
+                  "price": 95,
+                  "calories": 91,
+                  "proteins": "9.0 г",
+                  "fats": "5.0 г",
+                  "carbs": "2.6 г",
+                  "contents": "Обезжиренное молоко, закваска молочнокислых культур, уплотнитель: хлорид кальция; ферментный препарат, сливки, соль, консервант: сорбат калия"
+                },
+                {
+                  "id": 3135,
+                  "name": "Творожный продукт Exponenta, обезжиренный, вишня",
+                  "img": ".../img/products/product_3135.jpg",
+                  "amount": "250 г",
+                  "price": 169,
+                  "calories": 70,
+                  "proteins": "16.0 г",
+                  "fats": null,
+                  "carbs": "1.5 г",
+                  "contents": "Молоко обезжиренное, молокосвёртывающий ферментный препарат животного происхождения — сычужный фермент, закваска молочнокислых микроорганизмов, бифидобактерии BB-12, натуральный ароматизатор Вишня, подсластитель — сукралоза"
+                },
+                {
+                  "id": 3136,
+                  "name": "Творог Ростагроэкспорт Ты+Protein, 1,7%, с малиной",
+                  "img": ".../img/products/product_3136.jpg",
+                  "amount": "130 г",
+                  "price": 89,
+                  "calories": 91.8,
+                  "proteins": "8.8 г",
+                  "fats": "1.8 г",
+                  "carbs": "10.1 г",
+                  "contents": "Творог (молоко нормализованное пастеризованное, концентрат сывороточного белка, закваска молочнокислых микроорганизмов), наполнитель Малина (сахар, вода питьевая, пюре малины, загустители: E1442, пектины; ароматизатор, регуляторы кислотности: лимонная кислота, цитрат натрия 3-замещённый; краситель: кармины)"
+                },
+                {
+                  "id": 3137,
+                  "name": "Творог Fitness time, 5%, низколактозный, протеиновый",
+                  "img": ".../img/products/product_3137.jpg",
+                  "amount": "200 г",
+                  "price": 110,
+                  "calories": 117,
+                  "proteins": "15.0 г",
+                  "fats": "5.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Молоко нормализованное, молочный белок, закваска молочнокислых микроорганизмов"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "name": "Йогурты и десерты",
+          "img": ".../img/subcategories/subcategory_32.jpg",
+          "types": [
+            {
+              "id": 321,
+              "name": "Густой йогурт и творожки",
+              "products": [
+                {
+                  "id": 3211,
+                  "name": "Греческий йогурт Простоквашино, 2%",
+                  "img": ".../img/products/product_3211.jpg",
+                  "amount": "235 г",
+                  "price": 95,
+                  "calories": 64,
+                  "proteins": "8.7 г",
+                  "fats": "2.0 г",
+                  "carbs": "2.8 г",
+                  "contents": "Нормализованное молоко, нормализованные сливки, закваска. Может содержать следы глютена"
+                },
+                {
+                  "id": 3212,
+                  "name": "Греческий йогурт Простоквашино, 2%",
+                  "img": ".../img/products/product_3212.jpg",
+                  "amount": "135 г",
+                  "price": 64,
+                  "calories": 63,
+                  "proteins": "8.7 г",
+                  "fats": "2.0 г",
+                  "carbs": "2.5 г",
+                  "contents": "Нормализованное молоко, нормализованные сливки, закваска"
+                },
+                {
+                  "id": 3213,
+                  "name": "Кисломолочный продукт Exponenta High-Pro, обезжиренный, без сахара, капучино и карамель",
+                  "img": ".../img/products/product_3213.jpg",
+                  "amount": "160 г",
+                  "price": 145,
+                  "calories": 62,
+                  "proteins": "12.5 г",
+                  "fats": "0.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Концентрат сывороточных белков, обезжиренное молоко пастеризованное, натуральные ароматизаторы — Капучино, Карамель, подсластитель — сукралоза, закваска на основе молочнокислых термофильных микроорганизмов"
+                },
+                {
+                  "id": 3214,
+                  "name": "Творожный десерт Epica Flavorite, 8,9%, кокос и миндаль",
+                  "img": ".../img/products/product_3214.jpg",
+                  "amount": "130 г",
+                  "price": 75,
+                  "calories": 160,
+                  "proteins": "5.9 г",
+                  "fats": "8.9 г",
+                  "carbs": "14.0 г",
+                  "contents": "Творог обезжиренный, наполнитель Кокос-миндаль (вода, сахар, миндаль обжаренный дроблёный, пудра кокосовая, крахмал кукурузный, концентрированный сок из лимона, ароматизаторы натуральные), сливки. Может содержать следы: глютена, яиц, сои, арахиса и других орехов"
+                },
+                {
+                  "id": 3215,
+                  "name": "Кисломолочный продукт Exponenta High-Pro, обезжиренный, без сахара, вишня и пломбир",
+                  "img": ".../img/products/product_3215.jpg",
+                  "amount": "160 г",
+                  "price": 149,
+                  "calories": 61.9,
+                  "proteins": "12.5 г",
+                  "fats": null,
+                  "carbs": "3.0 г",
+                  "contents": "Концентрат сывороточных белков, обезжиренное молоко пастеризованное, натуральные ароматизаторы: Вишня, Пломбир; подсластитель сукралоза, закваска на основе молочнокислых термофильных микроорганизмов"
+                },
+                {
+                  "id": 3216,
+                  "name": "Творожок Простоквашино, 3,6%, с клубникой и земляникой",
+                  "img": ".../img/products/product_3216.jpg",
+                  "amount": "110 г",
+                  "price": 40,
+                  "calories": 110,
+                  "proteins": "6.6 г",
+                  "fats": "3.6 г",
+                  "carbs": "12.9 г",
+                  "contents": "Творог обезжиренный, нормализованные сливки, наполнитель (сахар, вода, клубника, кукурузный крахмал, пюре земляники, натуральный ароматизатор, сок лимона, краситель кармины), сахар. Может содержать следы соевого лецитина, глютена, орехов, яйца куриного"
+                }
+              ]
+            },
+            {
+              "id": 322,
+              "name": "Коктейли и напитки",
+              "products": [
+                {
+                  "id": 3221,
+                  "name": "Протеиновый молочный коктейль Hyper, 0,4%, без сахара, без лактозы, кофе латте",
+                  "img": ".../img/products/product_3221.jpg",
+                  "amount": "250 г",
+                  "price": 189,
+                  "calories": 55,
+                  "proteins": "8.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "5.1 г",
+                  "contents": "Молоко обезжиренное, белок молочный, экстракт кофе, загуститель каррагинан, сливки, ароматизатор, какао-порошок, ферментный препарат микробного происхождения — лактаза, регуляторы кислотности (гидроксид калия, карбонаты натрия), красители (сахарный колер IV, каротины), кофеин, подсластители (ацесульфам, сукралоза), соль, эмульгатор (E900). Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 3222,
+                  "name": "Протеиновый молочный коктейль Hyper, 0,4%, без сахара, без лактозы, банан",
+                  "img": ".../img/products/product_3222.jpg",
+                  "amount": "250 г",
+                  "price": 189,
+                  "calories": 55,
+                  "proteins": "8.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "5.2 г",
+                  "contents": "Молоко обезжиренное, белок молочный, загуститель каррагинан, банан, сливки, ароматизатор натуральный, ферментный препарат микробного происхождения лактаза, какао-порошок, мальтодекстрин, регулятор кислотности гидроксид калия, подсластители (ацесульфам, сукралоза), краситель каротины, эмульгатор (E900). Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 3223,
+                  "name": "Протеиновый молочный коктейль Bombbar, 0,2%, ванильное мороженое",
+                  "img": ".../img/products/product_3223.jpg",
+                  "amount": "350 мл",
+                  "price": 205,
+                  "calories": 46.5,
+                  "proteins": "6.9 г",
+                  "fats": "0.2 г",
+                  "carbs": "3.6 г",
+                  "contents": "Концентрат молочного белка, восстановленное молоко (вода, молоко сухое обезжиренное), наполнитель (полидекстроза), инулин (пищевые волокна из цикория), ароматизатор натуральный, регулятор кислотности (цитрат натрия 3-замещённый), стабилизатор (полифосфат натрия), подсластитель (сукралоза), загуститель (каррагинан). Содержит подсластитель. Содержит сахара природного (естественного) происхождения"
+                },
+                {
+                  "id": 3224,
+                  "name": "Молочный коктейль Neo High Protein, шоколад",
+                  "img": ".../img/products/product_3224.jpg",
+                  "amount": "260 г",
+                  "price": 169,
+                  "calories": 70.8,
+                  "proteins": "11.6 г",
+                  "fats": "0.3 г",
+                  "carbs": "5.3 г",
+                  "contents": "Продукт переработки молока высокобелковый обезжиренный, концентрат молочного белка, какао-порошок, шоколад тёмный в порошке, стабилизаторы (камедь целлюлозы, каррагинан), подсластители (цикламовой кислоты натриевая соль, сахарин (натриевая соль), сукралоза)"
+                },
+                {
+                  "id": 3225,
+                  "name": "Молочный коктейль Neo High Protein, карамель и латте",
+                  "img": ".../img/products/product_3225.jpg",
+                  "amount": "260 г",
+                  "price": 149,
+                  "calories": 51.5,
+                  "proteins": "7.7 г",
+                  "fats": "0.1 г",
+                  "carbs": "5.0 г",
+                  "contents": "Продукт переработки молока высокобелковый обезжиренный, молоко обезжиренное, стабилизаторы (камедь целлюлозы, каррагинан), краситель Сахарный колер III, ароматизаторы, подсластители (цикламовой кислоты натриевая соль, сахарин (натриевая соль), сукралоза)"
+                },
+                {
+                  "id": 3226,
+                  "name": "Молочный коктейль Shock Milk, высокобелковый, ультрапастеризованный, кофе",
+                  "img": ".../img/products/product_3226.jpg",
+                  "amount": "480 мл",
+                  "price": 199,
+                  "calories": 52,
+                  "proteins": "8.1 г",
+                  "fats": null,
+                  "carbs": "4.7 г",
+                  "contents": "Молоко обезжиренное, концентрат молочного белка, концентрат сывороточного белка, комплексная пищевая добавка (молоко сухое обезжиренное, загуститель: каррагинан (стандартизированный декстрозой), ароматизатор натуральный, ароматизатор пищевой Кофе, комплексная пищевая добавка (стабилизаторы: динатрий фосфат, пирофосфат натрия); регулятор кислотности: триполифосфат натрия; стабилизатор: полифосфат натрия), соль поваренная пищевая, сукралоза (подсластитель). Противопоказано при индивидуальной непереносимости молочных белков. При чрезмерном употреблении могут оказывать слабительное действие. Содержит сахара естественного происхождения. Перед применением рекомендуется встряхнуть"
+                }
+              ]
+            },
+            {
+              "id": 323,
+              "name": "Десерты",
+              "products": [
+                {
+                  "id": 3231,
+                  "name": "Желе Ростагроэкспорт, без сахара, вишня",
+                  "img": ".../img/products/product_3231.jpg",
+                  "amount": "125 г",
+                  "price": 49,
+                  "calories": 7,
+                  "proteins": "1.7 г",
+                  "fats": null,
+                  "carbs": "1.5 г",
+                  "contents": "Вода питьевая, желатин пищевой, регулятор кислотности лимонная кислота, консервант сорбат калия, подсластители: ацесульфам калия, аспартам; ароматизатор натуральный Вишня, краситель кармин. Содержит источник фенилаланина и подсластители"
+                },
+                {
+                  "id": 3232,
+                  "name": "Желе Самокат, кола",
+                  "img": ".../img/products/product_3232.jpg",
+                  "amount": "125 г",
+                  "price": 46,
+                  "calories": 87,
+                  "proteins": "1.7 г",
+                  "fats": null,
+                  "carbs": "20.0 г",
+                  "contents": "Вода питьевая, сахар, желатин пищевой, регулятор кислотности: лимонная кислота, консервант сорбат калия, ароматизатор натуральный Кола, краситель сахарный колер IV. Содержит диоксид серы и сульфиты"
+                },
+                {
+                  "id": 3233,
+                  "name": "Кокосовый десерт Самокат, без сахара, с семенами чиа и манго",
+                  "img": ".../img/products/product_3233.jpg",
+                  "amount": "110 г",
+                  "price": 209,
+                  "calories": 86.9,
+                  "proteins": "2.4 г",
+                  "fats": "5.0 г",
+                  "carbs": "9.1 г",
+                  "contents": "Кокосовое молоко — растительный продукт на основе мякоти кокосового ореха (мякоть кокосового ореха, вода, стабилизаторы (ксантановая камедь, гуаровая камедь)), вода, семена чиа, манго (пюре, кусочки), подсластитель эритрит, загуститель ксантановая камедь, подсластители (сукралоза, стевия), ароматизаторы (Кокос, Ваниль), консерванты (сорбат калия, бензоат натрия). Продукт может содержать следы пшеничной клейковины, лактозы, переработки куриных яиц, арахиса, орехов, сои"
+                },
+                {
+                  "id": 3234,
+                  "name": "Бисквитное пирожное Kinder, Молочный ломтик",
+                  "img": ".../img/products/product_3234.jpg",
+                  "amount": "28 г",
+                  "price": 79,
+                  "calories": 422,
+                  "proteins": "7.9 г",
+                  "fats": "27.9 г",
+                  "carbs": "34.0 г",
+                  "contents": "Пастеризованное молоко, растительный жир, сахар, пшеничная мука, сухое обезжиренное молоко, мёд, молочный жир, яичный порошок, обезжиренный какао-порошок, очищенные отруби, разрыхлители: дигидропирофосфат натрия, гидрокарбонат натрия, карбонат аммония, эмульгатор: моно- и диглицериды жирных кислот, ароматизаторы, соль"
+                },
+                {
+                  "id": 3235,
+                  "name": "Молочный пудинг Hyper High Protein, с карамелью",
+                  "img": ".../img/products/product_3235.jpg",
+                  "amount": "200 г",
+                  "price": 155,
+                  "calories": 80,
+                  "proteins": "10.0 г",
+                  "fats": "1.5 г",
+                  "carbs": "6.4 г",
+                  "contents": "Молоко обезжиренное, белок молочный, сливки, загустители: E1442, каррагинан, E466; концентрат сафлора, ароматизаторы натуральные, регуляторы кислотности: трифосфаты, пирофосфаты, гидроксид калия; ферментный препарат микробного происхождения лактаза1, подсластители: ацесульфам калия, сукралоза; красители: сахарный колер IV, каротины; какао-порошок, антиокислитель аскорбиновая кислота, соль. Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 3236,
+                  "name": "Суфле High Protein в молочном бельгийском шоколаде",
+                  "img": ".../img/products/product_3236.jpg",
+                  "amount": "50 г",
+                  "price": 169,
+                  "calories": 520,
+                  "proteins": "10.0 г",
+                  "fats": "26 г",
+                  "carbs": "62.0 г",
+                  "contents": "Суфле: патока крахмальная карамельная, масло сливочное, молоко цельное сгущённое с сахаром (молоко цельное, молоко обезжиренное, сахар (сахароза)), сахар, молочный белок, сухой яичный белок, желирующий агент агар, соль, регулятор кислотности лимонная кислота, экстракт ванили натуральный. Молочный шоколад без сахара: какао масло, подсластитель гидрогенизированная изомальтулоза, какао тёртое, молоко сухое цельное, сыворотка молочная, эмульгатор соевый лецитин, ароматизатор соевый лецитин, ароматизатор натуральный Ваниль"
+                },
+                {
+                  "id": 3237,
+                  "name": "Клубничный десерт 0 калорий, с коллагеном",
+                  "img": ".../img/products/product_3237.jpg",
+                  "amount": "120 г",
+                  "price": 229,
+                  "calories": 106.6,
+                  "proteins": "2.5 г",
+                  "fats": "6.1 г",
+                  "carbs": "6.3 г",
+                  "contents": "Сметана (сливки нормализованные, закваска молочнокислых микроорганизмов), вода питьевая, сыр творожный (сливки нормализованные пастеризованные, закваска мезофильных молочнокислых культур, ферментный препарат микробного происхождения протеаза, загуститель крахмал кукурузный, соль, стабилизаторы: ксантановая камедь, гуаровая камедь), пищевые волокна кукурузные, клубника быстрозамороженная (кусочки, пюре), крем сливочный ультрапастеризованный (сливки нормализованные, стабилизатор каррагинан), подсластитель: эритрит, желток яичный жидкий охлаждённый пастеризованный, коллаген гидролизованный морской, желатин пищевой, консерванты: сорбиновая кислота, бензоат натрия, ароматизатор: Клубника, подсластители: сукралоза (трихлоргалактосахароза), стевиолгликозиды"
+                },
+                {
+                  "id": 3238,
+                  "name": "Суфле Чизкейк 0 калорий, со вкусом лаванды",
+                  "img": ".../img/products/product_3238.jpg",
+                  "amount": "115 г",
+                  "price": 225,
+                  "calories": 178,
+                  "proteins": "4.5 г",
+                  "fats": "12.8 г",
+                  "carbs": "11.1 г",
+                  "contents": "Сметана с м.д.ж. 15% (сливки нормализованные, закваска), сыр творожный с м.д.ж. 65% (сливки, молоко цельное, соль пищевая, стабилизаторы: камедь рожкового дерева, гуаровая камедь, мезофильные заквасочные микроорганизмы, ферментный препарат микробного происхождения молокосвёртывающий (протеаза)), сливки с м.д.ж. 33% (сливки нормализованные), пищевые волокна кукурузные, вода питьевая, подсластитель: эритрит, желток яичный жидкий охлаждённый пастеризованный, белок яичный жидкий охлаждённый пастеризованный, черника быстрозамороженная (кусочки, пюре), клубника быстрозамороженная (кусочки, пюре), желатин пищевой, консерванты: сорбиновая кислота, бензоат натрия, ароматизаторы: ванилин, лаванда, творожный крем, подсластители: сукралоза, стевиолгликозид (E960), загуститель: ксантановая камедь"
+                },
+                {
+                  "id": 3239,
+                  "name": "Пирожное чизкейк 0 калорий, с пряником, без сахара",
+                  "img": ".../img/products/product_3239.jpg",
+                  "amount": "110 г",
+                  "price": 229,
+                  "calories": 255.5,
+                  "proteins": "5.6 г",
+                  "fats": "18.2 г",
+                  "carbs": "17.3 г",
+                  "contents": "Сыр творожный с м.д.ж. 65% (сливки, молоко цельное, соль пищевая, стабилизаторы (камедь рожкового дерева, гуаровая камедь), мезофильные заквасочные микроорганизмы, ферментный препарат микробного происхождения молокосвёртывающий (протеаза)), соль пищевая, пищевые волокна кукурузные, вода питьевая, сироп из топинамбура (клубни топинамбура, вода), сливки с м.д.ж. 33% (сливки нормализованные), подсластитель эритрит, желатин, ароматизатор (Экстракт ванили), мука пшеничная хлебопекарная высшего сорта, масло сливочное с м.д.ж. 82,5% (пастеризованные сливки), яичный желток, мёд, сухое молоко с м.д.ж. 1,5%, разрыхлитель гидрокарбонат натрия, пищевая сода, рисовая мука, казеин, агент желирующий пектин, подсластитель стевиолгликозид (E960), загуститель ксантановая камедь, цедра лимона, корица, мускатный орех. Может содержать следы арахиса, сои"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "name": "Сыр",
+          "img": ".../img/subcategories/subcategory_33.jpg",
+          "types": [
+            {
+              "id": 331,
+              "name": "Моцарелла и рикотта",
+              "products": [
+                {
+                  "id": 3311,
+                  "name": "Мини-моцарелла Самокат, мягкая",
+                  "img": ".../img/products/product_3311.jpg",
+                  "amount": "120 г",
+                  "price": 155,
+                  "calories": 250,
+                  "proteins": "16.0 г",
+                  "fats": "20.0 г",
+                  "carbs": "1.5 г",
+                  "contents": "молоко нормализованное пастеризованное, закваска термофильных микроорганизмов прямого внесения, морская соль, молокосвёртывающий ферментный препарат животного происхождения, рассол: вода питьевая, соль морская"
+                },
+                {
+                  "id": 3312,
+                  "name": "Сыр Viola ProFit Mozzarella, полутвёрдый",
+                  "img": ".../img/products/product_3312.jpg",
+                  "amount": "50 г",
+                  "price": 95,
+                  "calories": 286,
+                  "proteins": "23.0 г",
+                  "fats": "21.6 г",
+                  "carbs": null,
+                  "contents": "молоко нормализованное пастеризованное, соль, уплотнитель (хлорид кальция), закваска мезофильных и термофильных молочнокислых микроорганизмов, ферментный препарат животного происхождения"
+                },
+                {
+                  "id": 3313,
+                  "name": "Рикотта Самокат, мягкая",
+                  "img": ".../img/products/product_3313.jpg",
+                  "amount": "250 г",
+                  "price": 149,
+                  "calories": 180,
+                  "proteins": "8.5 г",
+                  "fats": "16.0 г",
+                  "carbs": "0.5 г",
+                  "contents": "молочная сыворотка, сливки пастеризованные, соль пищевая, регулятор кислотности лимонная кислота"
+                },
+                {
+                  "id": 3314,
+                  "name": "Мини-моцарелла Galbani, мягкая, 20 шариков, 45%",
+                  "img": ".../img/products/product_3314.jpg",
+                  "amount": "150 г",
+                  "price": 215,
+                  "calories": 242,
+                  "proteins": "18.0 г",
+                  "fats": "18.0 г",
+                  "carbs": "2.0 г",
+                  "contents": "нормализованное молоко, регулятор кислотности лимонная кислота, молокосвёртывающий ферментный препарат микробного происхождения, рассол: вода питьевая, пищевая соль"
+                }
+              ]
+            },
+            {
+              "id": 332,
+              "name": "Фета, сулугуни и прочее",
+              "products": [
+                {
+                  "id": 3321,
+                  "name": "Сыр Сербская брынза Mlekara Sabac, мягкий, с сывороткой, 40%",
+                  "img": ".../img/products/product_3321.jpg",
+                  "amount": "200 г",
+                  "price": 329,
+                  "calories": 175,
+                  "proteins": "13.0 г",
+                  "fats": "12.5 г",
+                  "carbs": "3.0 г",
+                  "contents": "пастеризованное молоко, соль поваренная пищевая, закваска термофильных культур, молокосвёртывающий ферментный препарат микробного происхождения, молочная сыворотка"
+                },
+                {
+                  "id": 3322,
+                  "name": "Рассольный продукт Сиртаки Original, для греческого салата, 55%",
+                  "img": ".../img/products/product_3322.jpg",
+                  "amount": "200 г",
+                  "price": 189,
+                  "calories": 230,
+                  "proteins": "7.0 г",
+                  "fats": "22.0 г",
+                  "carbs": "2.0 г",
+                  "contents": "пастеризованное обезжиренное молоко, растительный жир, сухое обезжиренное молоко, концентрат молочного белка, соль пищевая, регулятор кислотности глюконо-дельта-лактон, эмульгатор (E481), загуститель (E1442), желатин, стабилизатор (гуаровая камедь), молокосвёртывающий фермент микробного происхождения"
+                },
+                {
+                  "id": 3323,
+                  "name": "Брынза Président, мягкая, 45%",
+                  "img": ".../img/products/product_3323.jpg",
+                  "amount": "250 г",
+                  "price": 379,
+                  "calories": 213,
+                  "proteins": "12.0 г",
+                  "fats": "16.7 г",
+                  "carbs": "1.0 г",
+                  "contents": "пастеризованное нормализованное молоко, соль, мезофильные и термофильные молочнокислые микроорганизмы, молокосвёртывающий ферментный препарат микробного происхождения, рассол: вода питьевая, соль"
+                },
+                {
+                  "id": 3324,
+                  "name": "Фета Самокат",
+                  "img": ".../img/products/product_3324.jpg",
+                  "amount": "250 г",
+                  "price": 229,
+                  "calories": 164,
+                  "proteins": "14.0 г",
+                  "fats": "12.0 г",
+                  "carbs": "1.4 г",
+                  "contents": "молоко коровье пастеризованное, соль поваренная пищевая, бактериальная закваска мезофильных и термофильных молочнокислых бактерий, натуральный молокосвёртывающий сычужный ферментный препарат животного происхождения, уплотнитель хлорид кальция"
+                }
+              ]
+            },
+            {
+              "id": 333,
+              "name": "Творожный и сливочный",
+              "products": [
+                {
+                  "id": 3331,
+                  "name": "Творожный сыр Hochland, сливочный, 60%",
+                  "img": ".../img/products/product_3331.jpg",
+                  "amount": "140 г",
+                  "price": 186,
+                  "calories": 238,
+                  "proteins": "6.1 г",
+                  "fats": "22.2 г",
+                  "carbs": "3.5 г",
+                  "contents": "Творог (молоко, сливки, бактериальная закваска молочнокислых микроорганизмов (L lactis), фермент микробного происхождения), сыры мягкие, молоко сухое обезжиренное, соль, комплексная пищевая добавка, регулятор кислотности лимонная кислота, вода питьевая"
+                },
+                {
+                  "id": 3332,
+                  "name": "Творожный сыр Pretto, 65%",
+                  "img": ".../img/products/product_3332.jpg",
+                  "amount": "140 г",
+                  "price": 197,
+                  "calories": 224,
+                  "proteins": "6.2 г",
+                  "fats": "20.8 г",
+                  "carbs": "3.0 г",
+                  "contents": "Сливки нормализованные пастеризованные, молоко обезжиренное, сыворотка молочная, соль пищевая, мезофильные бактериальные заквасочные культуры, регулятор кислотности молочная кислота"
+                },
+                {
+                  "id": 3333,
+                  "name": "Творожный сыр Almette, мягкий, сливочный, 60%",
+                  "img": ".../img/products/product_3333.jpg",
+                  "amount": "150 г",
+                  "price": 188,
+                  "calories": 282,
+                  "proteins": "6.0 г",
+                  "fats": "27.4 г",
+                  "carbs": "4.0 г",
+                  "contents": "Творог, сыры мягкие, сыворотка молочная сухая, соль, молочный белок, регулятор кислотности лимонная кислота, вода питьевая"
+                },
+                {
+                  "id": 3334,
+                  "name": "Творожный сыр Almette, мягкий, с зеленью, 60%",
+                  "img": ".../img/products/product_3334.jpg",
+                  "amount": "150 г",
+                  "price": 189,
+                  "calories": 261,
+                  "proteins": "6.0 г",
+                  "fats": "25.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Творог, сыворотка молочная, белок сывороточный, петрушка сушёная, хлопья лука, порошок лука, экстракт чеснока, соль пищевая, регулятор кислотности лимонная кислота, вода питьевая"
+                },
+                {
+                  "id": 3335,
+                  "name": "Творожный сыр Hochland, с зеленью, 60%",
+                  "img": ".../img/products/product_3335.jpg",
+                  "amount": "140 г",
+                  "price": 186,
+                  "calories": 229,
+                  "proteins": "6.1 г",
+                  "fats": "21.1 г",
+                  "carbs": "3.5 г",
+                  "contents": "Творог, молоко сухое обезжиренное, соль пищевая, лук сушёный гранулированный, порошок чеснока, регулятор кислотности лимонная кислота, вода питьевая"
+                },
+                {
+                  "id": 3336,
+                  "name": "Творожный сыр Самокат, с авокадо, базиликом, тимьяном и кинзой",
+                  "img": ".../img/products/product_3336.jpg",
+                  "amount": "130 г",
+                  "price": 175,
+                  "calories": 221,
+                  "proteins": "6.0 г",
+                  "fats": "20.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Молоко нормализованное пастеризованное, сливки пастеризованные, наполнитель (сахар, авокадо, соль, базилик, тимьян, кинза), комплексная пищевая добавка, соль пищевая, закваска мезофильных молочнокислых микроорганизмов"
+                }
+              ]
+            },
+            {
+              "id": 334,
+              "name": "Плавленый",
+              "products": [
+                {
+                  "id": 3341,
+                  "name": "Плавленый сыр Hochland, индейка с прованскими травами",
+                  "img": ".../img/products/product_3341.jpg",
+                  "amount": "230 г",
+                  "price": 318,
+                  "calories": 230,
+                  "proteins": "13.0 г",
+                  "fats": "16.8 г",
+                  "carbs": "5.1 г",
+                  "contents": "Сыры, масло сливочное, молоко сухое обезжиренное, ветчина из индейки, крахмал картофельный, нитритная соль, декстроза, загустители, регулятор кислотности E451, прованские травы, эмульгаторы, вода питьевая"
+                },
+                {
+                  "id": 3342,
+                  "name": "Плавленый сыр President Protein, сливочный, высокобелковый",
+                  "img": ".../img/products/product_3342.jpg",
+                  "amount": "150 г",
+                  "price": 195,
+                  "calories": 246,
+                  "proteins": "15.0 г",
+                  "fats": "17.5 г",
+                  "carbs": "7.0 г",
+                  "contents": "Сыр, вода питьевая, масло сливочное, творог, молочный белок, концентрат молочного белка, эмульгаторы, сыворотка молочная сухая, сухое обезжиренное молоко"
+                },
+                {
+                  "id": 3343,
+                  "name": "Плавленый сыр Président, сливочный, ломтики, 40%",
+                  "img": ".../img/products/product_3343.jpg",
+                  "amount": "150 г",
+                  "price": 199,
+                  "calories": 227,
+                  "proteins": "12.5 г",
+                  "fats": "17.0 г",
+                  "carbs": "3.5 г",
+                  "contents": "Сыр, вода питьевая, масло сливочное, сухое обезжиренное молоко, творог, казеин, сливки, эмульгаторы, загустители, соль, консервант сорбат калия"
+                },
+                {
+                  "id": 3344,
+                  "name": "Плавленый сыр Président, сливочный, 45%",
+                  "img": ".../img/products/product_3344.jpg",
+                  "amount": "400 г",
+                  "price": 476,
+                  "calories": 230,
+                  "proteins": "8.5 г",
+                  "fats": "18.0 г",
+                  "carbs": "8.0 г",
+                  "contents": "Сыр, вода питьевая, масло сливочное, сухое обезжиренное молоко, творог, сливки, эмульгаторы, загустители, регулятор кислотности лимонная кислота"
+                },
+                {
+                  "id": 3345,
+                  "name": "Плавленый сыр Viola, сливочный, 50%",
+                  "img": ".../img/products/product_3345.jpg",
+                  "amount": "400 г",
+                  "price": 473,
+                  "calories": 230,
+                  "proteins": "10.0 г",
+                  "fats": "20.0 г",
+                  "carbs": "3.0 г",
+                  "contents": "Сыры твёрдые и полутвёрдые, вода питьевая, масло сливочное, сухая молочная сыворотка, молочный белок, эмульгаторы, консервант сорбиновая кислота"
+                }
+              ]
+            },
+            {
+              "id": 335,
+              "name": "Твёрдый и полутвёрдый",
+              "products": [
+                {
+                  "id": 3351,
+                  "name": "Сыр Viola, ProFit, высокобелковый, полутвёрдый",
+                  "img": ".../img/products/product_3351.jpg",
+                  "amount": "50 г",
+                  "price": 138,
+                  "calories": 273,
+                  "proteins": "30.0 г",
+                  "fats": "17.0 г",
+                  "carbs": null,
+                  "contents": "Молоко нормализованное пастеризованное, соль, консерванты, концентрат молочных белков, закваски мезофильных и термофильных молочнокислых микроорганизмов"
+                },
+                {
+                  "id": 3352,
+                  "name": "Сыр Радость вкуса, Лёгкий, твёрдый",
+                  "img": ".../img/products/product_3352.jpg",
+                  "amount": "180 г",
+                  "price": 275,
+                  "calories": 259,
+                  "proteins": "26.5 г",
+                  "fats": "17.0 г",
+                  "carbs": null,
+                  "contents": "Молоко нормализованное, соль, консервант нитрат натрия, краситель аннато, смешанные закваски мезофильных и термофильных молочнокислых микроорганизмов"
+                },
+                {
+                  "id": 3353,
+                  "name": "Сыр Радость вкуса, Топлёночка, полутвёрдый, лёгкий",
+                  "img": ".../img/products/product_3353.jpg",
+                  "amount": "180 г",
+                  "price": 295,
+                  "calories": 265.5,
+                  "proteins": "27.0 г",
+                  "fats": "17.5 г",
+                  "carbs": null,
+                  "contents": "Молоко нормализованное, соль, консервант нитрат натрия, ароматизатор, краситель аннато, смешанные закваски мезофильных и термофильных молочнокислых микроорганизмов"
+                },
+                {
+                  "id": 3354,
+                  "name": "Сыр Ламбер, Лёгкий, полутвёрдый, 30%",
+                  "img": ".../img/products/product_3354.jpg",
+                  "amount": "230 г",
+                  "price": 399,
+                  "calories": 261,
+                  "proteins": "30.0 г",
+                  "fats": "15.7 г",
+                  "carbs": null,
+                  "contents": "Молоко нормализованное, соль пищевая, краситель аннато, консерванты, бактериальный концентрат мезофильных и термофильных бактерий"
+                },
+                {
+                  "id": 3355,
+                  "name": "Сыр Белебеевский, полутвёрдый, халяль",
+                  "img": ".../img/products/product_3355.jpg",
+                  "amount": "190 г",
+                  "price": 315,
+                  "calories": 347,
+                  "proteins": "27.0 г",
+                  "fats": "26.5 г",
+                  "carbs": null,
+                  "contents": "Молоко пастеризованное, соль поваренная пищевая, закваска на основе мезофильных молочнокислых микроорганизмов, молокосвёртывающий ферментный препарат"
+                },
+                {
+                  "id": 3356,
+                  "name": "Сыр Exponenta, Fitness Cheese, твёрдый, без лактозы, с паприкой и морковью, 35%",
+                  "img": ".../img/products/product_3356.jpg",
+                  "amount": "180 г",
+                  "price": 359,
+                  "calories": 290,
+                  "proteins": "30.0 г",
+                  "fats": "19.0 г",
+                  "carbs": null,
+                  "contents": "Молоко нормализованное пастеризованное, соль, уплотнитель хлорид кальция, натуральные овощные приправы: морковь, паприка"
+                },
+                {
+                  "id": 3357,
+                  "name": "Сыр Natura, Лёгкий, без лактозы, полутвёрдый, 30%",
+                  "img": ".../img/products/product_3357.jpg",
+                  "amount": "180 г",
+                  "price": 370,
+                  "calories": 260,
+                  "proteins": "28.0 г",
+                  "fats": "16.0 г",
+                  "carbs": null,
+                  "contents": "Молоко обезжиренное пастеризованное, сливки пастеризованные, соль поваренная пищевая, закваска мезофильных молочнокислых микроорганизмов"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Мясо и рыба",
+      "subCategories": [
+        {
+          "id": 41,
+          "name": "Мясо и птица",
+          "img": ".../img/subcategories/subcategory_41.jpg",
+          "types": [
+            {
+              "id": 411,
+              "name": "Свинина",
+              "products": [
+                {
+                  "id": 4111,
+                  "name": "Бекон Ближние горки, из свинины, для жарки",
+                  "img": ".../img/products/product_4111.jpg",
+                  "amount": "260 г",
+                  "price": 169,
+                  "calories": 334.4,
+                  "proteins": "15.0 г",
+                  "fats": "31.0 г",
+                  "carbs": null,
+                  "contents": "Свинина"
+                },
+                {
+                  "id": 4112,
+                  "name": "Свиной фарш Слово мясника, охлаждённый",
+                  "img": ".../img/products/product_4112.jpg",
+                  "amount": "400 г",
+                  "price": 359,
+                  "calories": 363,
+                  "proteins": "12.0 г",
+                  "fats": "35.0 г",
+                  "carbs": null,
+                  "contents": "Свинина, вода, регулятор кислотности (цитрат натрия, лимонная кислота, тринатриевый цитрат), консервант (ацетат натрия), соль, антиокислитель (аскорбиновая кислота), краситель (экстракт свёклы). Продукт может содержать следы: молока (в том числе лактозы), злаков, содержащих глютен, горчицы, кунжута, сельдерея, сои, диоксида серы и сульфитов, яиц и продуктов их переработки"
+                },
+                {
+                  "id": 4113,
+                  "name": "Свиная лопатка Слово мясника, охлаждённая",
+                  "img": ".../img/products/product_4113.jpg",
+                  "amount": "800 г",
+                  "price": 470,
+                  "calories": 230,
+                  "proteins": "16.0 г",
+                  "fats": "18.0 г",
+                  "carbs": null,
+                  "contents": "Свинина. Продукт может содержать следы: молока (в том числе лактозы), злаков, содержащих глютен, горчицы, кунжута, сельдерея, сои, диоксида серы и сульфитов, яиц и продуктов их переработки"
+                },
+                {
+                  "id": 4114,
+                  "name": "Свиной эскалоп Черкизово, охлаждённый",
+                  "img": ".../img/products/product_4114.jpg",
+                  "amount": "500 г",
+                  "price": 369,
+                  "calories": 217,
+                  "proteins": "17.0 г",
+                  "fats": "15.0 г",
+                  "carbs": null,
+                  "contents": "Свинина. Продукт может содержать следы: горчицы, кунжута, молока, орехов, сельдерея, сои, яиц, глютена"
+                }
+              ]
+            },
+            {
+              "id": 412,
+              "name": "Говядина",
+              "products": [
+                {
+                  "id": 4121,
+                  "name": "Говяжий гуляш Самокат, охлаждённый",
+                  "img": ".../img/products/product_4121.jpg",
+                  "amount": "750 г",
+                  "price": 469,
+                  "calories": 240,
+                  "proteins": "15.0 г",
+                  "fats": "20.0 г",
+                  "carbs": null,
+                  "contents": "Говядина"
+                },
+                {
+                  "id": 4122,
+                  "name": "Говяжий фарш Самокат, охлаждённый",
+                  "img": ".../img/products/product_4122.jpg",
+                  "amount": "250 г",
+                  "price": 399,
+                  "calories": 199,
+                  "proteins": "16.0 г",
+                  "fats": "15.0 г",
+                  "carbs": null,
+                  "contents": "Говядина. Продукт может содержать следы горчицы, молока, орехов, пшеницы, сельдерея, сои, яиц и арахиса"
+                },
+                {
+                  "id": 4123,
+                  "name": "Мясные шарики Самокат, из говядины, охлаждённые",
+                  "img": ".../img/products/product_4123.jpg",
+                  "amount": "450 г",
+                  "price": 359,
+                  "calories": 292.1,
+                  "proteins": "10.0 г",
+                  "fats": "28.0 г",
+                  "carbs": null,
+                  "contents": "Говядина, вода питьевая, пищевые волокна пшеничные, соль пищевая поваренная, перец чёрный молотый"
+                },
+                {
+                  "id": 4124,
+                  "name": "Стейк Топ-Сайд Primebeef, из мраморной говядины",
+                  "img": ".../img/products/product_4124.jpg",
+                  "amount": "450 г",
+                  "price": 479,
+                  "calories": 230,
+                  "proteins": "16.0 г",
+                  "fats": "18.0 г",
+                  "carbs": null,
+                  "contents": "Мраморная говядина"
+                }
+              ]
+            },
+            {
+              "id": 413,
+              "name": "Курица",
+              "products": [
+                {
+                  "id": 4131,
+                  "name": "Филе грудки цыплят-бройлеров Петелинка",
+                  "img": ".../img/products/product_4131.jpg",
+                  "amount": "500 г",
+                  "price": 359,
+                  "calories": 120,
+                  "proteins": "21.0 г",
+                  "fats": "4.0 г",
+                  "carbs": null,
+                  "contents": "Филе грудки цыплят-бройлеров"
+                },
+                {
+                  "id": 4132,
+                  "name": "Филе куриной грудки Ника трейд, су-вид, слайсы",
+                  "img": ".../img/products/product_4132.jpg",
+                  "amount": "400 г",
+                  "price": 289,
+                  "calories": 195,
+                  "proteins": "25.3 г",
+                  "fats": "10.4 г",
+                  "carbs": null,
+                  "contents": "Филе грудки куриной, соль пищевая"
+                },
+                {
+                  "id": 4133,
+                  "name": "Куриный фарш Самокат, рубленый, охлаждённый",
+                  "img": ".../img/products/product_4133.jpg",
+                  "amount": "450 г",
+                  "price": 299,
+                  "calories": 113,
+                  "proteins": "23.0 г",
+                  "fats": "3.0 г",
+                  "carbs": null,
+                  "contents": "Филе грудки-цыплёнка бройлера, мальтодекстрин, регуляторы кислотности: цитрат натрия 3-замещённый, диацетат натрия; антиокислитель аскорбиновая кислота, экстракт зелёного чая. Может содержать следы сельдерея, кунжута, горчицы, молока, яиц, сои или продуктов их переработки"
+                },
+                {
+                  "id": 4134,
+                  "name": "Филе грудки цыплёнка-бройлера Петелинка, кубики",
+                  "img": ".../img/products/product_4134.jpg",
+                  "amount": "300 г",
+                  "price": 339,
+                  "calories": 110,
+                  "proteins": "21.0 г",
+                  "fats": "2.5 г",
+                  "carbs": null,
+                  "contents": "Филе грудки цыплёнка-бройлера"
+                }
+              ]
+            },
+            {
+              "id": 414,
+              "name": "Индейка",
+              "products": [
+                {
+                  "id": 4141,
+                  "name": "Филе индейки Индилайт, малое, охлаждённое",
+                  "img": ".../img/products/product_4141.jpg",
+                  "amount": "500 г",
+                  "price": 399,
+                  "calories": 110,
+                  "proteins": "22.0 г",
+                  "fats": "2.5 г",
+                  "carbs": null,
+                  "contents": "Филе малое"
+                },
+                {
+                  "id": 4142,
+                  "name": "Фарш Индилайт, Два мяса, индейка и говядина",
+                  "img": ".../img/products/product_4142.jpg",
+                  "amount": "400 г",
+                  "price": 259,
+                  "calories": 210,
+                  "proteins": "15.0 г",
+                  "fats": "17.0 г",
+                  "carbs": null,
+                  "contents": "Мясо индейки, говядина, мальтодекстрин, ароматизатор натуральный, соль, экстракт лимона, чеснок"
+                },
+                {
+                  "id": 4143,
+                  "name": "Фарш Индилайт, из индейки, охлаждённый",
+                  "img": ".../img/products/product_4143.jpg",
+                  "amount": "450 г",
+                  "price": 239,
+                  "calories": 230,
+                  "proteins": "15.0 г",
+                  "fats": "18.0 г",
+                  "carbs": null,
+                  "contents": "Мясо индейки, кожа индейки, мальтодекстрин, натуральный ароматизатор, соль, экстракт лимона, чеснок. Может содержать глютен, лактозу, горчицу, сою, сельдерей, яйца, кунжут, арахис, орехи и/или продукты их переработки"
+                },
+                {
+                  "id": 4144,
+                  "name": "Гуляш Индилайт, из филе бедра индейки",
+                  "img": ".../img/products/product_4144.jpg",
+                  "amount": "300 г",
+                  "price": 309,
+                  "calories": 150,
+                  "proteins": "19.0 г",
+                  "fats": "8.0 г",
+                  "carbs": null,
+                  "contents": "Филе бедра индейки"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "name": "Колбаса и сосиски",
+          "img": ".../img/subcategories/subcategory_42.jpg",
+          "types": [
+            {
+              "id": 421,
+              "name": "Сосиски",
+              "products": [
+                {
+                  "id": 4211,
+                  "name": "Сосиски Самокат, из филе индейки",
+                  "img": ".../img/products/product_4211.jpg",
+                  "amount": "400 г",
+                  "price": 389,
+                  "calories": 148,
+                  "proteins": "12.0 г",
+                  "fats": "10.0 г",
+                  "carbs": "2.50 г",
+                  "contents": "Филе индейки, вода питьевая, смесь нитритно-посолочная (соль поваренная, фиксатор окраски нитрит натрия), регулятор кислотности лимонная кислота, перец чёрный молотый, перец душистый молотый, орех мускатный молотый"
+                },
+                {
+                  "id": 4212,
+                  "name": "Сосиски Самокат, из куриной грудки",
+                  "img": ".../img/products/product_4212.jpg",
+                  "amount": "400 г",
+                  "price": 349,
+                  "calories": 250,
+                  "proteins": "12.0 г",
+                  "fats": "22.0 г",
+                  "carbs": "1.00 г",
+                  "contents": "Филе грудки цыплёнка-бройлера, мясо цыплёнка-бройлера бескостное, мясо цыплёнка-бройлера механической обвалки, вода питьевая, смесь посолочно-нитритная"
+                },
+                {
+                  "id": 4213,
+                  "name": "Сосиски Proenergy Protein",
+                  "img": ".../img/products/product_4213.jpg",
+                  "amount": "200 г",
+                  "price": 289,
+                  "calories": 170,
+                  "proteins": "20.0 г",
+                  "fats": "10.0 г",
+                  "carbs": "1.00 г",
+                  "contents": "Свинина, говядина, филе куриной грудки, вода питьевая, шпик, коллаген говяжий гидролизованный, сухое обезжиренное молоко"
+                },
+                {
+                  "id": 4214,
+                  "name": "Мини-сардельки Самокат, из филе индейки",
+                  "img": ".../img/products/product_4214.jpg",
+                  "amount": "350 г",
+                  "price": 309,
+                  "calories": 142,
+                  "proteins": "12.0 г",
+                  "fats": "10.0 г",
+                  "carbs": "1.00 г",
+                  "contents": "Филе индейки, вода питьевая, смесь посолочно-нитритная (соль поваренная, фиксатор окраски нитрит натрия), регулятор кислотности лимонная кислота, перец чёрный молотый"
+                }
+              ]
+            },
+            {
+              "id": 422,
+              "name": "Ветчина и бекон",
+              "products": [
+                {
+                  "id": 4221,
+                  "name": "Ветчина Индилайт, из филе грудки индейки, нарезка",
+                  "img": ".../img/products/product_4221.jpg",
+                  "amount": "120 г",
+                  "price": 120,
+                  "calories": 100,
+                  "proteins": "16.0 г",
+                  "fats": "2.0 г",
+                  "carbs": "4.00 г",
+                  "contents": "Филе грудки индейки, вода, крахмал картофельный, нитритно-посолочная смесь (соль, фиксатор окраски нитрит натрия), загуститель каррагинан, регуляторы кислотности: трифосфаты, пирофосфат натрия; мальтодекстрин, усилитель вкуса и аромата глутамат натрия 1-замещённый, виноградный сахар, соль, антиокислители: аскорбиновая кислота, аскорбат натрия, изоаскорбат натрия; ароматизатор, коптильный ароматизатор, глюкоза ферментированная, специи (перец белый, горчица). Может содержать сою, яйца, глютен, молоко (в том числе лактозу), сельдерей, кунжут, орехи, арахис, белок говяжий и/или продукты их переработки"
+                },
+                {
+                  "id": 4222,
+                  "name": "Ветчина Самокат, из индейки, нарезка",
+                  "img": ".../img/products/product_4222.jpg",
+                  "amount": "150 г",
+                  "price": 199,
+                  "calories": 108.7,
+                  "proteins": "23.7 г",
+                  "fats": "1.5 г",
+                  "carbs": "0.1 г",
+                  "contents": "Филе индейки, вода питьевая, соль пищевая, регулятор кислотности цитрат натрия, фруктоза, мускатный орех, антиокислитель аскорбиновая кислота, экстракты чёрного и белого перцев. Продукт может содержать следы молока, яиц, горчицы, сои, злаков, орехов и продукты их переработки"
+                },
+                {
+                  "id": 4223,
+                  "name": "Ветчина Мясной дом Бородина, Для завтрака, нарезка",
+                  "img": ".../img/products/product_4223.jpg",
+                  "amount": "190 г",
+                  "price": 179,
+                  "calories": 105,
+                  "proteins": "15.0 г",
+                  "fats": "5.0 г",
+                  "carbs": null,
+                  "contents": "Свинина, соль, мускатный орех, регуляторы кислотности: трифосфат и пирофосфат натрия; нитритно-посолочная смесь (соль, фиксатор окраски нитрит натрия). Продукт может содержать следы молока, яичных продуктов, орехов, горчицы"
+                },
+                {
+                  "id": 4224,
+                  "name": "Ветчина Proenergy Protein, нарезка",
+                  "img": ".../img/products/product_4224.jpg",
+                  "amount": "100 г",
+                  "price": 195,
+                  "calories": 120,
+                  "proteins": "22.0 г",
+                  "fats": "4.0 г",
+                  "carbs": null,
+                  "contents": "Свиной окорок, вода питьевая, коллаген говяжий гидролизованный, посолочно-нитритная смесь (соль, фиксатор окраски нитрит натрия), сухое обезжиренное молоко, стабилизаторы полифосфаты, белок животный свиной, виноградный сахар, усилитель вкуса и аромата глутамат натрия, антиокислитель аскорбат натрия, ароматизатор"
+                },
+                {
+                  "id": 4225,
+                  "name": "Варёная колбаса Индилайт, из индейки",
+                  "img": ".../img/products/product_4225.jpg",
+                  "amount": "400 г",
+                  "price": 269,
+                  "calories": 260,
+                  "proteins": "10.0 г",
+                  "fats": "23.0 г",
+                  "carbs": "2.50 г",
+                  "contents": "Мясо индейки, вода, жир индейки, кожа индейки, крахмал картофельный, нитритно-посолочная смесь (соль, фиксатор окраски нитрит натрия), клетчатка пшеничная, соль, сахар, мальтодекстрин, антиокислители: аскорбат натрия, аскорбиновая кислота, E306; специи, дрожжевой экстракт, гидролизат растительный белок (подсолнечник), экстракты специй, регуляторы кислотности: пирофосфаты, трифосфаты, декстроза, усилитель вкуса и аромата глутамат натрия 1-замещённый, ароматизатор, экстракт монаскуса. Может содержать следы сои, яиц, лактозы, горчицы, сельдерея, арахиса, орехов, кунжута, белка говяжьего и/или продукты их переработки"
+                }
+              ]
+            },
+            {
+              "id": 423,
+              "name": "Из мяса птицы",
+              "products": [
+                {
+                  "id": 4231,
+                  "name": "Филе индейки Самокат, су-вид, в собственном соку, со специями",
+                  "img": ".../img/products/product_4231.jpg",
+                  "amount": "200 г",
+                  "price": 269,
+                  "calories": 84.1,
+                  "proteins": "18.8 г",
+                  "fats": "0.8 г",
+                  "carbs": "0.3 г",
+                  "contents": "Филе грудки индейки, соль поваренная, сок лимона концентрированный, антиокислитель пиросульфит калия, тимьян, перец чёрный молотый, паприка молотая порошкообразная, масло растительное подсолнечное рафинированное, чеснок сушёный порошок"
+                },
+                {
+                  "id": 4232,
+                  "name": "Куриное филе Самокат, со специями, су-вид",
+                  "img": ".../img/products/product_4232.jpg",
+                  "amount": "200 г",
+                  "price": 239,
+                  "calories": 112.2,
+                  "proteins": "23.0 г",
+                  "fats": "1.9 г",
+                  "carbs": "0.7 г",
+                  "contents": "Филе грудки цыплёнка-бройлера, соль поваренная, сок лимона концентрированный, антиокислитель пиросульфит калия, розмарин, перец чёрный молотый, чеснок сушёный порошок"
+                },
+                {
+                  "id": 4233,
+                  "name": "Копчёные куриные крылья Фермерский Дели",
+                  "img": ".../img/products/product_4233.jpg",
+                  "amount": "160 г",
+                  "price": 195,
+                  "calories": 186,
+                  "proteins": "15.0 г",
+                  "fats": "14.0 г",
+                  "carbs": "0.6 г",
+                  "contents": "Крылья куриные, вода, нитритно-посолочная смесь (поваренная соль, фиксатор окраски нитрит натрия), трифосфат E451, дифосфат E452, сухой глюкозный сироп, экстракты пряностей (чёрный перец, лук, сельдерей), растительные волокна, глутамат натрия E621, изоаскорбат натрия E316, консервант E262ii, антиокислитель E316, регулятор кислотности (E330, E334)"
+                }
+              ]
+            },
+            {
+              "id": 424,
+              "name": "Мясные снеки",
+              "products": [
+                {
+                  "id": 4241,
+                  "name": "Сыровяленые мясные чипсы Самокат, из свинины, со специями",
+                  "img": ".../img/products/product_4241.jpg",
+                  "amount": "30 г",
+                  "price": 165,
+                  "calories": 458,
+                  "proteins": "49.0 г",
+                  "fats": "26.0 г",
+                  "carbs": "7.0 г",
+                  "contents": "Свинина, посолочная смесь (соль пищевая, фиксатор окраски нитрит натрия), сахар, специи (паприка, перец чёрный, кориандр, чеснок), может содержать следы лактозы"
+                },
+                {
+                  "id": 4242,
+                  "name": "Сыровяленые мясные чипсы Самокат, из оленины, со специями",
+                  "img": ".../img/products/product_4242.jpg",
+                  "amount": "30 г",
+                  "price": 179,
+                  "calories": 409,
+                  "proteins": "64.0 г",
+                  "fats": "17.0 г",
+                  "carbs": null,
+                  "contents": "Оленина, сердца говяжьи, посолочная смесь (соль пищевая, фиксатор окраски нитрит натрия), сахар, специи (перец чёрный, кориандр, чеснок). Может содержать следы горчицы"
+                },
+                {
+                  "id": 4243,
+                  "name": "Сыровяленые мясные чипсы Самокат, из кролика, со специями",
+                  "img": ".../img/products/product_4243.jpg",
+                  "amount": "30 г",
+                  "price": 185,
+                  "calories": 389,
+                  "proteins": "61.0 г",
+                  "fats": "13.0 г",
+                  "carbs": "7.0 г",
+                  "contents": "Мясо кролика, мясо курицы, посолочная смесь (соль пищевая, фиксатор окраски нитрит натрия), сахар, специи (перец чёрный, кориандр, кардамон, паприка, чеснок). Может содержать следы горчицы"
+                },
+                {
+                  "id": 4244,
+                  "name": "Сухиничи Мираторг, из куриного филе",
+                  "img": ".../img/products/product_4244.jpg",
+                  "amount": "40 г",
+                  "price": 229,
+                  "calories": 256,
+                  "proteins": "55.0 г",
+                  "fats": "4.0 г",
+                  "carbs": null,
+                  "contents": "Филе цыплёнка-бройлера, вода, посолочно-нитритная смесь (соль, фиксатор окраски нитрит натрия), декстроза, пряности молотые (перец чёрный, перец красный, орех мускатный, орегано резаный), мальтодекстрин, дрожжевой экстракт, усилитель вкуса и аромата (глутамат натрия 1-замещённый), овощи сушёные (чеснок, петрушка), ароматизатор. Продукт может содержать следы свинины, говядины, ягнятины, сельдерея, горчицы, молока, яичных продуктов, злаков и продуктов их переработки"
+                },
+                {
+                  "id": 4245,
+                  "name": "Куриные ломтики Вкусы мира",
+                  "img": ".../img/products/product_4245.jpg",
+                  "amount": "35 г",
+                  "price": 275,
+                  "calories": 230,
+                  "proteins": "37.0 г",
+                  "fats": "8.0 г",
+                  "carbs": "3.2 г",
+                  "contents": "Куриное филе, комплексная пищевая добавка маринад Средиземноморский (натуральные овощи (чеснок, паприка), пряности (чабер, петрушка), экстракт пряностей (чёрный перец), соль, декстроза, усилитель вкуса и аромата глутамат натрия, регуляторы кислотности (диацетат натрия, цитрат натрия), антиокислитель лимонная кислота, загустители (гуаровая камедь, ксантановая камедь)), комплексная пищевая добавка (соль, перец чёрный, кориандр, можжевельник, горчица, гвоздика, декстроза, сахароза, антиокислитель аскорбат натрия), соль, приправа смесь перцев (соль, чёрный перец, белый перец, экстракты специй (перец чили, перец чёрный, перец душистый)), глюкоза ферментированная, ароматизатор Коптильный для пищевой промышленности. Может содержать следы горчицы, сои, глютена, молока, кунжута, сельдерея, яиц, морепродуктов"
+                },
+                {
+                  "id": 4246,
+                  "name": "Вяленые куриные ломтики Вкусы мира, Кавказские",
+                  "img": ".../img/products/product_4246.jpg",
+                  "amount": "35 г",
+                  "price": 265,
+                  "calories": 233,
+                  "proteins": "37.0 г",
+                  "fats": "8.0 г",
+                  "carbs": "3.2 г",
+                  "contents": "Куриное филе рубленое, комплексная пищевая добавка маринад Кавказский эко (натуральные овощи (лук репчатый, томаты), травы, пряности и экстракты пряностей (пажитник, кинза, майоран, петрушка, укроп, перец чили), соль, мальтодекстрин, крахмал картофельный, лимонный сок), комплексная пищевая добавка вкусоароматическая (перец чёрный, кориандр, можжевельник, горчица, гвоздика, сахара (декстроза, сахароза), антиокислитель аскорбат натрия), соль пищевая, вода, глюкоза ферментированная, регулятор кислотности лимонная кислота, ароматизатор Коптильный. Может содержать следы яиц, орехов, кунжута, молока, горчицы, сои и продуктов их переработки"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "name": "Рыба и дары моря",
+          "img": ".../img/subcategories/subcategory_43.jpg",
+          "types": [
+            {
+              "id": 431,
+              "name": "Солёная и копчёная рыба",
+              "products": [
+                {
+                  "id": 4311,
+                  "name": "Форель Самокат, холодного копчения, ломтики, в вакууме",
+                  "img": ".../img/products/product_4311.jpg",
+                  "amount": "100 г",
+                  "price": 421,
+                  "calories": 147,
+                  "proteins": "19.3 г",
+                  "fats": "7.8 г",
+                  "carbs": null,
+                  "contents": "Форель радужная, соль"
+                },
+                {
+                  "id": 4312,
+                  "name": "Филе радужной форели Русское море, слабосолёное, ломтики",
+                  "img": ".../img/products/product_4312.jpg",
+                  "amount": "100 г",
+                  "price": 395,
+                  "calories": 180,
+                  "proteins": "18.0 г",
+                  "fats": "12.0 г",
+                  "carbs": null,
+                  "contents": "Форель радужная, соль, соль морская, антиокислитель экстракты розмарина"
+                }
+              ]
+            },
+            {
+              "id": 432,
+              "name": "Замороженная рыба",
+              "products": [
+                {
+                  "id": 4321,
+                  "name": "Форель Самокат Стейковая, замороженная",
+                  "img": ".../img/products/product_4321.jpg",
+                  "amount": "390 г",
+                  "price": 883,
+                  "calories": 121,
+                  "proteins": "19.0 г",
+                  "fats": "5.0 г",
+                  "carbs": null,
+                  "contents": "Форель радужная (Salmo irideus), вода питьевая (защитная глазурь). Продукт может содержать следы глютена, моллюсков, ракообразных, продуктов их переработки"
+                },
+                {
+                  "id": 4322,
+                  "name": "Филе минтая Самокат, порционное, без кожи, заморозка",
+                  "img": ".../img/products/product_4322.jpg",
+                  "amount": "400 г",
+                  "price": 349,
+                  "calories": 89,
+                  "proteins": "20.0 г",
+                  "fats": "1.0 г",
+                  "carbs": null,
+                  "contents": "Филе минтая (Theragra Chalcogramma), вода питьевая (защитная глазурь). Может содержать следы глютена, моллюсков, ракообразных, лактозы, яиц, сои и продуктов их переработки"
+                },
+                {
+                  "id": 4323,
+                  "name": "Кальмар Самокат филе без кожи, свежемороженый",
+                  "img": ".../img/products/product_4323.jpg",
+                  "amount": "400 г",
+                  "price": 499,
+                  "calories": 100,
+                  "proteins": "19.0 г",
+                  "fats": "2.0 г",
+                  "carbs": "1.5 г",
+                  "contents": "Кальмар командорский (Berryteuthis magister), вода питьевая (защитная глазурь)"
+                },
+                {
+                  "id": 4324,
+                  "name": "Стейк из желтопёрого тунца, заморозка",
+                  "img": ".../img/products/product_4324.jpg",
+                  "amount": "300 г",
+                  "price": 459,
+                  "calories": 139,
+                  "proteins": "24.4 г",
+                  "fats": "4.6 г",
+                  "carbs": "0.1 г",
+                  "contents": "Тунец, вода (защитная ледяная оболочка)"
+                },
+                {
+                  "id": 4325,
+                  "name": "Медальоны Самокат, из филе тунца и брокколи, замороженные",
+                  "img": ".../img/products/product_4325.jpg",
+                  "amount": "300 г",
+                  "price": 389,
+                  "calories": 108.5,
+                  "proteins": "16.5 г",
+                  "fats": "4.3 г",
+                  "carbs": "1.0 г",
+                  "contents": "Тунец желтопёрый, капуста брокколи быстрозамороженная, масло подсолнечное рафинированное дезодорированное, яйцо куриное пищевое, вода питьевая, соль пищевая, перец"
+                }
+              ]
+            },
+            {
+              "id": 433,
+              "name": "В рассоле и масле",
+              "products": [
+                {
+                  "id": 4331,
+                  "name": "Морская капуста Самокат, маринованная, в заливке",
+                  "img": ".../img/products/product_4331.jpg",
+                  "amount": "200 г",
+                  "price": 89,
+                  "calories": 42,
+                  "proteins": "0.6 г",
+                  "fats": "1.0 г",
+                  "carbs": "7.70 г",
+                  "contents": "Капуста морская (ламинария японская) шинкованная варёная, вода питьевая, сахар, соль, регулятор кислотности уксусная кислота ледяная, масло рафинированное дезодорированное подсолнечное (C) или рапсовое (D), консерванты: бензоат натрия, сорбат калия; подсластитель сахарин. Возможно наличие перекрёстных аллергенов, используемых на предприятии: злаки, ракообразные, яичные продукты, рыба, арахис, соя, орехи, молочные продукты, сельдерей, горчица, кунжут, моллюски. Содержит сахар и подсластитель"
+                },
+                {
+                  "id": 4332,
+                  "name": "Коктейль из морепродуктов Самокат, в рассоле",
+                  "img": ".../img/products/product_4332.jpg",
+                  "amount": "180 г",
+                  "price": 209,
+                  "calories": 35,
+                  "proteins": "6.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "1.00 г",
+                  "contents": "Морепродукты отварные (X — кальмар командорский (Berryteuthis magister) соломка, G — кальмар гигантский (Dosidicus gigas) соломка, мясо мидий чилийских (Mytilus chilensis), P — креветки белоногие очищенные (Penaeus vannamei), E — креветки тити очищенные (Protrachypene precipua), F — кальмар командорский (Berryteuthis magister) щупальца, V — кальмар гигантский (Dosidicus gigas) щупальца кусочки, M — молодые осьминоги (Octopus vulgaris) кусочки), вода, соль (содержит антислеживающий агент ферроцианид калия), регуляторы кислотности: лимонная, винная, яблочная и молочная кислоты; консерванты бензоат натрия и сорбат калия, ароматизатор пищевой натуральный, подсластитель сахарин. Возможно наличие следов молока, яичных продуктов, горчицы, фрагментов раковин мидий"
+                },
+                {
+                  "id": 4333,
+                  "name": "Коктейль из морепродуктов Русское море Морской микс в заливке",
+                  "img": ".../img/products/product_4333.jpg",
+                  "amount": "180 г",
+                  "price": 239,
+                  "calories": 44,
+                  "proteins": "6.3 г",
+                  "fats": "1.0 г",
+                  "carbs": "2.40 г",
+                  "contents": "Вода питьевая, смесь мяса морепродуктов варёных: мидия чилийская, кальмар (B — кальмар командорский (соломка или щупальца кусочки), G — кальмар перуанско-чилийский гигантский (соломка), F — кальмар индийский лолиго (щупальца), кальмар перуанско-чилийский гигантский (кусочки); филе кальмара имитация (соломка, фарш рыбный сурими из минтая)"
+                },
+                {
+                  "id": 4334,
+                  "name": "Филе полосатого тунца Капитан вкусов, рубленое, в натуральной заливке",
+                  "img": ".../img/products/product_4334.jpg",
+                  "amount": "170 г",
+                  "price": 249,
+                  "calories": 83,
+                  "proteins": "20.0 г",
+                  "fats": "0.2 г",
+                  "carbs": null,
+                  "contents": "Тунец полосатый (Katsuwonus Pelamis), вода, соль пищевая"
+                },
+                {
+                  "id": 4335,
+                  "name": "Филе желтопёрого тунца Магуро, натуральное, кусочки",
+                  "img": ".../img/products/product_4335.jpg",
+                  "amount": "170 г",
+                  "price": 319,
+                  "calories": 86,
+                  "proteins": "20.3 г",
+                  "fats": "0.5 г",
+                  "carbs": "0.0 г",
+                  "contents": "Тунец желтопёрый (Thunnus Albacares), вода, соль поваренная пищевая"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Бакалея",
+      "subCategories": [
+        {
+          "id": 51,
+          "name": "Макароны, крупы и мука",
+          "img": ".../img/subcategories/subcategory_51.jpg",
+          "types": [
+            {
+              "id": 511,
+              "name": "Рис",
+              "products": [
+                {
+                  "id": 5111,
+                  "name": "Рис Самокат круглозёрный, шлифованный, в пакете",
+                  "img": ".../img/products/product_5111.jpg",
+                  "amount": "900 г",
+                  "price": 135,
+                  "calories": 330,
+                  "proteins": "6.5 г",
+                  "fats": "0.5 г",
+                  "carbs": "75.0 г",
+                  "contents": "Крупа рисовая шлифованная"
+                },
+                {
+                  "id": 5112,
+                  "name": "Рис «Басмати» Самокат, ароматный, первый сорт",
+                  "img": ".../img/products/product_5112.jpg",
+                  "amount": "500 г",
+                  "price": 199,
+                  "calories": 340,
+                  "proteins": "9.5 г",
+                  "fats": "0.2 г",
+                  "carbs": "75.0 г",
+                  "contents": "Рис басмати"
+                },
+                {
+                  "id": 5113,
+                  "name": "Рис Самокат круглозёрный, шлифованный, в пакетиках для варки",
+                  "img": ".../img/products/product_5113.jpg",
+                  "amount": "5×80 г",
+                  "price": 99,
+                  "calories": 340,
+                  "proteins": "8.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "72.0 г",
+                  "contents": "Рис круглозёрный шлифованный"
+                },
+                {
+                  "id": 5114,
+                  "name": "Рис Самокат длиннозёрный, шлифованный, в пакетиках для варки",
+                  "img": ".../img/products/product_5114.jpg",
+                  "amount": "5×80 г",
+                  "price": 99,
+                  "calories": 340,
+                  "proteins": "7.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "77.0 г",
+                  "contents": "Крупа рисовая шлифованная. Рис длиннозёрный"
+                }
+              ]
+            },
+            {
+              "id": 512,
+              "name": "Макароны и лапша",
+              "products": [
+                {
+                  "id": 5121,
+                  "name": "Макароны Grand di Pasta, фарфалле",
+                  "img": ".../img/products/product_5121.jpg",
+                  "amount": "400 г",
+                  "price": 127,
+                  "calories": 350,
+                  "proteins": "13.0 г",
+                  "fats": "1.5 г",
+                  "carbs": "71.0 г",
+                  "contents": "Мука из твёрдой пшеницы для макаронных изделий высшего сорта, вода питьевая"
+                },
+                {
+                  "id": 5122,
+                  "name": "Фунчоза Самокат",
+                  "img": ".../img/products/product_5122.jpg",
+                  "amount": "200 г",
+                  "price": 185,
+                  "calories": 340,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": "85.3 г",
+                  "contents": "Зелёные бобы мунг, горох (зелёный), вода питьевая"
+                },
+                {
+                  "id": 5123,
+                  "name": "Макароны Makfa, высокобелковые, спагетти",
+                  "img": ".../img/products/product_5123.jpg",
+                  "amount": "400 г",
+                  "price": 159,
+                  "calories": 383,
+                  "proteins": "21.0 г",
+                  "fats": "3.1 г",
+                  "carbs": "66.0 г",
+                  "contents": "Мука из твёрой пшеницы для макаронных изделий второго сорта, изолят горохового белка, вода питьевая"
+                },
+                {
+                  "id": 5124,
+                  "name": "Макароны Grand di Pasta, спирали",
+                  "img": ".../img/products/product_5124.jpg",
+                  "amount": "450 г",
+                  "price": 127,
+                  "calories": 350,
+                  "proteins": "13.0 г",
+                  "fats": "1.5 г",
+                  "carbs": "71.0 г",
+                  "contents": "Мука из твёрдой пшеницы для макаронных изделий высшего сорта, вода питьевая"
+                },
+                {
+                  "id": 5125,
+                  "name": "Макароны Самокат, рожки",
+                  "img": ".../img/products/product_5125.jpg",
+                  "amount": "400 г",
+                  "price": 75,
+                  "calories": 340,
+                  "proteins": "11.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "72.0 г",
+                  "contents": "Мука из твёрой пшеницы для макаронных изделий высшего сорта, вода питьевая"
+                },
+                {
+                  "id": 5126,
+                  "name": "Макароны Самокат, перья",
+                  "img": ".../img/products/product_5126.jpg",
+                  "amount": "400 г",
+                  "price": 75,
+                  "calories": 340,
+                  "proteins": "11.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "72.0 г",
+                  "contents": "Мука из твёрой пшеницы для макаронных изделий высшего сорта, вода питьевая. Содержит глютен"
+                }
+              ]
+            },
+            {
+              "id": 513,
+              "name": "Гречка",
+              "products": [
+                {
+                  "id": 5131,
+                  "name": "Крупа гречневая Самокат ядрица, экстра, в пакетиках для варки",
+                  "img": ".../img/products/product_5131.jpg",
+                  "amount": "5×80 г",
+                  "price": 89,
+                  "calories": 340,
+                  "proteins": "13.0 г",
+                  "fats": "2.5 г",
+                  "carbs": "61.0 г",
+                  "contents": "Крупа гречневая ядрица быстроразваривающаяся Экстра"
+                },
+                {
+                  "id": 5132,
+                  "name": "Крупа гречневая Самокат ядрица, экстра",
+                  "img": ".../img/products/product_5132.jpg",
+                  "amount": "900 г",
+                  "price": 99,
+                  "calories": 340,
+                  "proteins": "13.0 г",
+                  "fats": "2.5 г",
+                  "carbs": "61.0 г",
+                  "contents": "Крупа гречневая ядрица быстроразваривающаяся Экстра"
+                }
+              ]
+            },
+            {
+              "id": 514,
+              "name": "Отруби и клетчатка",
+              "products": [
+                {
+                  "id": 5141,
+                  "name": "Семена чиа Самокат, в банке",
+                  "img": ".../img/products/product_5141.jpg",
+                  "amount": "95 г",
+                  "price": 165,
+                  "calories": 512,
+                  "proteins": "16.5 г",
+                  "fats": "31.0 г",
+                  "carbs": "42.0 г",
+                  "contents": "Семена чиа"
+                }
+              ]
+            },
+            {
+              "id": 515,
+              "name": "Для выпечки",
+              "products": [
+                {
+                  "id": 5151,
+                  "name": "Ванилин Самокат",
+                  "img": ".../img/products/product_5151.jpg",
+                  "amount": "1,5 г",
+                  "price": 15,
+                  "calories": null,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Ванилин"
+                },
+                {
+                  "id": 5152,
+                  "name": "Протеиновая смесь Самокат, для приготовления оладий",
+                  "img": ".../img/products/product_5152.jpg",
+                  "amount": "350 г",
+                  "price": 379,
+                  "calories": 370,
+                  "proteins": "36.0 г",
+                  "fats": "2.0 г",
+                  "carbs": "70.0 г",
+                  "contents": "Мука рисовая, изолят горохового белка, мука соевая полуобезжиренная дезодорированная, клейковина пшеничная, сухой яичный белок, фруктоза"
+                },
+                {
+                  "id": 5153,
+                  "name": "Разрыхлитель теста Самокат",
+                  "img": ".../img/products/product_5153.jpg",
+                  "amount": "5 г",
+                  "price": 16,
+                  "calories": 190,
+                  "proteins": "0.6 г",
+                  "fats": "0.3 г",
+                  "carbs": "45.9 г",
+                  "contents": "Крахмал кукурузный, разрыхлитель гидрокарбонат натрия, регулятор кислотности лимонная кислота"
+                },
+                {
+                  "id": 5154,
+                  "name": "Пищевой желатин Самокат, быстрорастворимый",
+                  "img": ".../img/products/product_5154.jpg",
+                  "amount": "10 г",
+                  "price": 45,
+                  "calories": 350,
+                  "proteins": "87.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "0.5 г",
+                  "contents": "Желатин пищевой"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "name": "Мюсли и завтраки",
+          "img": ".../img/subcategories/subcategory_52.jpg",
+          "types": [
+            {
+              "id": 521,
+              "name": "Мюсли",
+              "products": [
+                {
+                  "id": 5211,
+                  "name": "Cухой завтрак «Протеиновая гранола» Самокат, с орехами",
+                  "img": ".../img/products/product_5211.jpg",
+                  "amount": "250 г",
+                  "price": 279,
+                  "calories": 410,
+                  "proteins": "23.0 г",
+                  "fats": "18.5 г",
+                  "carbs": "29.7 г",
+                  "contents": "Хлопья овсяные, патока, ядра семян подсолнечника, ядра ореха миндаля бланшированные нарезанные, масло подсолнечное рафинированное дезодорированное, концентрат подсолнечного белка, рис воздушный, фундук бланшированные дроблёный, ядра орехов кешью, мука пшеничная хлебопекарная высший сорт, соль, эмульгатор токоферол, аскорбиновая кислота, подсластитель сукралоза. Может содержать следы кунжута, арахиса. орехов, молока и продуктов их переработки"
+                },
+                {
+                  "id": 5212,
+                  "name": "Cухой завтрак «Шоколадная гранола» Самокат, банан и фундук",
+                  "img": ".../img/products/product_5212.jpg",
+                  "amount": "250 г",
+                  "price": 139,
+                  "calories": 392,
+                  "proteins": "9.6 г",
+                  "fats": "13.1 г",
+                  "carbs": "58.8 г",
+                  "contents": "Хлопья цельнозерновые овсяные, патока, вода питьевая, масло подсолнечное рафинированное дезодорированное, рис воздушный (крупа рисовая), какао-порошок, соль пищевая, чипсы банановые (банан, кокосовое масло рафинированное, сахар), лепестки арахисовые, отруби овсяные, корица молотая, эмульгатор соевый лецитин, фундук жареный ядра, шоколад тёмный (сахар, какао-масса, какао-масло, эмульгатор соевый лецитин, натуральный ароматизатор Ваниль), антиокислители (альфа-токоферол, аскорбиновая кислота), подсластитель сукралоза, ароматизатор Банан.\nСодержит подсластитель. Может содержать следы орехов, злаков, содержащих глютен и продуктов их переработки"
+                },
+                {
+                  "id": 5213,
+                  "name": "Cухой завтрак «Гранола Протеиновая» Самокат, с малиной и семечками тыквы",
+                  "img": ".../img/products/product_5213.jpg",
+                  "amount": "250 г",
+                  "price": 279,
+                  "calories": 389,
+                  "proteins": "23.0 г",
+                  "fats": "13.8 г",
+                  "carbs": "36.3 г",
+                  "contents": "Хлопья овсяные, патока, ядра семян тыквы, масло подсолнечное рафинированное дезодорированное, концентрат тыквенного белка, рис воздушный, ягоды малины сублимированные, мука пшеничная хлебопекарная высшего сорта, соль, эмульгатор соевый лецитин, корица молотая, антиокислители (альфа-токоферол, аскорбиновая кислота), подсластитель сукралоза. Может содержать следы кунжута, арахиса, орехов, молока и продуктов их переработки"
+                },
+                {
+                  "id": 5214,
+                  "name": "Сухой завтрак «Гранола» Самокат, клубника и семена льна",
+                  "img": ".../img/products/product_5214.jpg",
+                  "amount": "250 г",
+                  "price": 155,
+                  "calories": 351,
+                  "proteins": "8.3 г",
+                  "fats": "10.1 г",
+                  "carbs": "56.7 г",
+                  "contents": "Хлопья цельнозерновые овсяные, патока, семена льна, чипсы банановые (банан, кокосовое масло рафинированное, сахар), масло подсолнечное рафинированное дезодорированное, клубника сушёная, отруби овсяные, рис воздушный (крупа рисовая), соль пищевая, корица молотая, эмульгатор соевый лецитин, клубника сублимированная, антиокислители (альфа-токоферол, аскорбиновая кислота), ароматизатор, подсластитель (сукралоза)"
+                }
+              ]
+            },
+            {
+              "id": 522,
+              "name": "Овсяные хлопья и каша",
+              "products": [
+                {
+                  "id": 5221,
+                  "name": "Овсяные хлопья Самокат, Геркулес",
+                  "img": ".../img/products/product_5221.jpg",
+                  "amount": "400 г",
+                  "price": 69,
+                  "calories": 364,
+                  "proteins": "9.9 г",
+                  "fats": "6.7 г",
+                  "carbs": "61.1 г",
+                  "contents": "Хлопья овсяные. Содержит глютен"
+                },
+                {
+                  "id": 5222,
+                  "name": "Овсяная каша Быстров, Ассорти, черника, клубника и персик, без варки",
+                  "img": ".../img/products/product_5222.jpg",
+                  "amount": "6x40 г",
+                  "price": 339,
+                  "calories": 369,
+                  "proteins": "9.8 г",
+                  "fats": "5.5 г",
+                  "carbs": "66.0 г",
+                  "contents": "Хлопья овсяные, не требующие варки, с клубникой: хлопья овсяные из цельных злаков (77,2%) (содержат глютен (клейковину)), сахар, клубника (1,9%), соль, натуральный ароматизатор. Может содержать следы: молока, орехов, арахиса и кунжута. Хлопья овсяные, не требующие варки, с персиком: хлопья овсяные из цельных злаков (79%) (содержат глютен (клейковину)), сахар, персик (1,5%), соль, натуральный ароматизатор. Может содержать следы: молока, орехов, арахиса и кунжута. Хлопья овсяные, не требующие варки, с черникой: хлопья овсяные из цельных злаков (76,6%) (содержат глютен (клейковину)), сахар, черника (2%), соль, натуральный ароматизатор. Может содержать следы: молока, орехов, арахиса и кунжута"
+                },
+                {
+                  "id": 5223,
+                  "name": "Протеиновая овсяная каша Самокат, быстрого приготовления, с черникой",
+                  "img": ".../img/products/product_5223.jpg",
+                  "amount": "40 г",
+                  "price": 69,
+                  "calories": 350,
+                  "proteins": "17.0 г",
+                  "fats": "5.0 г",
+                  "carbs": "59.5 г",
+                  "contents": "Хлопья овсяные цельнозерновые, отруби овсяные, белок молочный, ягоды черники сублимационной сушки, инулин, соль пищевая, ароматизатор, подсластитель сукралоза"
+                },
+                {
+                  "id": 5224,
+                  "name": "Протеиновая овсяная каша Самокат, быстрого приготовления, с клубникой",
+                  "img": ".../img/products/product_5224.jpg",
+                  "amount": "40 г",
+                  "price": 69,
+                  "calories": 350,
+                  "proteins": "17.0 г",
+                  "fats": "5.0 г",
+                  "carbs": "59.5 г",
+                  "contents": "Хлопья овсяные цельнозерновые, отруби овсяные, белок молочный, ягоды клубники сублимационной сушки, инулин, соль пищевая, ароматизатор, подсластитель сукралоза"
+                },
+                {
+                  "id": 5225,
+                  "name": "Овсяные хлопья Ясно солнышко, №2",
+                  "img": ".../img/products/product_5225.jpg",
+                  "amount": "500 г",
+                  "price": 119,
+                  "calories": 340,
+                  "proteins": "12.0 г",
+                  "fats": "6.0 г",
+                  "carbs": "60.0 г",
+                  "contents": "Хлопья овсяные. Содержит глютен"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "name": "Консервы",
+          "img": ".../img/subcategories/subcategory_53.jpg",
+          "types": [
+            {
+              "id": 531,
+              "name": "Огурцы",
+              "products": [
+                {
+                  "id": 5311,
+                  "name": "Огурчики Бондюэль по-диджонски, с мёдом и семенами горчицы",
+                  "img": ".../img/products/product_5311.jpg",
+                  "amount": "680 г",
+                  "price": 325,
+                  "calories": 45.5,
+                  "proteins": "0.7 г",
+                  "fats": "0.1 г",
+                  "carbs": "10.9 г",
+                  "contents": "Огурцы, вода питьевая, сахар, уксус, соль, семена горчицы, мёд"
+                },
+                {
+                  "id": 5312,
+                  "name": "Маринованные огурцы Самокат",
+                  "img": ".../img/products/product_5312.jpg",
+                  "amount": "680 г",
+                  "price": 209,
+                  "calories": 12,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": "3.0 г",
+                  "contents": "Огурцы свежие, вода питьевая, сахар, соль пищевая, укроп (семена, зелень), кислота уксусная 70%, укроп свежий, семена горчицы, чеснок сушёный, перец чёрный горошек"
+                }
+              ]
+            },
+            {
+              "id": 532,
+              "name": "Помидоры и томатная паста",
+              "products": [
+                {
+                  "id": 5321,
+                  "name": "Томатная паста Самокат",
+                  "img": ".../img/products/product_5321.jpg",
+                  "amount": "260 г",
+                  "price": 129,
+                  "calories": 80,
+                  "proteins": "1.2 г",
+                  "fats": "0.5 г",
+                  "carbs": "18.0 г",
+                  "contents": "Томатная паста концентрированная, вода"
+                },
+                {
+                  "id": 5322,
+                  "name": "Томатная паста Самокат",
+                  "img": ".../img/products/product_5322.jpg",
+                  "amount": "70 г",
+                  "price": 42,
+                  "calories": 80,
+                  "proteins": "4.0 г",
+                  "fats": null,
+                  "carbs": "16.0 г",
+                  "contents": "Томатная паста концентрированная, вода. Может содержать следы молочного белка, продуктов переработки сои, кунжута, горчицы и яйца"
+                }
+              ]
+            },
+            {
+              "id": 533,
+              "name": "Горошек и кукуруза",
+              "products": [
+                {
+                  "id": 5331,
+                  "name": "Кукуруза Бондюэль, молодая, без сахара, ранний урожай",
+                  "img": ".../img/products/product_5331.jpg",
+                  "amount": "212 мл",
+                  "price": 133,
+                  "calories": 70,
+                  "proteins": "2.6 г",
+                  "fats": "1.0 г",
+                  "carbs": "12.6 г",
+                  "contents": "Сладкая кукуруза в зёрнах, вода питьевая, соль. Содержит сахара природного (естественного) происхождения"
+                },
+                {
+                  "id": 5332,
+                  "name": "Зелёный горошек Бондюэль",
+                  "img": ".../img/products/product_5332.jpg",
+                  "amount": "425 мл",
+                  "price": 179,
+                  "calories": 74,
+                  "proteins": "5.5 г",
+                  "fats": "0.7 г",
+                  "carbs": "7.4 г",
+                  "contents": "Зелёный горошек, вода питьевая, сахар, соль"
+                }
+              ]
+            },
+            {
+              "id": 534,
+              "name": "Овощные",
+              "products": [
+                {
+                  "id": 5341,
+                  "name": "Квашеная капуста Самокат, с морковью",
+                  "img": ".../img/products/product_5341.jpg",
+                  "amount": "250 г",
+                  "price": 99,
+                  "calories": 20,
+                  "proteins": "1.8 г",
+                  "fats": "0.1 г",
+                  "carbs": "3.0 г",
+                  "contents": "Капуста белокочанная, морковь столовая, соль пищевая"
+                },
+                {
+                  "id": 5342,
+                  "name": "Фасоль Бондюэль, красная",
+                  "img": ".../img/products/product_5342.jpg",
+                  "amount": "400 г",
+                  "price": 169,
+                  "calories": 87,
+                  "proteins": "5.3 г",
+                  "fats": "0.2 г",
+                  "carbs": "16.0 г",
+                  "contents": "Фасоль красная, пряная заливка: вода питьевая, сахар, соль, уксус, перец красный сладкий молотый, чесночный порошок, перец белый молотый, уплотнитель: хлорид кальция"
+                },
+                {
+                  "id": 5343,
+                  "name": "Фасоль белая Бондюэль, в томатном соусе",
+                  "img": ".../img/products/product_5343.jpg",
+                  "amount": "400 г",
+                  "price": 179,
+                  "calories": 78.4,
+                  "proteins": "5.5 г",
+                  "fats": "0.4 г",
+                  "carbs": "13.2 г",
+                  "contents": "Фасоль белая, вода питьевая, сахар, томатная паста, соль, загуститель: E1422, уплотнитель: хлорид кальция"
+                },
+                {
+                  "id": 5344,
+                  "name": "Печёная фасоль Самокат, с баклажанами",
+                  "img": ".../img/products/product_5344.jpg",
+                  "amount": "350 г",
+                  "price": 135,
+                  "calories": 190,
+                  "proteins": "10.0 г",
+                  "fats": "4.0 г",
+                  "carbs": "28.0 г",
+                  "contents": "Фасоль продовольственная, лук репчатый свежий, баклажаны сушёные, томатная паста, масло подсолнечное рафинированное дезодорированное, сахар, соль, загуститель крахмал модифицированный (кукурузный)"
+                },
+                {
+                  "id": 5345,
+                  "name": "Печёная фасоль Самокат, с перцем",
+                  "img": ".../img/products/product_5345.jpg",
+                  "amount": "350 г",
+                  "price": 139,
+                  "calories": 180,
+                  "proteins": "9.0 г",
+                  "fats": "4.0 г",
+                  "carbs": "28.0 г",
+                  "contents": "Фасоль продовольственная, лук репчатый свежий, морковь столовая свежая, перец сладкий быстрозамороженный, томатная паста, сахар, масло подсолнечное рафинированное дезодорированное, соль, чеснок свежий, загуститель крахмал модифицированный кукурузный, пряности, регулятор кислотности уксусная кислота"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "ЗОЖ и веганство",
+      "subCategories": [
+        {
+          "id": 61,
+          "name": "Здоровый перекус",
+          "img": ".../img/subcategories/subcategory_61.jpg",
+          "types": [
+            {
+              "id": 611,
+              "name": "Шоколад и конфеты",
+              "products": [
+                {
+                  "id": 6111,
+                  "name": "Батончик Самокат, с арахисовой пастой, в молочном шоколаде",
+                  "img": ".../img/products/product_6111.jpg",
+                  "amount": "45 г",
+                  "price": 149,
+                  "calories": 520,
+                  "proteins": "15.0 г",
+                  "fats": "34.0 г",
+                  "carbs": "39.0 г",
+                  "contents": "Арахисовая паста (арахис, морская соль), молочный шоколад без сахара (подсластитель мальтит, сухое цельное молоко, какао-масло, какао тёртое, эмульгатор соевый лецитин, натуральный ароматизатор Ваниль), натуральный мёд, финиковая пудра, кукурузная мука, морская соль"
+                },
+                {
+                  "id": 6112,
+                  "name": "Протеиновое пирожное ProteinRex Brownie, без сахара, банан и коллаген",
+                  "img": ".../img/products/product_6112.jpg",
+                  "amount": "50 г",
+                  "price": 173,
+                  "calories": 370,
+                  "proteins": "12.0 г",
+                  "fats": "25.0 г",
+                  "carbs": "18.0 г",
+                  "contents": "Протеиновый комплекс (белок яичный, концентрат молочного белка, гидролизат коллагена, изолят соевого белка), загуститель изомальтоолигосахариды (пребиотик), вода питьевая, масло растительное, подсластитель мальтит, какао-порошок, желток яичный, мука пшеничная, мука миндальная, банан сублимационной сушки, влагоудерживающий агент глицерин, эмульгатор лецитин соевый, молоко сухое обезжиренное, разрыхлитель гидрокарбонат натрия (сода пищевая), соль, ароматизатор натуральный, консервант сорбат калия. Содержит подсластитель."
+                },
+                {
+                  "id": 6113,
+                  "name": "Батончик FitnesShock, 20% протеина, без сахара, глазированный, арахис и солёная карамель",
+                  "img": ".../img/products/product_6113.jpg",
+                  "amount": "50 г",
+                  "price": 165,
+                  "calories": 366,
+                  "proteins": "20.0 г",
+                  "fats": "20.0 г",
+                  "carbs": "11.0 г",
+                  "contents": "Глазурь молочно-шоколадная (какао-масло, изомальт (подсластитель), какао-порошок, концентрат молочного белка, сыворотка сухая, молоко сухое обезжиренное и цельное, концентрат сывороточного белка, какао тёртое, лецитин соевый (эмульгатор), стевиозид (подсластитель), ванилин (ароматизатор)), смесь белков (концентрат сывороточного белка, концентрат молочного белка), полидекстроза (пищевые волокна), изомальтоолигосахарид (подсластитель), вода питьевая, глицерин (агент влагоудерживающий), масло кокосовое, сорбит (агент влагоудерживающий), соль гималайская розовая, сорбат калия (консервант), соевый лецитин (эмульгатор), аскорбиновая кислота (регулятор кислотности), ароматизатор натуральный Арахис, стевиозид (подсластитель). Продукт может содержать следы грецкого ореха, фундука, фисташки, миндаля, кешью, пекана"
+                },
+                {
+                  "id": 6114,
+                  "name": "Батончик Самокат, с миндалём и клюквой",
+                  "img": ".../img/products/product_6114.jpg",
+                  "amount": "35 г",
+                  "price": 69,
+                  "calories": 439,
+                  "proteins": "13.2 г",
+                  "fats": "26.5 г",
+                  "carbs": "32.3 г",
+                  "contents": "Арахис жареный (половинки, дроблёный), патока крахмальная, клюква сушёная резаная (клюква, тростниковый сахар, масло растительное подсолнечное рафинированное дезодорированное), ядро миндаля жареное, шарики кукурузные (кукурузная крупа, сахар, соль пищевая), масло кокосовое (рафинированное, дезодорированное), патока ржаная, растворимое пищевое волокно (олигофруктоза), клетчатка яблочная, эмульгатор соевый лецитин. Может содержать следы арахиса, орехов, кунжута, злаков, содержащих глютен и ингредиентов, содержащих сухое молоко"
+                }
+              ]
+            },
+            {
+              "id": 612,
+              "name": "Хлебцы и хумус",
+              "products": [
+                {
+                  "id": 6121,
+                  "name": "Хлебцы Dr. Körner, хрустящие, кукурузно-рисовые, с прованскими травами",
+                  "img": ".../img/products/product_6121.jpg",
+                  "amount": "100 г",
+                  "price": 159,
+                  "calories": 330,
+                  "proteins": "7.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "68.0 г",
+                  "contents": "Кукуруза лопающаяся жёлтая для приготовления попкорна, крупа кукурузная, крупа рисовая: рис шлифованный; пряности Прованские травы, соль йодированная"
+                },
+                {
+                  "id": 6122,
+                  "name": "Хлебцы Dr. Körner, хрустящие, гречневые, с витаминами",
+                  "img": ".../img/products/product_6122.jpg",
+                  "amount": "100 г",
+                  "price": 135,
+                  "calories": 370,
+                  "proteins": "12.0 г",
+                  "fats": "3.0 г",
+                  "carbs": "66.0 г",
+                  "contents": "Крупа гречневая ядрица, смесь витаминно-минеральная (B1, B2, B6, PP, фолиевая кислота, железо; антиокислитель: аскорбиновая кислота, мальтодекстрин)"
+                },
+                {
+                  "id": 6123,
+                  "name": "Рисовые хлебцы Dr. Körner, пармезан и песто",
+                  "img": ".../img/products/product_6123.jpg",
+                  "amount": "80 г",
+                  "price": 149,
+                  "calories": 380,
+                  "proteins": "6.0 г",
+                  "fats": "13.5 г",
+                  "carbs": "59.0 г",
+                  "contents": "Крупа рисовая (рис шлифованный), масло подсолнечное высокоолеиновое, приправа Песто (сыворотка молочная сухая, сырный порошок (сыр, сыворотка молочная сухая, эмульгирующая соль E339ii), соль, пряности и травы сушёные (петрушка, базилик, куркума, перец чёрный, чеснок сушёный), ароматизаторы натуральные: Молоко, Пармезан; шпинат сушёный, сок лимонный, антислеживающий агент — диоксид кремния аморфный, масло подсолнечное высокоолеиновое), соль йодированная, ароматизатор натуральный — С экстрактом базилика, масло оливковое рафинированное дезодорированное, антиокислитель экстракт розмарина, сыр сухой пармезан, базилик сушёный молотый"
+                },
+                {
+                  "id": 6124,
+                  "name": "Хлебцы Щедрые тонкие, бородинские",
+                  "img": ".../img/products/product_6124.jpg",
+                  "amount": "170 г",
+                  "price": 165,
+                  "calories": 363,
+                  "proteins": "12.0 г",
+                  "fats": "3.0 г",
+                  "carbs": "72.0 г",
+                  "contents": "Мука ржаная хлебопекарная обдирная, вода питьевая, отруби пшеничные, солод ржаной, сахар, дрожжи хлебопекарные, кориандр, соль, эмульгатор соевый лецитин"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "name": "Без белого сахара",
+          "img": ".../img/subcategories/subcategory_62.jpg",
+          "types": [
+            {
+              "id": 621,
+              "name": "Мороженное",
+              "products": [
+                {
+                  "id": 6211,
+                  "name": "Ванильное мороженое Самокат, без сахара, в вафельном стаканчике",
+                  "img": ".../img/products/product_6211.jpg",
+                  "amount": "70 г",
+                  "price": 99,
+                  "calories": 132,
+                  "proteins": "5.70 г",
+                  "fats": "7.20 г",
+                  "carbs": "11.10 г",
+                  "contents": "Молоко цельное, сливки с м.д.ж. 40%, загуститель полидекстроза, сухое обезжиренное молоко, подсластитель эритрит, белок молочный, стабилизаторы: гуаровая камедь, камедь рожкового дерева, каррагинан, подсластитель экстракт стевии, ароматизатор натуральный ванилин, желатин пищевой, стаканчик вафельный (мука пшеничная хлебопекарная высшего сорта, крахмал картофельный, масло кокосовое рафинированное дезодорированное, эмульгатор лецитин (соевый), разрыхлитель гидрокарбонат натрия (сода пищевая), соль пищевая). Продукция производится на предприятии, где используются орехи. Содержит подсластитель, при чрезмерном употреблении может оказывать слабительное действие"
+                },
+                {
+                  "id": 6212,
+                  "name": "Протеиновый пломбир Самокат, бабл-гам, дыня, арбуз и малина, в чёрном вафельном стаканчике",
+                  "img": ".../img/products/product_6212.jpg",
+                  "amount": "95 г",
+                  "price": 125,
+                  "calories": 225,
+                  "proteins": "7.00 г",
+                  "fats": "11.70 г",
+                  "carbs": "24.90 г",
+                  "contents": "A — молоко цельное, молоко цельное сгущённое с сахаром (цельное молоко, молоко обезжиренное, сахара (сахароза, лактоза)), масло сливочное, вода питьевая, вафельный стаканчик чёрный (мука пшеничная хлебопекарная высший сорт, масло подсолнечное рафинированное дезодорированное, крахмал картофельный, краситель уголь растительный, пищевые волокна пшеничные, меланж яичный сухой, соль пищевая йодированная (соль пищевая выварочная, йодат калия, агент антислёживающий Е536), разрыхлитель гидрокарбонат натрия), сахар белый, молоко сухое цельное, концентрат молочного белка (пастеризованное обезжиренное молоко), сухой глюкозный сироп, сок красной свёклы (концентрированный сок красной свёклы, регулятор кислотности лимонная кислота), эмульгатор (моно- и диглицериды жирных кислот), стабилизаторы (гуаровая камедь, камедь рожкового дерева, каррагинан, карбоксиметилцеллюлоза), ароматизаторы Арбуз, Бабл-гам, Малина, Медовая дыня.\nB — сливки, молоко цельное, молоко цельное сгущённое с сахаром (цельное молоко, молоко обезжиренное, сахара (сахароза, лактоза)), вода питьевая, вафельный стаканчик чёрный (мука пшеничная хлебопекарная высший сорт, масло подсолнечное рафинированное дезодорированное, крахмал картофельный, краситель уголь растительный, пищевые волокна пшеничные, меланж яичный сухой, соль пищевая йодированная (соль пищевая выварочная, йодат калия, агент антислёживающий Е536), разрыхлитель гидрокарбонат натрия), сахар белый, концентрат молочного белка (пастеризованное обезжиренное молоко), сухой глюкозный сироп, молоко сухое обезжиренное, сок красной свёклы (концентрированный сок красной свёклы, регулятор кислотности лимонная кислота), эмульгатор (моно- и диглицериды жирных кислот), стабилизаторы (гуаровая камедь, камедь рожкового дерева, каррагинан, карбоксиметилцеллюлоза), ароматизаторы Арбуз, Бабл-гам, Малина, Медовая дыня"
+                }
+              ]
+            },
+            {
+              "id": 622,
+              "name": "Напитки",
+              "products": [
+                {
+                  "id": 6221,
+                  "name": "Кола Самокат, без сахара, японская вишня, с газом",
+                  "img": ".../img/products/product_6221.jpg",
+                  "amount": "0,33 л",
+                  "price": 115,
+                  "calories": 2,
+                  "proteins": "0.0 г",
+                  "fats": "0.0 г",
+                  "carbs": "0.0 г",
+                  "contents": "Состав на скриншоте не виден полностью"
+                },
+                {
+                  "id": 6222,
+                  "name": "Напиток Soda, гранат, с газом",
+                  "img": ".../img/products/product_6222.jpg",
+                  "amount": "0,33 л",
+                  "price": 139,
+                  "calories": 2,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Вода подготовленная, регуляторы кислотности: лимонная кислота, цитрат натрия III-замещённый; ароматизатор, подсластители (цикламат натрия, аспартам, сахарин, ацесульфам калия), консервант бензоат натрия, краситель кармуазин, витамины: B3 (ниацин), B5 (пантотеновая кислота), B6 (пиридоксин), B7 (биотин), B9 (фолиевая кислота), B12 (цианокобаламин)"
+                },
+                {
+                  "id": 6223,
+                  "name": "Энергетик Red Bull, без сахара",
+                  "img": ".../img/products/product_6223.jpg",
+                  "amount": "0,25 л",
+                  "price": 149,
+                  "calories": 3,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Газированная вода, регуляторы кислотности: лимонная кислота, гидрокарбонат натрия, карбонат магния; таурин 400 мг/100 мл, кофеин (32 мг/100 мл), подсластители (сукралоза, ацесульфам калия), витамины (ниацин, пантотеновая кислота, B6, B12), ароматизаторы, загуститель (ксантановая камедь), красители (сахарный колер I простой, рибофлавин)"
+                },
+                {
+                  "id": 6224,
+                  "name": "Напиток Самокат, со вкусом малины, блестящий",
+                  "img": ".../img/products/product_6224.jpg",
+                  "amount": "0,33 л",
+                  "price": 0,
+                  "calories": 2,
+                  "proteins": "0.0 г",
+                  "fats": "0.0 г",
+                  "carbs": "0.0 г",
+                  "contents": "Вода, регуляторы кислотности (лимонная кислота E330, цитрат натрия E331), агент антислеживающий E551, ароматизаторы пищевые, подсластители (цикламат натрия E952, ацесульфам калия E950, сахаринат натрия E954, сукралоза E955), консерванты (сорбат калия E202), пищевые красители (диоксид титана E171, кармуазин E122)"
+                },
+                {
+                  "id": 6225,
+                  "name": "Кола Добрый, без сахара, с газом",
+                  "img": ".../img/products/product_6225.jpg",
+                  "amount": "1,5 л",
+                  "price": 150,
+                  "calories": 0.3,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Очищенная вода, краситель сахарный колер IV, регуляторы кислотности (ортофосфорная кислота, цитрат натрия 3-замещённый), подсластители (цикламат натрия, ацесульфам калия, сукралоза, сахаринат натрия), натуральный ароматизатор, ароматизатор Кофеин (менее 150 мг/л)"
+                },
+                {
+                  "id": 6226,
+                  "name": "Coca-Cola Zero",
+                  "img": ".../img/products/product_6226.jpg",
+                  "amount": "1 л",
+                  "price": 199,
+                  "calories": 0.2,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Газированная вода, карамельный краситель E150D, регулятор кислотности (ортофосфорная кислота, цитрат натрия 3-замещённый), подсластители (цикламат натрия, ацесульфам калия, аспартам), натуральные ароматизаторы, консервант (бензоат натрия), кофеин (менее 150 мг/л)"
+                },
+                {
+                  "id": 6227,
+                  "name": "Лимонад Bombbar, яблоко, с газом",
+                  "img": ".../img/products/product_6227.jpg",
+                  "amount": "0,5 л",
+                  "price": 125,
+                  "calories": 1,
+                  "proteins": null,
+                  "fats": null,
+                  "carbs": null,
+                  "contents": "Вода питьевая подготовленная, регулятор кислотности лимонная кислота, стабилизатор полидекстроза, цитрат магния, антиокислитель аскорбиновая кислота, витамины (E, A, D, K, C, B1, B3, B5, B6, B7, B9, B12), цитрат цинка, ароматизаторы натуральные, консервант: сорбат калия, бензоат натрия; подсластитель сукралоза, красители пищевые (экстракт сафлора, E133)"
+                }
+              ]
+            },
+            {
+              "id": 623,
+              "name": "Снеки и сухофрукты",
+              "products": [
+                {
+                  "id": 6231,
+                  "name": "Попкорн Самокат, для СВЧ, соль",
+                  "img": ".../img/products/product_6231.jpg",
+                  "amount": "100 г",
+                  "price": 107,
+                  "calories": 380,
+                  "proteins": "7.0 г",
+                  "fats": "12.0 г",
+                  "carbs": "60.0 г",
+                  "contents": "Зерно кукурузы, масло пальмовое рафинированное, соль, ароматизатор, краситель экстракт паприки. Может содержать следы сои, молока и продуктов их переработки"
+                },
+                {
+                  "id": 6232,
+                  "name": "Нутовые чипсы Самокат, васаби и соевый соус",
+                  "img": ".../img/products/product_6232.jpg",
+                  "amount": "50 г",
+                  "price": 125,
+                  "calories": 411,
+                  "proteins": "12.4 г",
+                  "fats": "14.1 г",
+                  "carbs": "56.7 г",
+                  "contents": "Нутовая мука, кукурузная мука, масло подсолнечное высокоолеиновое рафинированное дезодорированное, ароматизатор пищевой натуральный Васаби и соевый соус (мальтодекстрин, соль, натуральные вкусоароматические вещества, горчичный порошок, чеснок порошок, дрожжевой экстракт, зелень сушёная, регуляторы кислотности: винная кислота, лимонная кислота; соевый соус порошок, экстракт стевии, краситель медные комплексы хлорофиллов, агент антислеживающий диоксид кремния аморфный), соль морская пищевая. Может содержать следы молока и продуктов его переработки"
+                },
+                {
+                  "id": 6233,
+                  "name": "Рисовые чипсы R.A.W. Life Baked Chips, с растительным протеином, томатный кетчуп",
+                  "img": ".../img/products/product_6233.jpg",
+                  "amount": "35 г",
+                  "price": 175,
+                  "calories": 415,
+                  "proteins": "22.0 г",
+                  "fats": "12.0 г",
+                  "carbs": "51.0 г",
+                  "contents": "Сироп топинамбура, гороховый белок, рисовая мука, кокосовое масло, крахмал тапиоковый, томаты сушёные, свёкла сушёная, соль розовая гималайская, паприка копчёная, чеснок сушёный, сок лимонный, лецитин подсолнечный, натуральный экстракт орегано, натуральный экстракт зелёного чая и розмарина"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "name": "Много протеина",
+          "img": ".../img/subcategories/subcategory_63.jpg",
+          "types": [
+            {
+              "id": 631,
+              "name": "Батончики",
+              "products": [
+                {
+                  "id": 6311,
+                  "name": "Протеиновый батончик Самокат, чёрная смородина с воздушным рисом в глазури",
+                  "img": ".../img/products/product_6311.jpg",
+                  "amount": "50 г",
+                  "price": 125,
+                  "calories": 314,
+                  "proteins": "28.0 г",
+                  "fats": "10.0 г",
+                  "carbs": "13.0 г",
+                  "contents": "Концентрат сывороточного белка, концентрат молочного белка сухой, подсластитель изомальт, вода питьевая, масло кокосовое рафинированное, какао-порошок алкализованный, шоколад горький 68% какао без добавления сахара (какао тёртое, подсластитель мальтит (мальтитол), какао-масло, какао-порошок, инулин, эмульгатор лецитин соевый, экстракт ванили, подсластитель стевиолгликозид), влагоудерживающие агенты: сорбитовый сироп, глицерин; эмульгатор соевый лецитин, регулятор кислотности лимонная кислота, антиокислитель аскорбиновая кислота, клетчатка пшеничная, ароматизатор, консервант сорбиновая кислота, начинка (подсластители: мальтит, изомальт; вода питьевая, масло кокосовое рафинированное, стабилизатор гуммиарабик, эмульгатор соевый лецитин, регулятор кислотности лимонная кислота, ароматизатор, красители: сахарный колер IV, кармины; соль, консервант сорбиновая кислота), кондитерская глазурь без добавления сахара (подсластитель мальтит, заменитель какао масла лауринового типа (гидрогенизированный растительный жир), какао-порошок, эмульгаторы: лецитин соевый, эфиры полиглицерина и взаимоэтерифицированных рициноловых кислот; ароматизатор Ванилин), рис воздушный (мука рисовая, вода питьевая, изолят горохового белка, мука пшеничная, подсластители: эритрит, сукралоза)"
+                },
+                {
+                  "id": 6312,
+                  "name": "Батончик Smartbar, 20% протеина, двойной шоколад, в тёмной глазури",
+                  "img": ".../img/products/product_6312.jpg",
+                  "amount": "40 г",
+                  "price": 65,
+                  "calories": 357,
+                  "proteins": "20.0 г",
+                  "fats": "9.0 г",
+                  "carbs": "49.0 г",
+                  "contents": "Концентрат сывороточный белковый, казеинат натрия пищевой, какао-порошок алкализованный, сироп глюкозно-фруктозный, глазурь кондитерская (сахар, заменитель какао-масла лауринового типа, какао-продукты, сухие молочные продукты, эмульгаторы (лецитин соевый, глицерин), ароматизатор Ванилин), масло кокосовое, инулин, мука рисовая, загуститель глицерин, стабилизатор гидролизованный коллаген, эмульгатор лецитин соевый, ароматизатор Шоколад, подсластитель сорбит. Продукт может содержать следы орехов, арахиса и кунжута"
+                },
+                {
+                  "id": 6313,
+                  "name": "Протеиновый батончик Самокат, без сахара, сливочные ириски, в молочном шоколаде",
+                  "img": ".../img/products/product_6313.jpg",
+                  "amount": "40 г",
+                  "price": 105,
+                  "calories": 349.9,
+                  "proteins": "40.3 г",
+                  "fats": "16.0 г",
+                  "carbs": "11.2 г",
+                  "contents": "Концентрат сывороточного белка, шоколад молочный без добавления сахара (какао-масло, подсластитель мальтитол, какао тёртое, молоко сухое обезжиренное, молоко сухое цельное, инулин, сыворотка сухая молочная, эмульгатор лецитин соевый, экстракт ванили, подсластитель стевиолгликозид), подсластитель сорбитовый сироп, изолят соевого белка, заменитель какао-масла лауринового типа, гороховый белок, мальтодекстрин, влагоудерживающий агент глицерин, клетчатка пшеничная, ароматизатор натуральный Ирисо-сливочный, эмульгатор лецитин соевый"
+                },
+                {
+                  "id": 6314,
+                  "name": "Протеиновый батончик Самокат, без сахара, с кокосом, в молочном шоколаде",
+                  "img": ".../img/products/product_6314.jpg",
+                  "amount": "40 г",
+                  "price": 105,
+                  "calories": 395.9,
+                  "proteins": "40.2 г",
+                  "fats": "20.6 г",
+                  "carbs": "12.4 г",
+                  "contents": "Концентрат сывороточного белка, шоколад молочный без добавления сахара (какао-масло, подсластитель мальтит, какао тёртое, молоко сухое обезжиренное, молоко сухое цельное, инулин, сыворотка сухая молочная, эмульгатор соевый лецитин, экстракт ванили, подсластитель стевиолгликозид), подсластитель сорбитовый сироп, гороховый белок, стружка кокосовая, мальтодекстрин, заменитель какао-масла лауринового типа, влагоудерживающий агент глицерин, ароматизатор натуральный Кокос, эмульгатор лецитин соевый. Содержит подсластители, сахара природного происхождения. Может содержать следы: арахиса, орехов"
+                },
+                {
+                  "id": 6315,
+                  "name": "Батончик FitnessShock Hi Protein, 30% протеина, без сахара, лимон и чиа, в глазури",
+                  "img": ".../img/products/product_6315.jpg",
+                  "amount": "40 г",
+                  "price": 99,
+                  "calories": 345,
+                  "proteins": "30.0 г",
+                  "fats": "12.9 г",
+                  "carbs": "9.2 г",
+                  "contents": "Изомальтоолигосахарид, концентрат молочного белка, концентрат сывороточного белка, глазурь белая без добавления сахара (подсластитель мальтит, масло растительное, молоко сухое обезжиренное, эмульгаторы: глицерин, лецитин соевый; ароматизатор), лимон (цукаты), вода питьевая, агент влагоудерживающий полидекстроза, масло кокосовое, семена чиа, агент влагоудерживающий глицерин, регулятор кислотности лимонная кислота, соль морская пищевая, ароматизатор, агент влагоудерживающий сорбит, консервант сорбат калия, коллаген говяжий гидролизованный"
+                },
+                {
+                  "id": 6316,
+                  "name": "Батончик FitnessShock Hi Protein, 30% протеина, без сахара, черничный десерт, в глазури",
+                  "img": ".../img/products/product_6316.jpg",
+                  "amount": "40 г",
+                  "price": 99,
+                  "calories": 345,
+                  "proteins": "30.0 г",
+                  "fats": "12.9 г",
+                  "carbs": "9.2 г",
+                  "contents": "Изомальтоолигосахарид, концентрат сывороточного белка, концентрат молочного белка, глазурь белая без добавления сахара (подсластитель мальтит, масло растительное, молоко сухое обезжиренное, эмульгаторы: глицерин, лецитин соевый; ароматизатор), вода питьевая, агент влагоудерживающий полидекстроза, масло кокосовое, черника сублимированная (порошок), агент влагоудерживающий глицерин, соль морская пищевая, ароматизаторы, регулятор кислотности лимонная кислота, агент влагоудерживающий сорбит, консервант сорбат калия, коллаген говяжий гидролизованный"
+                },
+                {
+                  "id": 6317,
+                  "name": "Батончик Smartbar Pro Sport, 45% протеина, глазированный, груша",
+                  "img": ".../img/products/product_6317.jpg",
+                  "amount": "35 г",
+                  "price": 83,
+                  "calories": 354,
+                  "proteins": "45.0 г",
+                  "fats": "7.7 г",
+                  "carbs": "28.0 г",
+                  "contents": "Концентрат молочного белка, глазурь кондитерская белая (сахар, заменитель какао-масла лауринового типа (рафинированное дезодорированное пальмоядровое масло, эмульгаторы: сорбитан тристеарат, соевый лецитин), молоко сухое цельное, эмульгаторы: соевый лецитин, эфиры полиглицерина и взаимоэтерифицированных рициноловых кислот, ароматизатор ванилин), сироп олигофруктозы и инулина, казеинат натрия пищевой, гидролизат коллагена, груша резаная сушёная, масло кокосовое, ароматизатор Груша, влагоудерживающий агент-глицерин, регулятор кислотности-лимонная кислота, подсластитель-сорбит, ароматизатор Крем-брюле"
+                },
+                {
+                  "id": 6318,
+                  "name": "Батончик Bombbar, 33% протеина, без сахара, фисташковый пломбир",
+                  "img": ".../img/products/product_6318.jpg",
+                  "amount": "60 г",
+                  "price": 189,
+                  "calories": 314,
+                  "proteins": "33.0 г",
+                  "fats": "11.0 г",
+                  "carbs": "3.7 г",
+                  "contents": "Белковая смесь (концентрат сывороточного белка, концентрат молочного белка), водорастворимые волокна кукурузы, фисташка, вода, масло кокосовое, агент влагоудерживающий (глицерин), краситель (сорбит), соль, ароматизаторы натуральные, регулятор кислотности (лимонная кислота), краситель натуральный (медные комплексы хлорофиллов), эмульгатор (соевый лецитин), антиокислитель (аскорбиновая кислота), подсластитель (стевиолгликозиды). Может содержать следы арахиса, миндаля, фундука, грецкого ореха"
+                },
+                {
+                  "id": 6319,
+                  "name": "Батончик Snaq Fabriq Snaqer, 20% протеина, без сахара, арахис и карамель, в глазури",
+                  "img": ".../img/products/product_6319.jpg",
+                  "amount": "50 г",
+                  "price": 109,
+                  "calories": 456,
+                  "proteins": "20.0 г",
+                  "fats": "32.0 г",
+                  "carbs": "8.0 г",
+                  "contents": "Арахис, водорастворимые волокна кукурузы, олигофруктоза (пищевые волокна), молочный шоколад (водорастворимые волокна кукурузы, масло какао, какао тёртое, молоко сухое обезжиренное, эмульгатор соевый лецитин, ароматизаторы натуральные, подсластитель сукралоза), вода, масло кокосовое, концентрат сывороточного белка, агент влагоудерживающий глицерин, подсластитель сорбит, соль морская, ароматизаторы натуральные, регулятор кислотности лимонная кислота, антиокислитель аскорбиновая кислота, эмульгатор соевый лецитин, натуральный краситель сахарный колер, консервант сорбат калия, натуральный подсластитель стевия. Содержит подсластитель сорбит. При чрезмерном употреблении может оказывать слабительное действие. Может содержать незначительное количество фисташки, фундука"
+                },
+                {
+                  "id": "631A",
+                  "name": "Протеиновый батончик Snaq Fabriq Snaqer, без сахара, арахис с фисташкой и хрустящим тестом",
+                  "img": ".../img/products/product_631A.jpg",
+                  "amount": "50 г",
+                  "price": 179,
+                  "calories": 460,
+                  "proteins": "15.0 г",
+                  "fats": "32.0 г",
+                  "carbs": "14.0 г",
+                  "contents": "Арахис, водорастворимые волокна кукурузы, олигофруктоза (пищевые волокна), молочный шоколад (водорастворимые волокна кукурузы, какао масло, какао тёртое, молоко сухое обезжиренное, эмульгатор соевый лецитин, ароматизаторы натуральные, подсластитель сукралоза), вода, кокосовое масло, концентрат сывороточного белка, фисташковая паста, тесто катаифи (мука пшеничная высшего сорта, крахмал кукурузный, масло растительное, эмульгатор соевый лецитин, консервант сорбат калия, соль, вода), паста тахини, подсластитель сорбит, агент влагоудерживающий глицерин, подсластитель сорбит, соль морская, ароматизаторы натуральные, регулятор кислотности лимонная кислота, антиокислитель аскорбиновая кислота, эмульгатор соевый лецитин, натуральный краситель (сахарный колер), консервант сорбат калия, натуральный подсластитель стевиолгликозиды"
+                },
+                {
+                  "id": "631B",
+                  "name": "Глазированный батончик Bombbar Pro Dubai, 22% протеина, ореховый раф и кунафа",
+                  "img": ".../img/products/product_631B.jpg",
+                  "amount": "45 г",
+                  "price": 159,
+                  "calories": 359,
+                  "proteins": "22.0 г",
+                  "fats": "19.0 г",
+                  "carbs": "10.0 г",
+                  "contents": "Белковая смесь (концентрат сывороточного белка, концентрат молочного белка), водорастворимые волокна кукурузы, молочный шоколад (водорастворимые волокна кукурузы, какао масло, какао тёртое, молоко сухое обезжиренное, эмульгатор (соевый лецитин), ароматизаторы натуральные, подсластитель(стевиолгликозиды)), вода, масло растительное, фундук, белый шоколад (дропсы: водорастворимые волокна кукурузы, какао масло, молоко сухое цельное, молоко сухое обезжиренное, эмульгатор (соевый лецитин), ароматизаторы натуральные, подсластитель (стевиолгликозиды)), олигофруктоза, инулин, тесто катаифи (мука пшеничная высшего сорта, крахмал кукурузный, масло растительное, эмульгатор (соевый лецитин), консервант (сорбат калия), соль, вода), агент влагоудерживающий (глицерин), соль, ароматизаторы натуральные, регулятор кислотности (лимонная кислота), антиокислитель (аскорбиновая кислота), эмульгатор (соевый лецитин), подсластитель (стевиолгликозиды)"
+                }
+              ]
+            },
+            {
+              "id": 632,
+              "name": "Пирожные и маффины",
+              "products": [
+                {
+                  "id": 6321,
+                  "name": "Протеиновое пирожное Bombbar Brownie Cake, сливочная карамель",
+                  "img": ".../img/products/product_6321.jpg",
+                  "amount": "45 г",
+                  "price": 129,
+                  "calories": 255,
+                  "proteins": "15.0 г",
+                  "fats": "15.0 г",
+                  "carbs": "6.0 г",
+                  "contents": "Продукты яичные (меланж яичный), концентрат молочного белка, водорастворимые волокна кукурузы, молочный шоколад (водорастворимые волокна кукурузы, какао-масло, какао тёртое, молоко сухое обезжиренное, эмульгатор (соевый лецитин), ароматизаторы натуральные, подсластитель (стевиолгликозиды)), начинка со вкусом карамели (мальтит, вода, изолят молочного белка, молоко сухое обезжиренное, кокосовое масло, агент влагоудерживающий (глицерин), загуститель (ксантановая камедь), ароматизаторы натуральные, антиокислитель (аскорбиновая кислота), соль, подсластитель (сукралоза), консервант (сорбат калия)), масло подсолнечное высокоолеиновое, вода, какао порошок алкализованный, агент влагоудерживающий (глицерин), регуляторы кислотности (лимонная кислота, гидрокарбонат натрия (сода пищевая)), соль, ароматизаторы натуральные, антиокислитель (аскорбиновая кислота), подсластитель (сукралоза)"
+                },
+                {
+                  "id": 6322,
+                  "name": "Брауни FitnesShock, 15% протеина, без сахара, горячий шоколад",
+                  "img": ".../img/products/product_6322.jpg",
+                  "amount": "50 г",
+                  "price": 185,
+                  "calories": 466,
+                  "proteins": "15.0 г",
+                  "fats": "35.0 г",
+                  "carbs": "20.0 г",
+                  "contents": "Глазурь молочно-шоколадная (какао-масло, подсластитель изомальт, какао-порошок, концентрат молочного белка, сыворотка сухая, молоко сухое обезжиренное, молоко сухое цельное, концентрат сывороточного белка, какао тёртое, эмульгатор лецитин соевый, подсластитель стевия, ароматизатор ванилин), кокосовое масло, шоколад (тёртое какао, подсластитель мальтитол, сыворотка молочная сухая, масло какао, пребиотик инулин, какао-порошок, эмульгатор лецитин соевый, натуральная ваниль, подсластитель стевия), отруби овсяные, вода питьевая, полидекстроза (пищевые волокна), подсластитель эритритол, смесь белков (концентрат молочного белка, концентрат сывороточного белка, яичный белок), мука миндальная, какао-порошок, молоко сухое цельное, глицерин (агент влагоудерживающий), лецитин соевый (эмульгатор), соль морская пищевая, сода пищевая (регулятор кислотности), сорбат калия (консервант), лимонная кислота (регулятор кислотности). Может содержать следы арахиса, фундука, фисташки, грецкого ореха, кешью, пекана"
+                },
+                {
+                  "id": 6323,
+                  "name": "Брауни FitnesShock, 15% протеина, без сахара, белый шоколад и фисташка",
+                  "img": ".../img/products/product_6323.jpg",
+                  "amount": "50 г",
+                  "price": 185,
+                  "calories": 466,
+                  "proteins": "15.0 г",
+                  "fats": "34.0 г",
+                  "carbs": "20.0 г",
+                  "contents": "Глазурь без добавления сахара (мальтит, какао-масло, молоко сухое обезжиренное, лецитин соевый (эмульгатор), ванилин), кокосовое масло, белый шоколад (мальтит, какао-масло, молоко сухое цельное, сыворотка молочная сухая, инулин (пищевые волокна), эмульгатор соевый лецитин, экстракт ванили), отруби овсяные, вода питьевая, влагоудерживающий агент полидекстроза, подсластитель эритрит, смесь белков (концентрат молочного белка, концентрат сывороточного белка, яичный белок), мука миндальная, фисташка, молоко сухое цельное. Содержит менее 2%: глицерин (агент влагоудерживающий), эмульгатор лецитин соевый, соль морская пищевая, регулятор кислотности сода пищевая, консервант сорбат калия, регулятор кислотности лимонная кислота, ароматизатор натуральный, краситель натуральный"
+                },
+                {
+                  "id": 6324,
+                  "name": "Протеиновое пирожное ProteinRex Brownie, без сахара",
+                  "img": ".../img/products/product_6324.jpg",
+                  "amount": "384",
+                  "price": 173,
+                  "calories": 384,
+                  "proteins": "12.0 г",
+                  "fats": "28.0 г",
+                  "carbs": "18.0 г",
+                  "contents": "Протеиновый комплекс (белок яичный, концентрат молочного белка, изолят соевого белка), масло кокосовое, изомальтоолигосахариды (пребиотик), масло растительное, подсластитель мальтит, загуститель полидекстроза, какао-порошок, вода питьевая, желток яичный, мука миндальная, мука пшеничная, влагоудерживающий агент глицерин, эмульгатор лецитин соевый, молоко сухое обезжиренное, разрыхлитель гидрокарбонат натрия (сода пищевая), соль, ароматизатор натуральный, консервант сорбат калия"
+                },
+                {
+                  "id": 6325,
+                  "name": "Брауни FitnesShock, 15% протеина, без сахара, малина",
+                  "img": ".../img/products/product_6325.jpg",
+                  "amount": "50 г",
+                  "price": 185,
+                  "calories": 466,
+                  "proteins": "15.0 г",
+                  "fats": "34.0 г",
+                  "carbs": "20.0 г",
+                  "contents": "Глазурь без добавления сахара (мальтит, какао-масло, молоко сухое обезжиренное, лецитин соевый (эмульгатор), ванилин), кокосовое масло, белый шоколад (мальтитол, какао-масло, молоко сухое цельное, сыворотка молочная сухая, инулин, соевый лецитин (эмульгатор), экстракт ванили), отруби овсяные, вода питьевая, полидекстроза (пищевые волокна), эритритол (подсластитель), смесь белков (концентрат молочного белка, концентрат сывороточного белка, яичный белок), мука миндальная, молоко сухое цельное, малина.\nМенее 2%: глицерин (агент влагоудерживающий), лецитин соевый (эмульгатор), соль морская пищевая, сода пищевая (регулятор кислотности), сорбат калия (консервант), лимонная кислота (регулятор кислотности), ароматизатор натуральный. Содержит сахара природного (естественного) происхождения. Содержит подсластители. При чрезмерном употреблении может оказывать слабительное действие. Противопоказано при индивидуальной непереносимости белка молока. Может содержать следы арахиса, фисташки, грецкого ореха, пекана, фундука, кешью. Содержит глютен"
+                },
+                {
+                  "id": 6326,
+                  "name": "Донат FitnesShock, 17% протеина, без сахара, шоколад, в глазури",
+                  "img": ".../img/products/product_6326.jpg",
+                  "amount": "70 г",
+                  "price": 183,
+                  "calories": 366,
+                  "proteins": "17.0 г",
+                  "fats": "22.0 г",
+                  "carbs": "19.0 г",
+                  "contents": "Кокосовое масло, агент влагоудерживающий полидекстроза, начинка кондитерская Молочный шоколад (подсластитель мальтит, вода питьевая, молоко сухое обезжиренное, олигофруктоза, экстракт цикория, какао-порошок, какао-масло, эмульгатор целлюлоза, соль морская пищевая, ароматизатор), глазурь молочно-шоколадная (масло растительное, подсластитель мальтит, какао-порошок, сыворотка молочная сухая деминерализованная, молоко сухое обезжиренное, эмульгатор лецитин соевый, стевиолгликозиды (натуральный подсластитель из листьев стевии), ароматизатор), вода питьевая, концентрат молочного белка, мука миндальная, крахмал кукурузный, молоко сухое обезжиренное, мука высокобелковая амарантовая, посыпка кондитерская декоративная (масло растительное, подсластитель мальтит, какао-порошок, сыворотка молочная сухая деминерализованная, молоко сухое обезжиренное, эмульгатор лецитин соевый, стевиолгликозиды (натуральный подсластитель из листьев стевии), ароматизатор), агент влагоудерживающий глицерин, яичный белок, разрыхлитель гидрокарбонат натрия, эмульгатор лецитин соевый, соль морская пищевая, регулятор кислотности лимонная кислота, консервант сорбат калия. Содержат сахара природного (естественного) происхождения. Содержит подсластители. При чрезмерном употреблении может оказывать слабительное действие. Может содержать следы арахиса, фундука, фисташки, грецкого ореха, кешью, пекана"
+                }
+              ]
+            },
+            {
+              "id": 633,
+              "name": "Десерты",
+              "products": [
+                {
+                  "id": 6331,
+                  "name": "Молочный пудинг Hyper High Protein, 1,5%, без лактозы, без сахара, ультрапастеризованный, с карамелью",
+                  "img": ".../img/products/product_6331.jpg",
+                  "amount": "200 г",
+                  "price": 155,
+                  "calories": 80,
+                  "proteins": "10.0 г",
+                  "fats": "1.5 г",
+                  "carbs": "6.4 г",
+                  "contents": "Молоко обезжиренное, белок молочный, сливки, загустители: Е1442, каррагинан, Е466; концентрат сафлора, ароматизаторы натуральные, регуляторы кислотности: трифосфаты, пирофосфаты, гидроксид калия; ферментный препарат микробного происхождения лактаза1, подсластители: ацесульфам калия, сукралоза; красители: сахарный колер IV, каротины; какао-порошок, антиокислитель аскорбиновая кислота, соль. Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 6332,
+                  "name": "Творожный сырок Самокат, в молочном шоколаде, с протеином, ваниль",
+                  "img": ".../img/products/product_6332.jpg",
+                  "amount": "50 г",
+                  "price": 99,
+                  "calories": 361,
+                  "proteins": "14.7 г",
+                  "fats": "20.1 г",
+                  "carbs": "30.3 г",
+                  "contents": "Творог (молоко цельное, молоко восстановленное из сухого молока, масло сливочное, закваска культур молочнокислых микроорганизмов, молокосвёртывающий ферментный препарат микробного происхождения химозин), шоколад молочный (сахар, масло какао, молоко сухое цельное, какао тёртое, эмульгатор лецитин соевый, ароматизатор натуральный Ваниль), сахар, сыворотка молочная сухая, масло сливочное, ароматизатор ванилин"
+                },
+                {
+                  "id": 6333,
+                  "name": "Суфле Стройная птичка 0 калорий",
+                  "img": ".../img/products/product_6333.jpg",
+                  "amount": "150 г",
+                  "price": 305,
+                  "calories": 57,
+                  "proteins": "8.0 г",
+                  "fats": "1.0 г",
+                  "carbs": "4.0 г",
+                  "contents": "Вода, яичный белок, подсластитель эритрит, сухое молоко с м.д.ж. 1,5%, желток яичный, желатин, кукурузные пищевые волокна, казеин, агент желирующий пектин, какао-порошок, регулятор кислотности лимонная кислота, подсластители (сукралоза, стевиогликозид (Е960)), ароматизаторы (Пломбир, Ванилин), загуститель ксантановая камедь, комплексная пищевая добавка — Антишим (консервант пропионат кальция, кокосовое масло), консерванты (сорбиновая кислота, бензоат натрия). Может содержать следы пшеничной клейковины, сои, арахиса, орехов"
+                },
+                {
+                  "id": 6334,
+                  "name": "Суфле ЗГДиОП имени В. П. Пастухова, High Protein, в молочном бельгийском шоколаде",
+                  "img": ".../img/products/product_6334.jpg",
+                  "amount": "50 г",
+                  "price": 99,
+                  "calories": 520,
+                  "proteins": "10.0 г",
+                  "fats": "26.0 г",
+                  "carbs": "62.0 г",
+                  "contents": "Суфле: патока крахмальная карамельная, масло сливочное, молоко цельное сгущённое с сахаром (молоко цельное, молоко обезжиренное, сахар (сахароза)), сахар, молочный белок, сухой яичный белок, желирующий агент агар, соль, регулятор кислотности лимонная кислота, экстракт ванили натуральный.\nМолочный шоколад без сахара: какао масло, подсластитель гидрогенизированная изомальтулоза, какао тёртое, молоко сухое цельное, сыворотка молочная, эмульгатор соевый лецитин, ароматизатор соевый лецитин, ароматизатор натуральный Ваниль"
+                }
+              ]
+            },
+            {
+              "id": 634,
+              "name": "Снеки",
+              "products": [
+                {
+                  "id": 6341,
+                  "name": "Протеиновые чипсы Самокат, лобстер на гриле",
+                  "img": ".../img/products/product_6341.jpg",
+                  "amount": "80 г",
+                  "price": 139,
+                  "calories": 419.3,
+                  "proteins": "20.0 г",
+                  "fats": "11.0 г",
+                  "carbs": "61.4 г",
+                  "contents": "Мука из смеси бобовых (нут, горох), кукурузная мука, изолят горохового белка, масло подсолнечное рафинированное дезодорированное, ароматизатор пищевой Лобстер на гриле (глюкоза, мальтодекстрин, соль, усилители вкуса и аромата (глутамат натрия, гуанилат натрия, инозинат натрия), креветка-порошок, вкусоароматические вещества, регуляторы кислотности (лимонная кислота, ацетаты натрия), жир растительный, агент антислёживающий диоксид кремния аморфный, специи, краситель экстракт паприки, подсластитель сукралоза)"
+                },
+                {
+                  "id": 6342,
+                  "name": "Цельнозерновые чипсы Bombbar, 15% протеина, бекон с паприкой",
+                  "img": ".../img/products/product_6342.jpg",
+                  "amount": "50 г",
+                  "price": 135,
+                  "calories": 304,
+                  "proteins": "15.0 г",
+                  "fats": "3.0 г",
+                  "carbs": "53.0 г",
+                  "contents": "Крупа рисовая, крупа кукурузная, гороховый белок, вода, ароматизатор Бекон, соль, гидролизат коллагена, масло подсолнечное рафинированное дезодорированное, папри"
+                },
+                {
+                  "id": 6343,
+                  "name": "Протеиновые чипсы Bombbar, сметана и зелень",
+                  "img": ".../img/products/product_6343.jpg",
+                  "amount": "50 г",
+                  "price": 195,
+                  "calories": 342,
+                  "proteins": "40.0 г",
+                  "fats": "8.8 г",
+                  "carbs": "25.3 г",
+                  "contents": "Изолят горохового белка, мука рисовая, крупа кукурузная, мука кукурузная, вода, соль, регулятор кислотности (гидрокарбонат натрия (сода пищевая)), эмульгатор соевый лецитин, среднецепочечные триглицериды кокосового масла МСТ 70% (порошок), ароматизатор натуральный Сметана-лук, гидролизат коллагена, масло подсолнечное рафинированное дезодорированное"
+                },
+                {
+                  "id": 6344,
+                  "name": "Протеиновые чипсы Самокат, сыр чеддер",
+                  "img": ".../img/products/product_6344.jpg",
+                  "amount": "80 г",
+                  "price": 144,
+                  "calories": 407,
+                  "proteins": "20.0 г",
+                  "fats": "11.0 г",
+                  "carbs": "57.0 г",
+                  "contents": "Мука из смеси бобовых (нут, горох), кукурузная мука, изолят горохового белка, масло подсолнечное рафинированное дезодорированное, ароматизатор Чеддер (мальтодекстрин, соль, сыворотка молочная сухая, натуральные вкусоароматические вещества, дрожжевой экстракт, регулятор кислотности лимонная кислота, краситель экстракт паприки, агент антислёживающий диоксид кремния аморфный). Может содержать следы ракообразных и продуктов их переработки"
+                },
+                {
+                  "id": 6345,
+                  "name": "Цельнозерновые чипсы Bombbar, 15% протеина, белые грибы",
+                  "img": ".../img/products/product_6345.jpg",
+                  "amount": "50 г",
+                  "price": 120,
+                  "calories": 304,
+                  "proteins": "15.0 г",
+                  "fats": "3.0 г",
+                  "carbs": "53.0 г",
+                  "contents": "Крупа рисовая, гороховый белок, вода, комплексная пищевая добавка (мальтодекстрин, соль, ароматизаторы натуральные, грибы сушёные, специи (лук, петрушка)), соль, гидролизат коллагена, масло подсолнечное рафинированное дезодорированное"
+                }
+              ]
+            },
+            {
+              "id": 636,
+              "name": "Напитки",
+              "products": [
+                {
+                  "id": 6363,
+                  "name": "Кисломолочный напиток Exponenta High-Pro, обезжиренный, солёная карамель",
+                  "img": ".../img/products/product_6363.jpg",
+                  "amount": "250 г",
+                  "price": 205,
+                  "calories": 60,
+                  "proteins": "12.0 г",
+                  "fats": null,
+                  "carbs": "2.5 г",
+                  "contents": "Концентрат сывороточных белков, соль выварочная йодированная, ароматизатор Солёная карамель, подсластители: экстракт стевии, сукралоза; закваска молочнокислых микроорганизмов"
+                },
+                {
+                  "id": 6364,
+                  "name": "Молочный коктейль Neo High Protein, шоколад",
+                  "img": ".../img/products/product_6364.jpg",
+                  "amount": "260 г",
+                  "price": 169,
+                  "calories": 70.8,
+                  "proteins": "11.6 г",
+                  "fats": "0.3 г",
+                  "carbs": "5.3 г",
+                  "contents": "Продукт переработки молока высокобелковый обезжиренный, концентрат молочного белка, какао-порошок, шоколад тёмный в порошке, стабилизаторы (камедь целлюлозы, каррагинан), подсластители (цикламовой кислоты натриевая соль, сахарин (натриевая соль), сукралоза)"
+                },
+                {
+                  "id": 6365,
+                  "name": "Молочный коктейль Neo High Protein, карамель и латте",
+                  "img": ".../img/products/product_6365.jpg",
+                  "amount": "260 г",
+                  "price": 149,
+                  "calories": 51.5,
+                  "proteins": "7.7 г",
+                  "fats": "0.1 г",
+                  "carbs": "5.0 г",
+                  "contents": "Продукт переработки молока высокобелковый обезжиренный, молоко обезжиренное, стабилизаторы (камедь целлюлозы, каррагинан), краситель Сахарный колер III, ароматизаторы, подсластители (цикламовой кислоты натриевая соль, сахарин (натриевая соль), сукралоза)"
+                },
+                {
+                  "id": 6366,
+                  "name": "Протеиновый молочный коктейль Bombbar, 0,2 %, ванильное мороженое",
+                  "img": ".../img/products/product_6366.jpg",
+                  "amount": "350 мл",
+                  "price": 205,
+                  "calories": 46.5,
+                  "proteins": "6.9 г",
+                  "fats": "0.2 г",
+                  "carbs": "3.6 г",
+                  "contents": "Концентрат молочного белка, восстановленное молоко (вода, молоко сухое обезжиренное), наполнитель (полидекстроза), инулин (пищевые волокна из цикория), ароматизатор натуральный, регулятор кислотности (цитрат натрия 3-замещённый), стабилизатор (полифосфат натрия), подсластитель (сукралоза), загуститель (каррагинан). Содержит подсластитель. Содержит сахара природного (естественного) происхождения"
+                },
+                {
+                  "id": 6367,
+                  "name": "Молочный коктейль Shock Milk, высокобелковый, ультрапастеризованный, кофе",
+                  "img": ".../img/products/product_6367.jpg",
+                  "amount": "480 мл",
+                  "price": 199,
+                  "calories": 52,
+                  "proteins": "8.1 г",
+                  "fats": null,
+                  "carbs": "4.7 г",
+                  "contents": "Молоко обезжиренное, белок молочный, экстракт кофе, загуститель каррагинан, сливки, ароматизатор, какао-порошок, ферментный препарат микробного происхождения — лактаза, регуляторы кислотности (гидроксид калия, карбонаты натрия), красители (сахарный колер IV, каротины), кофеин, подсластители (ацесульфам, сукралоза), соль, эмульгатор (Е900). Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 6368,
+                  "name": "Протеиновый молочный коктейль Hyper, 0,4 %, без сахара, без лактозы, кофе латте",
+                  "img": ".../img/products/product_6368.jpg",
+                  "amount": "250 г",
+                  "price": 189,
+                  "calories": 55,
+                  "proteins": "8.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "5.1 г",
+                  "contents": "Молоко обезжиренное, белок молочный, экстракт кофе, загуститель каррагинан, сливки, ароматизатор, какао-порошок, ферментный препарат микробного происхождения — лактаза, регуляторы кислотности (гидроксид калия, карбонаты натрия), красители (сахарный колер IV, каротины), кофеин, подсластители (ацесульфам, сукралоза), соль, эмульгатор (Е900). Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                },
+                {
+                  "id": 6369,
+                  "name": "Протеиновый молочный коктейль Hyper, 0,4 %, без сахара, без лактозы, банан",
+                  "img": ".../img/products/product_6369.jpg",
+                  "amount": "250 г",
+                  "price": 189,
+                  "calories": 55,
+                  "proteins": "8.0 г",
+                  "fats": "0.4 г",
+                  "carbs": "5.2 г",
+                  "contents": "Молоко обезжиренное, белок молочный, загуститель каррагинан, банан, сливки, ароматизатор натуральный, ферментный препарат микробного происхождения лактаза, какао-порошок, мальтодекстрин, регулятор кислотности гидроксид калия, подсластители (ацесульфам, сукралоза), краситель каротины, эмульгатор (Е900). Может содержать следы глютена, яиц, сои, арахиса и орехов"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
